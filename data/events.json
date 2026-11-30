@@ -7003,6 +7003,53 @@
         "instagram": "",
         "external_links": []
       }
+    },
+    {
+      "id": "2026-12-25_a-very-jazzy-christmas",
+      "date": "2026-12-25",
+      "title": "A Very Jazzy Christmas",
+      "event_type": "live_session",
+      "status": "published",
+      "open": null,
+      "start": "20:00",
+      "charge": "Charge ¥2,000",
+      "performers": [
+        {
+          "instrument": "Vo",
+          "name": "岩崎久美子"
+        },
+        {
+          "instrument": "Pf",
+          "name": "安部誠彦"
+        },
+        {
+          "instrument": "Ba",
+          "name": "中山とも",
+          "artist_id": "tomo-nakayama"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
+        }
+      ],
+      "description": "クリスマスの夜を、ジャズの生演奏とセッションで。聴くだけのご来店も、演奏での参加も歓迎です。",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
     }
   ]
 }
