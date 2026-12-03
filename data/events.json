@@ -4289,7 +4289,24 @@
       "open": "20:00",
       "start": "20:30",
       "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Sax",
+          "name": "吉田茉莉花"
+        },
+        {
+          "instrument": "Pf",
+          "name": "岩村入吹"
+        },
+        {
+          "instrument": "Ba",
+          "name": "????"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
