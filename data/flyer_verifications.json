@@ -2236,6 +2236,62 @@
           "observed_text": "学ジャム; VOL. 02; STUDENT JAM SESSION; 12.18 2026 / FRI; START 20:00; CHARGE ¥1,000＋投げ銭; 一般：2ドリンクオーダー; 学生：¥1,000＋1ドリンク; Dr 榎園大熙（福井大学） / Pf 佐藤仁紀（富山大学） / Gt 倉地淳大（金沢大学） / Ba 柳原としき（金沢大学）; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F。開場・終演時刻の印字なし。試作表示なし。"
         }
       }
+    },
+    {
+      "review_id": "visual-20261204-odd-pulse-lab",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct pixel inspection",
+      "reviewed_at": "2026-12-04T09:59:34.448Z",
+      "pixels_inspected": true,
+      "transcription": "Odd Pulse Lab / The Year-End Odd Meter Bash; 2026.12.30 WED; @Jazz&BarDolphin; open 19:30 start 20:00 / charge ¥3000; Kunihiro Hamanisi (sax), Hiroshi Kaya (gt), Ibuki Iwamura (pf), Tomo Nakayama (ba), Kent Nakajima (dr). No drink requirement printed.",
+      "image_path": "assets/flyers/flyer_20261230_odd-pulse-lab.png",
+      "image_sha256": "508778d134b576bce50913063b9c5ccb6c6837abe12b5a52bb2b84e0bab432f5",
+      "covered_dates": [
+        "2026-12-30"
+      ],
+      "targets": {
+        "2026-12-30_futaki-band": {
+          "facts": {
+            "id": "2026-12-30_futaki-band",
+            "date": "2026-12-30",
+            "end_date": null,
+            "open": "19:30",
+            "start": "20:00",
+            "charge": "Charge ¥3,000",
+            "performers": [
+              {
+                "instrument": "Sax",
+                "name": "濱西公博"
+              },
+              {
+                "instrument": "Pf",
+                "name": "岩村入吹"
+              },
+              {
+                "instrument": "Gt",
+                "name": "彼谷宏"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "ナカジマケント"
+              }
+            ],
+            "title": "Odd Pulse Lab",
+            "event_type": "live",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "ec5cf6f697fe7247bc7a0adac0a696fc3b2e2806794299ef9166575cf242e03b",
+          "observed_text": "Odd Pulse Lab / The Year-End Odd Meter Bash; 2026.12.30 WED; @Jazz&BarDolphin; open 19:30 start 20:00 / charge ¥3000; Kunihiro Hamanisi (sax), Hiroshi Kaya (gt), Ibuki Iwamura (pf), Tomo Nakayama (ba), Kent Nakajima (dr). No drink requirement printed."
+        }
+      }
     }
   ]
 }

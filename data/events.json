@@ -5169,9 +5169,9 @@
       "title": "Odd Pulse Lab",
       "event_type": "live",
       "status": "published",
-      "open": null,
+      "open": "19:30",
       "start": "20:00",
-      "charge": "Charge ¥2,500",
+      "charge": "Charge ¥3,000",
       "performers": [
         {
           "instrument": "Sax",
@@ -5195,13 +5195,13 @@
           "name": "ナカジマケント"
         }
       ],
-      "description": "",
+      "description": "The Year-End Odd Meter Bash。サックス、ギター、ピアノ、ベース、ドラムの5人で、変拍子のグルーヴを楽しむ年末のライブ。",
       "reservation_url": "",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "event_flyer",
+        "github_path": "assets/flyers/flyer_20261230_odd-pulse-lab.png",
         "canva_design_id": null
       },
       "archive": {
