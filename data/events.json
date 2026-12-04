@@ -5567,9 +5567,9 @@
       "title": "マーティーホロベック&渡辺翔太47都道府県ツアー",
       "event_type": "live",
       "status": "published",
-      "open": null,
+      "open": "19:00",
       "start": "19:30",
-      "charge": "前売り ¥5,000 / 当日 ¥5,500",
+      "charge": "予約 ¥5,000 / 当日 ¥5,500",
       "performers": [
         {
           "name": "マーティーホロベック"
@@ -5578,13 +5578,13 @@
           "name": "渡辺翔太"
         }
       ],
-      "description": "",
+      "description": "DOLPHIN 1周年企画 第8弾「New-Year Special Live & Session」。ピアニストの渡辺翔太とベーシストのマーティ・ホロベックを迎えます。",
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "event_flyer",
+        "github_path": "assets/flyers/flyer_20270110_watanabe-holoubek-new-year-special.jpg",
         "canva_design_id": null
       },
       "archive": {

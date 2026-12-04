@@ -2354,6 +2354,47 @@
           "observed_text": "2026.12.27 sun / Special Workshop『たくみの部屋』 / open 12:30 / start 13:00 / charge ¥4000"
         }
       }
+    },
+    {
+      "review_id": "visual-20261204-watanabe-holoubek-new-year-special",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct pixel inspection",
+      "reviewed_at": "2026-12-04T12:51:17.047Z",
+      "pixels_inspected": true,
+      "transcription": "Dolphin 1st Anniversary Special Live #8 / New-Year Special Live & Session / 渡辺翔太 × マーティ・ホロベック (SHOTA WATANABE / MARTY HOLOUBEK) / 2027.01.10 SUN / open 19:00 / start 19:30 / charge: with Reservation ¥5,000 / door ¥5,500.",
+      "image_path": "assets/flyers/flyer_20270110_watanabe-holoubek-new-year-special.jpg",
+      "image_sha256": "4e6ddce95b6c7c9725e91624dc79b24f3475e97a2cda37c7a9c43cb4b4bad468",
+      "covered_dates": [
+        "2027-01-10"
+      ],
+      "targets": {
+        "2027-01-10_marty-holoubek-shota-watanabe-47-prefecture-tour": {
+          "facts": {
+            "id": "2027-01-10_marty-holoubek-shota-watanabe-47-prefecture-tour",
+            "date": "2027-01-10",
+            "end_date": null,
+            "open": "19:00",
+            "start": "19:30",
+            "charge": "予約 ¥5,000 / 当日 ¥5,500",
+            "performers": [
+              {
+                "name": "マーティーホロベック"
+              },
+              {
+                "name": "渡辺翔太"
+              }
+            ],
+            "title": "マーティーホロベック&渡辺翔太47都道府県ツアー",
+            "event_type": "live",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "90ffdcde48cb43afdc33bc07c1a8578373a4c99a979b2e16247d77f000db29b2",
+          "observed_text": "Dolphin 1st Anniversary Special Live #8 / New-Year Special Live & Session / 渡辺翔太 × マーティ・ホロベック (SHOTA WATANABE / MARTY HOLOUBEK) / 2027.01.10 SUN / open 19:00 / start 19:30 / charge: with Reservation ¥5,000 / door ¥5,500."
+        }
+      }
     }
   ]
 }
