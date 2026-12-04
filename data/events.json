@@ -5342,16 +5342,16 @@
       "event_type": "live_session",
       "importance": "normal",
       "status": "published",
-      "open": null,
+      "open": "19:30",
       "start": "20:00",
       "charge": "Charge ¥4,000",
       "performers": [],
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "github_path": "",
-        "source": null,
+        "status": "ready",
+        "github_path": "assets/flyers/flyer_20261226-27_nakayama-takumi-special-2days.jpg",
+        "source": "event_flyer",
         "canva_design_id": null
       },
       "archive": {
@@ -5361,7 +5361,8 @@
         "youtube": "",
         "instagram": "",
         "external_links": []
-      }
+      },
+      "description": "DOLPHIN 1周年企画「中山拓海 Special 2days」の初日。サックス奏者・中山拓海を迎える年末のスペシャル・ジャムセッション。"
     },
     {
       "id": "2026-12-27_nakayama-takumi-2days-workshop",
@@ -5370,16 +5371,16 @@
       "event_type": "session",
       "importance": "normal",
       "status": "published",
-      "open": null,
+      "open": "12:30",
       "start": "13:00",
       "charge": "Charge ¥4,000",
       "performers": [],
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "github_path": "",
-        "source": null,
+        "status": "ready",
+        "github_path": "assets/flyers/flyer_20261226-27_nakayama-takumi-special-2days.jpg",
+        "source": "event_flyer",
         "canva_design_id": null
       },
       "archive": {
@@ -5389,7 +5390,8 @@
         "youtube": "",
         "instagram": "",
         "external_links": []
-      }
+      },
+      "description": "DOLPHIN 1周年企画「中山拓海 Special 2days」の2日目。サックス奏者・中山拓海によるスペシャルワークショップ「たくみの部屋」。"
     },
     {
       "id": "2027-04-15_sugadairo",
