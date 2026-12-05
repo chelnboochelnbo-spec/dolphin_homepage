@@ -5578,7 +5578,30 @@
           "name": "渡辺翔太"
         }
       ],
-      "description": "DOLPHIN 1周年企画 第8弾「New-Year Special Live & Session」。ピアニストの渡辺翔太とベーシストのマーティ・ホロベックを迎えます。",
+      "artist_profiles": [
+        {
+          "name": "渡辺翔太｜Piano",
+          "paragraphs": [
+            "1988年2月29日名古屋出身。",
+            "5歳から鍵盤を触り始める。父でありギタリストの渡辺のりおの影響で音楽に親しむ。14歳の頃に即興演奏に興味をもち、作曲も始める。2003年Donny Schwekendiek氏に師事。2004年から演奏活動を開始。",
+            "2016年からStereo Champに在籍し、3枚のアルバムをリリース。2018年、自身初のAlbum「Awareness」を発表。続いて2019年2nd Album「Folky Talkie」をリリースし、柳樂光隆氏のJapanese Jazz in 2010sに選出される。2021年コロナ禍の中COTTON CLUB公演をLive RecしたAlbum「Just a Tiny Music Sauce」をデジタルリリース。2022年ベーシストMarty Holoubekとのデュオ作品「Song For The Sun」をリリース。",
+            "2023年８月に4th Album「Landed on the Moon」を発表し、日本のみならずポーランドの音楽誌に特集されるなど、海外メディアでも高い評価を得る。近年は小柳ゆき、藤原さくら、Chara、MHRG、小袋成彬、新しい学校のリーダーズ、AINA THE END、土岐麻子、古内東子、モノンクルとも共演。制作においては「FINAL FANTASY Ⅶ　REBIRTH」楽曲アレンジ、演奏で参加。イギリスのGolden Joystick Award 2024でBest Sound Trackの部門で受賞。",
+            "2025年フジロックフェスティバル『森のピアノ』ステージでソロピアノで出演。2025、2026年ファッションブランド「TANAKA」のランウェイの音楽を作曲、編曲、演奏。2026年塚本晋也監督最新作「Mr.Nelson, Did You Kill People?」の音楽に参加。",
+            "現在、自身のプロジェクトを始めとして、Shota Watanabe＆Marty Holoubek Duo、Stereo Champ、Supの活動の傍ら、アーティストへのアレンジ、楽曲制作、演奏等でも活動。色彩感覚や情景に重きを置くピアノに、注目が集まっている。"
+          ]
+        },
+        {
+          "name": "マーティ・ホロベック｜Bass",
+          "paragraphs": [
+            "マーティ・ホロベックは、オーストラリア・南オーストラリア州アデレード出身、東京を拠点に活動するベーシスト／作曲家。10代でベースを始め、21歳でメルボルンへ移住。現地のジャズ、即興音楽、コンテンポラリー・ミュージックのシーンで精力的に活動した。",
+            "2018年に東京へ活動拠点を移して以来、日本のコンテンポラリー・ミュージック・シーンを代表する多才なベーシストの一人として、ジャズ、即興音楽、実験音楽、現代音楽、ポップスなど、ジャンルを横断して幅広く活動している。これまでにジム・オルーク、石橋英子、日野皓正、青葉市子、森山直太朗、TOMOO、角野隼斗、石若駿、藤原さくら、上原ひろみ、テイラー・アイグスティ、ジュリアス・ロドリゲス、ジョエル・ロス、デヴィッド・ブライアントらと共演・レコーディングを行うほか、日本のジャズ／実験音楽シーンを牽引する多くのアーティストと活動している。",
+            "SMTK、Answer to Rememberの主要メンバーとして活動する一方、井上銘、岡田拓郎、馬場智章、ermhoi、HIMI、a子、崎山蒼志、角銅真実、松丸契らとも継続的に共演。自身のリーダー活動では、Trio IからTrio Vまで、それぞれ異なるメンバーで構成された独立したトリオ・プロジェクトを展開し、現代ジャズ、作曲、即興を軸に、それぞれ異なる音楽的アプローチを追求している。",
+            "これまでに日本国内のみならず海外でも活動し、FUJI ROCK FESTIVAL、RISING SUN ROCK FESTIVAL、日本武道館、Blue Note Tokyo、Blue Note Beijing、Blue Note Shanghai、Cotton Club Tokyo、Singapore Jazz in July、Melbourne International Jazz Festival、FUJI & SUN、ドイツのRheingau Music Festivalなど、国内外の主要な会場・フェスティバルに出演している。",
+            "また、2019年および2020年には、NHK Eテレの子ども向け音楽番組『ムジカ・ピッコリーノ』のレギュラーメンバーとして出演。",
+            "アデレードで音楽の基礎を築き、メルボルンの豊かな音楽シーンで経験を積み、現在は東京を拠点に活動するホロベックは、ジャズ、実験音楽、ポップス、現代音楽の境界を自在に行き来しながら、ベースという楽器の可能性を追求し続けている。"
+          ]
+        }
+      ],
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",

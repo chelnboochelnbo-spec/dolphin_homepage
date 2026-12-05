@@ -31,6 +31,21 @@
       }
     },
     "description": {"type": ["string", "null"]},
+    "artist_profiles": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "paragraphs"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "paragraphs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"type": "string", "minLength": 1}
+          }
+        }
+      }
+    },
     "display": {
       "type": "object",
       "properties": {

@@ -83,6 +83,22 @@ def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
     return json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
 
 
+def render_artist_profiles(profiles: list[dict]) -> str:
+    if not profiles:
+        return ""
+    lines = [
+        '<section class="event-extra event-profiles" aria-labelledby="event-profiles-title">',
+        '<h2 id="event-profiles-title">出演者プロフィール</h2>',
+    ]
+    for profile in profiles:
+        lines.append('<article class="event-profile">')
+        lines.append(f'<h3>{escape(profile["name"])}</h3>')
+        lines.extend(f'<p>{escape(paragraph)}</p>' for paragraph in profile["paragraphs"])
+        lines.append('</article>')
+    lines.append('</section>')
+    return "\n".join(lines)
+
+
 def render(event: dict, artists_by_id: dict[str, dict]) -> str:
     start = date.fromisoformat(event["date"])
     end = event_end_date(event)
@@ -187,6 +203,9 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
     if description_html:
         lines.append(description_html)
     lines.extend([action, '</div>', '</div>'])
+    profiles_html = render_artist_profiles(event.get("artist_profiles") or [])
+    if profiles_html:
+        lines.append(profiles_html)
     if extras_html:
         lines.append(extras_html)
     lines.extend(['</main>', '<script src="/script.js"></script>', '</body>', '</html>'])

@@ -132,3 +132,8 @@
     .event-media { min-height: 0; }
     .event-flyer-empty { min-height: 280px; }
 }
+
+.event-profiles { max-width: 74ch; overflow-wrap: anywhere; }
+.event-profile + .event-profile { margin-top: 2.25rem; }
+.event-profile h3 { margin: 0 0 1rem; color: #eee; font-size: 1.2rem; }
+.event-profile p + p { margin-top: .9rem; }
