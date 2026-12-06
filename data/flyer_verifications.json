@@ -2442,6 +2442,62 @@
           "observed_text": "小西佑果コードレストリオ LIVE & SESSION / 2026-12-29 TUE / START 20:00 / MC ¥3,500 / Ts 寺井雄一 / Ds 岡田汐音 / Ba 小西佑果"
         }
       }
+    },
+    {
+      "review_id": "visual-20261206-groovy-live-session",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct pixel inspection",
+      "reviewed_at": "2026-12-06T03:32:40.090644+00:00",
+      "pixels_inspected": true,
+      "transcription": "GROOVY LIVE & SESSION / 2027 SATURDAY 01.23 / START 20:00 / CHARGE ¥2,500 / Sax 坂本勇斗 / Pf 矢田将大 / Gt 上田雄也 / Ba 麻生大稀 / Dr 永見拓也",
+      "image_path": "assets/flyers/flyer_20270123_groovy-live-session.jpg",
+      "image_sha256": "ba96f0130c73daf8d180244c4abb371854fb2ffc8fadfee1aeb7dc68bb6df74c",
+      "covered_dates": [
+        "2027-01-23"
+      ],
+      "targets": {
+        "2027-01-23_groovy-live-session": {
+          "facts": {
+            "id": "2027-01-23_groovy-live-session",
+            "date": "2027-01-23",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,500",
+            "performers": [
+              {
+                "instrument": "Sax",
+                "name": "坂本勇斗"
+              },
+              {
+                "instrument": "Pf",
+                "name": "矢田将大"
+              },
+              {
+                "instrument": "Gt",
+                "name": "上田雄也"
+              },
+              {
+                "instrument": "Ba",
+                "name": "麻生大稀"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "Groovy Live&Session",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "4c02364ccf0fe1cf1d363069d134f97070956df491bc9f2f7ec1f2558b83bd7d",
+          "observed_text": "GROOVY LIVE & SESSION / 2027 SATURDAY 01.23 / START 20:00 / CHARGE ¥2,500 / Sax 坂本勇斗 / Pf 矢田将大 / Gt 上田雄也 / Ba 麻生大稀 / Dr 永見拓也"
+        }
+      }
     }
   ]
 }

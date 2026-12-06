@@ -5655,9 +5655,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "editorial_design",
+        "github_path": "assets/flyers/flyer_20270123_groovy-live-session.jpg",
         "canva_design_id": null
       },
       "archive": {
