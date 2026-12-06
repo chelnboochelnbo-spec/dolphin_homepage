@@ -2395,6 +2395,53 @@
           "observed_text": "Dolphin 1st Anniversary Special Live #8 / New-Year Special Live & Session / 渡辺翔太 × マーティ・ホロベック (SHOTA WATANABE / MARTY HOLOUBEK) / 2027.01.10 SUN / open 19:00 / start 19:30 / charge: with Reservation ¥5,000 / door ¥5,500."
         }
       }
+    },
+    {
+      "review_id": "visual-20261206-yuka-konishi-chordless-trio",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct pixel inspection",
+      "reviewed_at": "2026-12-06T02:53:15+00:00",
+      "pixels_inspected": true,
+      "transcription": "小西佑果コードレストリオ LIVE & SESSION / 2026-12-29 TUE / START 20:00 / MC ¥3,500 / Ts 寺井雄一 / Ds 岡田汐音 / Ba 小西佑果",
+      "image_path": "assets/flyers/flyer_20261229_yuka-konishi-chordless-trio.jpg",
+      "image_sha256": "cec14090777b12a4227bc44526e0375ba3b6bd1c9e4bc1a4b5a844b12ab9f5e7",
+      "covered_dates": [
+        "2026-12-29"
+      ],
+      "targets": {
+        "2026-12-29_yuka-konishi-chordless-trio": {
+          "facts": {
+            "id": "2026-12-29_yuka-konishi-chordless-trio",
+            "date": "2026-12-29",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "MC ¥3,500",
+            "performers": [
+              {
+                "instrument": "Ts",
+                "name": "寺井雄一"
+              },
+              {
+                "instrument": "Ds",
+                "name": "岡田汐音"
+              },
+              {
+                "instrument": "Ba",
+                "name": "小西佑果"
+              }
+            ],
+            "title": "小西佑果コードレストリオ Live & Session",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "8c526e5e1b1a545502f38d1aa94f6709cc6aa3907db090d700019300051980a8",
+          "observed_text": "小西佑果コードレストリオ LIVE & SESSION / 2026-12-29 TUE / START 20:00 / MC ¥3,500 / Ts 寺井雄一 / Ds 岡田汐音 / Ba 小西佑果"
+        }
+      }
     }
   ]
 }

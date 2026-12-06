@@ -7092,6 +7092,47 @@
         "instagram": "",
         "external_links": []
       }
+    },
+    {
+      "id": "2026-12-29_yuka-konishi-chordless-trio",
+      "date": "2026-12-29",
+      "title": "小西佑果コードレストリオ Live & Session",
+      "event_type": "live_session",
+      "status": "published",
+      "open": null,
+      "start": "20:00",
+      "charge": "MC ¥3,500",
+      "performers": [
+        {
+          "instrument": "Ts",
+          "name": "寺井雄一"
+        },
+        {
+          "instrument": "Ds",
+          "name": "岡田汐音"
+        },
+        {
+          "instrument": "Ba",
+          "name": "小西佑果"
+        }
+      ],
+      "description": "",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "ready",
+        "source": "owner_supplied",
+        "github_path": "assets/flyers/flyer_20261229_yuka-konishi-chordless-trio.jpg",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
     }
   ]
 }
