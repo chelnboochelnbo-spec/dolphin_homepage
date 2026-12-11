@@ -5394,6 +5394,42 @@
       "description": "DOLPHIN 1周年企画「中山拓海 Special 2days」の2日目。サックス奏者・中山拓海によるスペシャルワークショップ「たくみの部屋」。"
     },
     {
+      "id": "2026-12-27_nasu-jinya-live-session",
+      "date": "2026-12-27",
+      "title": "那須仁哉企画 Live & Session",
+      "event_type": "live_session",
+      "status": "published",
+      "open": null,
+      "start": null,
+      "charge": "Charge ¥1,000",
+      "performers": [],
+      "description": "12月27日（日）夜のライブ＆セッション。開演時刻は決まり次第お知らせします。",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      },
+      "display": {
+        "detail_lines": [
+          {
+            "icon": "clock",
+            "text": "夜開催・開演時刻未定 / Evening event; start time TBA."
+          }
+        ]
+      }
+    },
+    {
       "id": "2027-04-15_sugadairo",
       "date": "2027-04-15",
       "title": "スガダイロー",
