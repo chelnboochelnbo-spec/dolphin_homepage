@@ -2550,6 +2550,59 @@
           "observed_text": "SATURDAY JAM SESSION; 2027.01.09 SAT; OPEN 19:00 / START 20:00; Sax 吉田茉莉花 / Pf 中口航志 / Ba 吉村葵 / Dr 永見拓也; 一般 ¥2,000＋2ドリンク／学生 ¥1,000＋1ドリンク; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F; 080-3895-0821."
         }
       }
+    },
+    {
+      "review_id": "visual-20261212-20261225-christmas",
+      "kind": "visual_review",
+      "reviewer": "ARIA visual review",
+      "reviewed_at": "2026-12-12T03:14:55.291Z",
+      "pixels_inspected": true,
+      "transcription": "A VERY JAZZY CHRISTMAS LIVE & SESSION; 2026.12.25 FRI; OPEN 19:00 / START 20:00; Vo 岩崎久美子 / Pf 安部誠彦 / Ba 中山とも / Dr 永見拓也; 一般 ¥2,000＋2ドリンクオーダー／学生 ¥1,000＋1ドリンクオーダー; JAZZ & BAR DOLPHIN; 石川県金沢市片町 2-13-11 ミリオンビル 4F.",
+      "image_path": "assets/flyers/flyer_20261225_a-very-jazzy-christmas.jpg",
+      "image_sha256": "533866d568a290840c4d2b4c522c126469b8cd55b79cf20f5b26718948f50c8d",
+      "covered_dates": [
+        "2026-12-25"
+      ],
+      "targets": {
+        "2026-12-25_a-very-jazzy-christmas": {
+          "facts": {
+            "id": "2026-12-25_a-very-jazzy-christmas",
+            "date": "2026-12-25",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Vo",
+                "name": "岩崎久美子"
+              },
+              {
+                "instrument": "Pf",
+                "name": "安部誠彦"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "A Very Jazzy Christmas",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "89f7258602b74039eeec342d286f144c35503ff98eac909a3f76cc47417c7a08",
+          "observed_text": "A VERY JAZZY CHRISTMAS LIVE & SESSION; 2026.12.25 FRI; OPEN 19:00 / START 20:00; Vo 岩崎久美子 / Pf 安部誠彦 / Ba 中山とも / Dr 永見拓也; 一般 ¥2,000＋2ドリンクオーダー／学生 ¥1,000＋1ドリンクオーダー; JAZZ & BAR DOLPHIN; 石川県金沢市片町 2-13-11 ミリオンビル 4F."
+        }
+      }
     }
   ]
 }

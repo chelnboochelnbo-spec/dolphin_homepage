@@ -7084,7 +7084,7 @@
       "title": "A Very Jazzy Christmas",
       "event_type": "live_session",
       "status": "published",
-      "open": null,
+      "open": "19:00",
       "start": "20:00",
       "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
       "performers": [
@@ -7111,9 +7111,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "owner_approved_flyer",
+        "github_path": "assets/flyers/flyer_20261225_a-very-jazzy-christmas.jpg",
         "canva_design_id": null
       },
       "archive": {
