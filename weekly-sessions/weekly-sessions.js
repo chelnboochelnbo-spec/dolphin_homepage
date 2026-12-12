@@ -6,7 +6,7 @@
   const jst = new Intl.DateTimeFormat('en', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' });
   const parts = Object.fromEntries(jst.formatToParts(new Date()).map(({type,value}) => [type,value]));
   const today = [parts.year, parts.month, parts.day].join('-');
-  const types = { jpop:'J-POP LIVE & SESSION', funk:'FUNK LIVE & SESSION', vocal:'JAZZ VOCAL SESSION' };
+  const types = { jpop:'POP SONG LIVE & SESSION', funk:'FUNK LIVE & SESSION', vocal:'JAZZ VOCAL SESSION' };
   const normalize = (s) => s.trim().replace(/\s+/g, ' ').toUpperCase();
   const jp = new Intl.DateTimeFormat('ja-JP', { year:'numeric', month:'numeric', day:'numeric', weekday:'short', timeZone:'Asia/Tokyo' });
   fetch('/schedule.html', {cache:'no-cache', credentials:'same-origin'})
