@@ -5399,11 +5399,11 @@
       "title": "那須仁哉企画 Live & Session",
       "event_type": "live_session",
       "status": "published",
-      "open": null,
-      "start": null,
+      "open": "19:00",
+      "start": "20:00",
       "charge": "Charge ¥1,000",
       "performers": [],
-      "description": "12月27日（日）夜のライブ＆セッション。開演時刻は決まり次第お知らせします。",
+      "description": "12月27日（日）夜のライブ＆セッション。",
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
@@ -5419,14 +5419,6 @@
         "youtube": "",
         "instagram": "",
         "external_links": []
-      },
-      "display": {
-        "detail_lines": [
-          {
-            "icon": "clock",
-            "text": "夜開催・開演時刻未定 / Evening event; start time TBA."
-          }
-        ]
       }
     },
     {
