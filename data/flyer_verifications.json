@@ -2498,6 +2498,58 @@
           "observed_text": "GROOVY LIVE & SESSION / 2027 SATURDAY 01.23 / START 20:00 / CHARGE ¥2,500 / Sax 坂本勇斗 / Pf 矢田将大 / Gt 上田雄也 / Ba 麻生大稀 / Dr 永見拓也"
         }
       }
+    },
+    {
+      "review_id": "visual-20261212-20270109-saturday-jam",
+      "kind": "visual_review",
+      "reviewer": "ARIA visual review",
+      "reviewed_at": "2026-12-12T11:56:00+09:00",
+      "pixels_inspected": true,
+      "transcription": "SATURDAY JAM SESSION; 2027.01.09 SAT; OPEN 19:00 / START 20:00; Sax 吉田茉莉花 / Pf 中口航志 / Ba 吉村葵 / Dr 永見拓也; 一般 ¥2,000＋2ドリンク／学生 ¥1,000＋1ドリンク; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F; 080-3895-0821.",
+      "image_path": "assets/flyers/flyer_20270109_saturday-jam-session.png",
+      "image_sha256": "477c24e2ad7141900c8fbc87cba9d3d93906c9f8e7d39e9728d52f2ed0c48fab",
+      "covered_dates": [
+        "2027-01-09"
+      ],
+      "targets": {
+        "2027-01-09_saturday-jam-session": {
+          "facts": {
+            "id": "2027-01-09_saturday-jam-session",
+            "date": "2027-01-09",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Sax",
+                "name": "吉田茉莉花"
+              },
+              {
+                "instrument": "Pf",
+                "name": "中口航志"
+              },
+              {
+                "instrument": "Ba",
+                "name": "吉村葵"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "Saturday Jam Session",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "d4402c1de96580d88a8bb66d5ba8033f5cda9d953b5ddc232e174e849d858b2c",
+          "observed_text": "SATURDAY JAM SESSION; 2027.01.09 SAT; OPEN 19:00 / START 20:00; Sax 吉田茉莉花 / Pf 中口航志 / Ba 吉村葵 / Dr 永見拓也; 一般 ¥2,000＋2ドリンク／学生 ¥1,000＋1ドリンク; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F; 080-3895-0821."
+        }
+      }
     }
   ]
 }
