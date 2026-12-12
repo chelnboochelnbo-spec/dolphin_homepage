@@ -40,12 +40,10 @@ class HomeCalendarTests(unittest.TestCase):
         html = render_calendar([], OPS, date(2028, 2, 1), ROOT)
         self.assertIn('data-calendar-date="2028-02-29"', html)
         self.assertIn('予定の登録なし', html)
-        self.assertEqual(html.count('<th scope="col">'), 42)
+        self.assertEqual(html.count('<th scope="col">'), 7)
+        self.assertIn('data-calendar-panel="2028-02"', html)
         self.assertNotIn('data-calendar-panel="2028-01"', html)
-        self.assertIn('data-calendar-panel="2028-07"', html)
-        self.assertNotIn('data-calendar-panel="2028-08"', html)
-        march = html.split('data-calendar-panel="2028-03"')[1]
-        self.assertNotIn('通常営業', march)
+        self.assertNotIn('data-calendar-panel="2028-03"', html)
 
     def test_idempotent_and_other_content_unchanged(self):
         source = '<head></head><body>BEFORE<!-- Top 3 Upcoming Schedule Items --><div>old</div><div style="text-align: center;">AFTER</div></body>'
