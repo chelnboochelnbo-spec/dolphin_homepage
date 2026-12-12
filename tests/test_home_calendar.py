@@ -36,8 +36,8 @@ class HomeCalendarTests(unittest.TestCase):
         self.assertIn('19:00–翌01:00', html)
         self.assertEqual(original, (events, ops))
 
-    def test_empty_future_not_invented_and_leap_day(self):
-        html = render_calendar([], OPS, date(2028, 2, 1), ROOT)
+    def test_no_future_events_keeps_only_current_month_and_leap_day(self):
+        html = render_calendar([], OPS, date(2028, 2, 10), ROOT)
         self.assertIn('data-calendar-date="2028-02-29"', html)
         self.assertIn('予定の登録なし', html)
         self.assertEqual(html.count('<th scope="col">'), 7)
