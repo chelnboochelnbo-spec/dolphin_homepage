@@ -1,24 +1,29 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {spawn,execFileSync}=require('node:child_process');
+const http=require('node:http'),https=require('node:https');
 const origin=process.env.CALENDAR_BASE_URL||'http://127.0.0.1:8766';
 const output=path.join(process.env.RUNNER_TEMP||process.env.TEMP||'/tmp','dolphin-calendar-previews');
 // The same explicit JST date drives the Python renderer and browser clock.
 // Include the original date, the first reported regression day, and a new year.
 const actualToday=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-12','2027-01-01'])];
-const events=JSON.parse(fs.readFileSync('data/events.json','utf8')).events;
-const operations=JSON.parse(fs.readFileSync('data/operations.json','utf8'));
-const tombstones=JSON.parse(fs.readFileSync('data/publication_tombstones.json','utf8')).events;
-const scheduledDates=events.filter(e=>['ready','published','archived'].includes(e.status)&&!e.cancelled&&!e.cancellation
-  &&!tombstones.some(t=>t.event_id===e.id||t.date===e.date&&t.title.trim().toLowerCase()===e.title.trim().toLowerCase()))
-  .map(e=>e.end_date||e.date).concat(Object.keys(operations.overrides));
 (async()=>{
  fs.mkdirSync(output,{recursive:true});
  const server=process.env.CALENDAR_BASE_URL?null:spawn(process.env.PYTHON||'python',['-m','http.server','8766','--bind','127.0.0.1'],{stdio:'ignore'});
  let browser;
  try{
-  for(let i=0;i<60;i++){try{if((await fetch(origin)).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
+  // Use HEAD to avoid aborting a large HTML body in Node's fetch parser.
+  const ping=()=>new Promise(resolve=>{
+   const client=origin.startsWith('https:')?https:http;
+   const req=client.request(origin,{method:'HEAD',timeout:1500,agent:false},res=>{
+    res.resume();resolve(res.statusCode>=200&&res.statusCode<400);
+   });
+   req.on('timeout',()=>req.destroy());req.on('error',()=>resolve(false));req.end();
+  });
+  let ready=false;
+  for(let i=0;i<60;i++){if(await ping()){ready=true;break;}await new Promise(r=>setTimeout(r,100));}
+  assert(ready,'Calendar fixture web server did not respond');
   browser=await chromium.launch({headless:true,...(process.env.EDGE_PATH?{executablePath:process.env.EDGE_PATH}:{})});
   for(const fixtureDate of fixtureDates){
    const fixtureHtml=execFileSync(process.env.PYTHON||'python',['-X','utf8','tests/home_calendar_fixture.py',fixtureDate],{encoding:'utf8',maxBuffer:10*1024*1024});
@@ -36,26 +41,21 @@ const scheduledDates=events.filter(e=>['ready','published','archived'].includes(
    assert.equal(await active().getAttribute('data-calendar-panel'),fixtureDate.slice(0,7));
    assert.equal(await active().locator('th').count(),7);
    const [year,month]=fixtureDate.slice(0,7).split('-').map(Number);
-   const latest=[fixtureDate,...scheduledDates].sort().at(-1);
-   const [lastYear,lastMonth]=latest.slice(0,7).split('-').map(Number);
-   const count=(lastYear-year)*12+lastMonth-month+1;
-   const months=Array.from({length:count},(_,i)=>new Date(Date.UTC(year,month-1+i,1)).toISOString().slice(0,7));
+   const months=Array.from({length:8},(_,i)=>new Date(Date.UTC(year,month-1+i,1)).toISOString().slice(0,7));
    const tabs=page.locator('[data-calendar-month]');
    assert.deepEqual(await tabs.evaluateAll(links=>links.map(a=>a.dataset.calendarMonth)),months);
    assert.deepEqual(await page.locator('[data-calendar-panel]').evaluateAll(panels=>panels.map(p=>p.dataset.calendarPanel)),months);
    assert(await page.locator('[data-calendar-step="-1"]').isDisabled());
-   if(months.length>1){
    await page.locator('[data-calendar-step="1"]').click();
    assert.equal(await active().getAttribute('data-calendar-panel'),months[1]);
    await page.locator('[data-calendar-step="-1"]').click();
    assert.equal(await active().getAttribute('data-calendar-panel'),months[0]);
    const second=tabs.nth(1);await second.focus();await page.keyboard.press('Enter');
    assert.equal(await active().getAttribute('data-calendar-panel'),months[1]);
-   await page.keyboard.press('ArrowRight');assert.equal(await active().getAttribute('data-calendar-panel'),months[Math.min(2,months.length-1)]);
+   await page.keyboard.press('ArrowRight');assert.equal(await active().getAttribute('data-calendar-panel'),months[2]);
    await page.keyboard.press('Home');assert.equal(await active().getAttribute('data-calendar-panel'),months[0]);
    assert(await page.locator('[data-calendar-step="-1"]').isDisabled());
    await page.keyboard.press('End');assert.equal(await active().getAttribute('data-calendar-panel'),months.at(-1));
-   }
    assert(await page.locator('[data-calendar-step="1"]').isDisabled());
    await page.locator('[data-calendar-today]').click();assert.equal(await active().getAttribute('data-calendar-panel'),months[0]);
    for(const [m,tests] of Object.entries({

@@ -54,26 +54,25 @@ class ClosurePolicyTests(unittest.TestCase):
             self.assertNotIn('休業', cells[value])
         self.assertEqual(original, (OPS, EVENTS))
 
-    def test_home_calendar_extends_to_latest_public_date_without_a_fixed_cap(self):
+    def test_home_calendar_fixed_eight_month_window(self):
         before = {'id': '2026-11-29_window-test', 'date': '2026-11-29',
                   'end_date': '2026-12-01', 'title': 'Window cross-month test', 'status': 'published'}
-        end = {'id': '2027-09-30_window-test', 'date': '2027-09-30',
-               'end_date': '2027-10-01', 'title': 'Window final event', 'status': 'published'}
-        draft = {'id': '2027-12-01_window-test', 'date': '2027-12-01',
-                 'title': 'Private draft', 'status': 'draft'}
-        cancelled = {'id': '2028-01-01_window-test', 'date': '2028-01-01',
-                     'title': 'Cancelled fixture', 'status': 'published', 'cancelled': True}
-        html = render_calendar([before, end, draft, cancelled], OPS, date(2026, 12, 31), ROOT)
-        months = ['2026-12'] + [f'2027-{m:02d}' for m in range(1, 11)]
+        end = {'id': '2027-07-31_window-test', 'date': '2027-07-31',
+               'end_date': '2027-08-01', 'title': 'Window final event', 'status': 'published'}
+        after = {'id': '2027-08-01_window-test', 'date': '2027-08-01',
+                 'title': 'Outside the window', 'status': 'published'}
+        html = render_calendar([before, end, after], OPS, date(2026, 12, 31), ROOT)
+        months = ['2026-12'] + [f'2027-{m:02d}' for m in range(1, 8)]
         self.assertEqual(re.findall(r'data-calendar-month="([^"]+)"', html), months)
         self.assertEqual(re.findall(r'data-calendar-panel="([^"]+)"', html), months)
         self.assertNotIn('data-calendar-date="2026-11-29"', html)
+        self.assertNotIn('data-calendar-date="2027-08-01"', html)
         self.assertIn('Window cross-month test', html)
         self.assertIn('Window final event', html)
-        self.assertNotIn('Private draft', html)
-        self.assertNotIn('Cancelled fixture', html)
-        rolled = render_calendar([end], OPS, date(2027, 1, 1), ROOT)
-        self.assertEqual(re.findall(r'data-calendar-panel="([^"]+)"', rolled), months[1:])
+        self.assertNotIn('Outside the window', html)
+        rolled = render_calendar([end, after], OPS, date(2027, 1, 1), ROOT)
+        self.assertEqual(re.findall(r'data-calendar-panel="([^"]+)"', rolled), months[1:] + ['2027-08'])
+        self.assertIn('Outside the window', rolled)
 
     def test_home_calendar_keeps_explicit_future_overrides_without_guessing_hours(self):
         ops = copy.deepcopy(OPS)
@@ -86,7 +85,7 @@ class ClosurePolicyTests(unittest.TestCase):
         self.assertIn('予定の登録なし', cells[day])
         self.assertNotIn('通常営業', cells[day])
         self.assertIn('休業', cells[override])
-        self.assertNotIn('data-calendar-panel="2028-03"', html)
+        self.assertNotIn('data-calendar-panel="2028-08"', html)
 
     def test_explicit_open_private_and_closure_priority(self):
         for state, label in [('open', '通常営業'), ('bar', '通常営業'), ('private', '貸切営業'), ('closed', '休業')]:
