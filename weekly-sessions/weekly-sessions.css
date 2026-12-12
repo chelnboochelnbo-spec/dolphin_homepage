@@ -83,3 +83,28 @@
   .ws-feature-copy,.ws-dates{padding-inline:15px}
 }
 @media(prefers-reduced-motion:reduce){.ws-jump a,.ws-teaser-days a{transition:none}}
+
+/* POP SONG repertoire: the approved song list lives in index.html, not in script. */
+.ws-pop-kicker{display:flex;flex-wrap:wrap;gap:3px 14px;margin-bottom:1rem!important;font-size:.84rem;font-weight:750;line-height:1.45}
+.ws-pop-kicker [lang="en"]{letter-spacing:.075em;color:#5b302b}
+.ws-pop-en{font-size:.89rem;color:#4c4843}
+.ws-repertoire{grid-column:1/-1;border-top:1px solid #d7d3cc;padding:clamp(19px,4vw,46px);background:#f8f6f2;scroll-margin-top:24px}
+.ws-repertoire .ws-eyebrow{color:#5b302b}
+.ws-repertoire h3{font-size:clamp(1.12rem,3vw,1.65rem);line-height:1.45;margin:.4rem 0 .75rem}
+.ws-repertoire p:not(.ws-eyebrow){margin:0 0 .5rem;max-width:43rem}
+.ws-repertoire .ws-repertoire-note{margin-bottom:1rem;font-size:.9rem;color:#5b302b}
+.ws-repertoire-era{border-top:1px solid #bfbbb4}
+.ws-repertoire-era:last-child{border-bottom:1px solid #bfbbb4}
+.ws-repertoire-era summary{cursor:pointer;min-height:48px;padding:10px 8px;font-weight:750}
+.ws-repertoire-era summary:hover,.ws-repertoire-era[open] summary{background:#edeae3}
+.ws-repertoire-count{margin-inline-start:.6em;color:#56524e;font-size:.82rem;font-weight:600}
+.ws-repertoire-tracks{margin:0;padding:0 8px 8px 2.6rem}
+.ws-repertoire-tracks li{padding:.42rem .3rem .42rem 0;border-top:1px solid #dedad3;overflow-wrap:anywhere;line-height:1.45}
+.ws-repertoire-tracks li::marker{color:#56524e;font-size:.8rem}
+.ws-repertoire-tracks strong,.ws-repertoire-tracks span{display:block}
+.ws-repertoire-tracks span{color:#504c46;font-size:.87rem}
+@media(min-width:691px){
+  .ws-repertoire-tracks strong,.ws-repertoire-tracks span{display:inline-block;vertical-align:top}
+  .ws-repertoire-tracks strong{inline-size:55%;padding-inline-end:.75rem}
+  .ws-repertoire-tracks span{inline-size:45%}
+}
