@@ -61,6 +61,9 @@ def validate_operations(operations: dict) -> None:
     for key in ('open', 'close'):
         if not re.fullmatch(r'(?:[01]\d|2[0-3]):[0-5]\d', str(hours.get(key, ''))):
             raise ValueError(f'Invalid standard_hours.{key}')
+    previews = operations.get('coming_soon', [])
+    if not isinstance(previews, list) or any(not isinstance(day, str) or date.fromisoformat(day).isoformat() != day for day in previews):
+        raise ValueError('Coming Soon dates must use YYYY-MM-DD')
     overrides = operations.get('overrides', {})
     if not isinstance(overrides, dict):
         raise ValueError('Operations overrides must be a date-keyed object')
@@ -115,6 +118,7 @@ def build_days(events: list[dict], operations: dict, today: date,
     """Fill today through the last published event/override month, never past days."""
     validate_operations(operations)
     overrides = operations.get('overrides', {})
+    previews = set(operations.get('coming_soon', []))
     visible = []
     for event in events:
         if not event_publishable(event, ROOT):
@@ -126,7 +130,8 @@ def build_days(events: list[dict], operations: dict, today: date,
         if end >= today:
             visible.append((start, end, event))
     visible.sort(key=lambda item: (item[0], item[2]['title'], item[2]['id']))
-    last_day = max([today] + [end for _, end, _ in visible] + [date.fromisoformat(day) for day in overrides])
+    last_day = max([today] + [end for _, end, _ in visible]
+                   + [date.fromisoformat(day) for day in overrides.keys() | previews])
     last_day = last_day.replace(day=calendar.monthrange(last_day.year, last_day.month)[1])
     hours = operations['standard_hours']
     close_prefix = '翌' if hours['close'] <= hours['open'] else ''
@@ -151,7 +156,9 @@ def build_days(events: list[dict], operations: dict, today: date,
                 else:
                     rows.append(operating_row(day, 'event', event['title'], '開催日・詳細はイベントページをご確認ください。', event['id']))
             if not rows:
-                if state not in {'open', 'bar'} and regular_closure(day, operations):
+                if day.isoformat() in previews:
+                    rows = [operating_row(day, 'coming-soon', 'Coming Soon')]
+                elif state not in {'open', 'bar'} and regular_closure(day, operations):
                     rows = [operating_row(day, 'closed', '休業')]
                 else:
                     rows = [operating_row(day, 'bar', '通常営業', normal_hours)]

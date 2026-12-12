@@ -120,3 +120,7 @@ Legacy flyers remain at repository root for compatibility.
 Menu content remains in `index.html` for now. Global visual variables are in `style.css` under `:root`.
 
 Do not modify generated HTML to change event or artist facts; update the structured data and let the pipeline regenerate it.
+
+## 8. Public schedule previews without event details
+
+Add date strings to `coming_soon` in `data/operations.json` only when approved for public preview. The homepage calendar and schedule show a non-bookable “Coming Soon” label, without creating an event page or changing business hours. A published event or an explicit closed/private override takes precedence. Remove the date when a preview is withdrawn or details are published; past previews do not display.

@@ -22,6 +22,7 @@ def render_calendar(events, operations, today, root):
     visible = sorted((e for e in events if event_publishable(e, root)),
                      key=lambda e: (e['date'], e.get('start') or '', e['id']))
     overrides = operations.get('overrides', {})
+    previews = set(operations.get('coming_soon', []))
     ends = [date.fromisoformat(e.get('end_date') or e['date']) for e in visible]
     horizon = max([today] + ends + [date.fromisoformat(d) for d in overrides])
     horizon = horizon.replace(day=calendar.monthrange(horizon.year, horizon.month)[1])
@@ -51,7 +52,7 @@ def render_calendar(events, operations, today, root):
                 matches = [e for e in visible if e['date'] <= iso <= (e.get('end_date') or e['date'])]
                 # A visible month is not evidence of confirmed future holiday hours.
                 closure_known = not holiday_calendar or day < rule_start or verified_from <= day <= verified_through
-                if not state and not matches and closure_known and regular_closure(day, operations):
+                if not state and not matches and not (day >= today and iso in previews) and closure_known and regular_closure(day, operations):
                     state = 'closed'
                 if state in {'closed', 'private'}:
                     content = '<span class="calendar-state">' + ('休業' if state == 'closed' else '貸切営業') + '</span>'
@@ -62,6 +63,9 @@ def render_calendar(events, operations, today, root):
                     content = ''.join('<a class="calendar-event" href="/events/' + escape(e['id'], quote=True) + '/">'
                                       + ('<small>' + escape(e['start']) + '</small>' if e.get('start') else '')
                                       + escape(e['title']) + '</a>' for e in matches)
+                elif day >= today and iso in previews:
+                    state = 'coming-soon'
+                    content = '<span class="calendar-state">Coming Soon</span>'
                 elif (not closure_known and not state) or day > horizon or day < today:
                     content = '<span class="calendar-empty">予定の登録なし</span>'
                 else:
