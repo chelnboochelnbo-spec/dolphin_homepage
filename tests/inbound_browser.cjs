@@ -65,6 +65,36 @@ fs.mkdirSync(out, { recursive: true });
       assert.equal(await page.locator('#event').inputValue(),'Normal');
       assert.deepEqual(errors,[]); await context.close();
     }
+    // Weekly pop session: native accordion, readable widths and touch/keyboard operation.
+    for (const width of [1440,390,320]) {
+      const phone = width < 600;
+      const context = await browser.newContext({viewport:{width,height:900},isMobile:phone,hasTouch:phone});
+      await context.route('**/*', route => new URL(route.request().url()).origin === origin ? route.continue() : route.abort());
+      const page = await context.newPage();
+      await page.goto(origin+'/weekly-sessions/#jpop',{waitUntil:'networkidle'});
+      assert.equal(await page.locator('#jpop h2').innerText(),'POP SONG LIVE & SESSION');
+      assert.match(await page.locator('.ws-repertoire-note').innerText(),/すべての楽曲に対応しているわけではありません/);
+      const groups=page.locator('#pop-repertoire details');
+      assert.equal(await groups.count(),4);
+      for (const group of await groups.all()) {
+        const button=group.locator('summary');
+        assert(await button.evaluate(el=>el.getBoundingClientRect().height>=44));
+        assert.equal(await group.evaluate(el=>el.open),false);
+        if (phone) await button.tap();
+        else { await button.focus(); await button.press('Enter'); }
+        assert.equal(await group.evaluate(el=>el.open),true);
+        const expected=Number((await button.locator('.ws-repertoire-count').innerText()).replace('曲',''));
+        assert(expected>0);
+        assert.equal(await group.locator('li:visible').count(),expected);
+        assert.equal(await group.locator('li > strong + span').count(),expected);
+        if (phone) await button.tap(); else await button.press('Enter');
+        assert.equal(await group.evaluate(el=>el.open),false);
+      }
+      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`Pop page overflow at ${width}`);
+      await page.locator('#pop-repertoire').screenshot({path:`${out}/pop-repertoire-${width}.png`});
+      await context.close();
+    }
+    console.log('PASS: POP SONG repertoire at 1440px / 390px / 320px; desktop keyboard and mobile touch.');
     for(const failed of ['events','operations','publication_tombstones']) {
       const context = await browser.newContext();
       await context.route('**/*', route => {
