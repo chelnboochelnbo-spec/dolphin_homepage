@@ -2755,6 +2755,59 @@
           "observed_text": "SESSION SERIES; JAZZ & BAR Dolphin; MONDAY; FREE IMPROVISATION SESSION; 2026.12.21 MON; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST PF 岩村入吹 / BA 中山とも / DR 永見拓也."
         }
       }
+    },
+    {
+      "review_id": "visual-20261212-the-jazz-heads-my-funniest-valentine",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct pixel inspection",
+      "reviewed_at": "2026-12-12T18:43:37+09:00",
+      "pixels_inspected": true,
+      "transcription": "THE JAZZ HEADS / My Funniest Valentine / 2027.02.05 FRI / Start 20:00 / Charge ¥2,000 / Gt Mojo Oda / Ba 板坂正豪 / Pf 佐藤千春 / Vo Etsuko / JAZZ & BAR DOLPHIN / 石川県金沢市片町2-13-11 ミリオンビル4F / no heart symbol",
+      "image_path": "assets/flyers/flyer_20270205_the-jazz-heads-my-funniest-valentine.png",
+      "image_sha256": "32676e9fb7f6f56475e9d9239ca81bbe01bf63701992760edfbd136f026f46b4",
+      "covered_dates": [
+        "2027-02-05"
+      ],
+      "targets": {
+        "2027-02-05_the-jazz-heads-my-funniest-valentine": {
+          "facts": {
+            "id": "2027-02-05_the-jazz-heads-my-funniest-valentine",
+            "date": "2027-02-05",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,000",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "Mojo Oda"
+              },
+              {
+                "instrument": "Ba",
+                "name": "板坂正豪"
+              },
+              {
+                "instrument": "Pf",
+                "name": "佐藤千春"
+              },
+              {
+                "instrument": "Vo",
+                "name": "Etsuko"
+              }
+            ],
+            "title": "The Jazz Heads「My Funniest Valentine」",
+            "event_type": "live",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": {
+              "subtitle": "（私の最高におかしくて愛しい人）"
+            }
+          },
+          "fingerprint": "836763c30aa16026863e6cf9425bc464d65ddd486126f6de92467a93e1324166",
+          "observed_text": "THE JAZZ HEADS / My Funniest Valentine / 2027.02.05 FRI / Start 20:00 / Charge ¥2,000 / Gt Mojo Oda / Ba 板坂正豪 / Pf 佐藤千春 / Vo Etsuko / JAZZ & BAR DOLPHIN / 石川県金沢市片町2-13-11 ミリオンビル4F / no heart symbol"
+        }
+      }
     }
   ]
 }
