@@ -5877,7 +5877,7 @@
       "status": "published",
       "open": null,
       "start": "20:00",
-      "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
+      "charge": "Charge ¥2,500 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
           "instrument": "Gt",
@@ -5892,15 +5892,19 @@
           "instrument": "Dr",
           "name": "永見拓也",
           "artist_id": "takuya-nagami"
+        },
+        {
+          "instrument": "Vo",
+          "name": "ARISA"
         }
       ],
       "description": "J-POPやシティポップを中心に、ホストのライブと参加型セッションを楽しむ夜。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "ready",
-        "source": "owner_template_date_cast_20261128",
-        "github_path": "assets/flyers/dolphin_2026-12-15_jpop.jpg",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
         "canva_design_id": null
       },
       "archive": {
