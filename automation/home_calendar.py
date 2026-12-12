@@ -13,8 +13,6 @@ def month_shift(day, offset):
     return date(year, month + 1, 1)
 
 
-HOME_CALENDAR_MONTHS = 6
-
 
 def render_calendar(events, operations, today, root):
     validate_operations(operations)
@@ -24,7 +22,8 @@ def render_calendar(events, operations, today, root):
     ends = [date.fromisoformat(e.get('end_date') or e['date']) for e in visible]
     horizon = max([today] + ends + [date.fromisoformat(d) for d in overrides])
     horizon = horizon.replace(day=calendar.monthrange(horizon.year, horizon.month)[1])
-    months = [month_shift(today, offset) for offset in range(HOME_CALENDAR_MONTHS)]
+    month_count = (horizon.year - today.year) * 12 + horizon.month - today.month + 1
+    months = [month_shift(today, offset) for offset in range(month_count)]
     holiday_rule = operations.get('closure_rule', {}) if operations.get('closed_policy') == 'sunday_holiday_end' else {}
     holiday_calendar = holiday_rule.get('holiday_calendar')
     if holiday_calendar:
@@ -74,7 +73,7 @@ def render_calendar(events, operations, today, root):
                       + ''.join(f'<th scope="col">{d}</th>' for d in ['日', '月', '火', '水', '木', '金', '土'])
                       + '</tr></thead><tbody>' + ''.join(weeks) + '</tbody></table></div></section>')
     return ('<div id="home-calendar" class="home-calendar">'
-            '<p class="calendar-note">当月を含む6か月の予定を表示しています。日付は営業開始日です。イベント名から詳細をご覧いただけます。</p>'
+            '<p class="calendar-note">当月から公開済みの予定がある最後の月まで表示しています。日付は営業開始日です。イベント名から詳細をご覧いただけます。</p>'
             '<div class="calendar-controls" hidden><button type="button" data-calendar-step="-1" aria-label="前の月">← 前月</button>'
             '<button type="button" data-calendar-today>今月</button><button type="button" data-calendar-step="1" aria-label="次の月">次月 →</button></div>'
             '<nav class="calendar-months" aria-label="表示する月">' + ''.join(tabs) + '</nav>'

@@ -7,6 +7,12 @@ const output=path.join(process.env.RUNNER_TEMP||process.env.TEMP||'/tmp','dolphi
 // Include the original date, the first reported regression day, and a new year.
 const actualToday=new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Tokyo',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
 const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-12','2027-01-01'])];
+const events=JSON.parse(fs.readFileSync('data/events.json','utf8')).events;
+const operations=JSON.parse(fs.readFileSync('data/operations.json','utf8'));
+const tombstones=JSON.parse(fs.readFileSync('data/publication_tombstones.json','utf8')).events;
+const scheduledDates=events.filter(e=>['ready','published','archived'].includes(e.status)&&!e.cancelled&&!e.cancellation
+  &&!tombstones.some(t=>t.event_id===e.id||t.date===e.date&&t.title.trim().toLowerCase()===e.title.trim().toLowerCase()))
+  .map(e=>e.end_date||e.date).concat(Object.keys(operations.overrides));
 (async()=>{
  fs.mkdirSync(output,{recursive:true});
  const server=process.env.CALENDAR_BASE_URL?null:spawn(process.env.PYTHON||'python',['-m','http.server','8766','--bind','127.0.0.1'],{stdio:'ignore'});
@@ -30,28 +36,34 @@ const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-1
    assert.equal(await active().getAttribute('data-calendar-panel'),fixtureDate.slice(0,7));
    assert.equal(await active().locator('th').count(),7);
    const [year,month]=fixtureDate.slice(0,7).split('-').map(Number);
-   const months=Array.from({length:6},(_,i)=>new Date(Date.UTC(year,month-1+i,1)).toISOString().slice(0,7));
+   const latest=[fixtureDate,...scheduledDates].sort().at(-1);
+   const [lastYear,lastMonth]=latest.slice(0,7).split('-').map(Number);
+   const count=(lastYear-year)*12+lastMonth-month+1;
+   const months=Array.from({length:count},(_,i)=>new Date(Date.UTC(year,month-1+i,1)).toISOString().slice(0,7));
    const tabs=page.locator('[data-calendar-month]');
    assert.deepEqual(await tabs.evaluateAll(links=>links.map(a=>a.dataset.calendarMonth)),months);
    assert.deepEqual(await page.locator('[data-calendar-panel]').evaluateAll(panels=>panels.map(p=>p.dataset.calendarPanel)),months);
    assert(await page.locator('[data-calendar-step="-1"]').isDisabled());
+   if(months.length>1){
    await page.locator('[data-calendar-step="1"]').click();
    assert.equal(await active().getAttribute('data-calendar-panel'),months[1]);
    await page.locator('[data-calendar-step="-1"]').click();
    assert.equal(await active().getAttribute('data-calendar-panel'),months[0]);
    const second=tabs.nth(1);await second.focus();await page.keyboard.press('Enter');
    assert.equal(await active().getAttribute('data-calendar-panel'),months[1]);
-   await page.keyboard.press('ArrowRight');assert.equal(await active().getAttribute('data-calendar-panel'),months[2]);
+   await page.keyboard.press('ArrowRight');assert.equal(await active().getAttribute('data-calendar-panel'),months[Math.min(2,months.length-1)]);
    await page.keyboard.press('Home');assert.equal(await active().getAttribute('data-calendar-panel'),months[0]);
    assert(await page.locator('[data-calendar-step="-1"]').isDisabled());
-   await page.keyboard.press('End');assert.equal(await active().getAttribute('data-calendar-panel'),months[5]);
+   await page.keyboard.press('End');assert.equal(await active().getAttribute('data-calendar-panel'),months.at(-1));
+   }
    assert(await page.locator('[data-calendar-step="1"]').isDisabled());
    await page.locator('[data-calendar-today]').click();assert.equal(await active().getAttribute('data-calendar-panel'),months[0]);
    for(const [m,tests] of Object.entries({
     '2026-10':[['2026-10-14','休業'],['2026-10-26','休業']],
     '2026-11':[['2026-11-17','休業'],['2026-11-18','休業']],
     '2026-12':[['2026-12-14','休業'],['2026-12-21','FREE IMPROVISATION SESSION'],['2026-12-28','通常営業']],
-    '2027-01':[['2027-01-02','休業']]
+    '2027-01':[['2027-01-02','休業']],
+    '2027-05':[['2027-05-03','通常営業'],['2027-05-05','通常営業'],['2027-05-09','通常営業']]
    })){
     if(!months.includes(m))continue;
     await page.locator(`[data-calendar-month="${m}"]`).click();
