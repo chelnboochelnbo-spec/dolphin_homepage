@@ -2444,14 +2444,14 @@
       }
     },
     {
-      "review_id": "visual-20261206-groovy-live-session",
+      "review_id": "visual-20261212-groovy-live-session-r2",
       "kind": "visual_review",
       "reviewer": "ARIA direct pixel inspection",
-      "reviewed_at": "2026-12-06T03:32:40.090644+00:00",
+      "reviewed_at": "2026-12-12T18:37:54+09:00",
       "pixels_inspected": true,
-      "transcription": "GROOVY LIVE & SESSION / 2027 SATURDAY 01.23 / START 20:00 / CHARGE ¥2,500 / Sax 坂本勇斗 / Pf 矢田将大 / Gt 上田雄也 / Ba 麻生大稀 / Dr 永見拓也",
-      "image_path": "assets/flyers/flyer_20270123_groovy-live-session.jpg",
-      "image_sha256": "ba96f0130c73daf8d180244c4abb371854fb2ffc8fadfee1aeb7dc68bb6df74c",
+      "transcription": "GROOVY LIVE & SESSION / 2027.01.23 SAT / OPEN 19:00 / START 20:00 / CHARGE ¥2,500 / Sax 坂本勇斗 / Pf 矢田将大 / Gt 上田雄也 / Ba 麻生大稀 / Dr 永見拓也 / JAZZ & BAR DOLPHIN / 石川県金沢市片町2-13-11 ミリオンビル4F",
+      "image_path": "assets/flyers/flyer_20270123_groovy-live-session_r2.png",
+      "image_sha256": "8465573f879b88d9de258a0fa9af2dea14f9f515f5e85719eed720d1fea2792b",
       "covered_dates": [
         "2027-01-23"
       ],
@@ -2461,7 +2461,7 @@
             "id": "2027-01-23_groovy-live-session",
             "date": "2027-01-23",
             "end_date": null,
-            "open": null,
+            "open": "19:00",
             "start": "20:00",
             "charge": "Charge ¥2,500",
             "performers": [
@@ -2494,8 +2494,8 @@
             "cancellation": null,
             "display": null
           },
-          "fingerprint": "4c02364ccf0fe1cf1d363069d134f97070956df491bc9f2f7ec1f2558b83bd7d",
-          "observed_text": "GROOVY LIVE & SESSION / 2027 SATURDAY 01.23 / START 20:00 / CHARGE ¥2,500 / Sax 坂本勇斗 / Pf 矢田将大 / Gt 上田雄也 / Ba 麻生大稀 / Dr 永見拓也"
+          "fingerprint": "e410ba7a8cb757a4e0dc8abb0b9fb9260a0458bb7b242ccd63b14b9c8aab29b6",
+          "observed_text": "GROOVY LIVE & SESSION / 2027.01.23 SAT / OPEN 19:00 / START 20:00 / CHARGE ¥2,500 / Sax 坂本勇斗 / Pf 矢田将大 / Gt 上田雄也 / Ba 麻生大稀 / Dr 永見拓也 / JAZZ & BAR DOLPHIN / 石川県金沢市片町2-13-11 ミリオンビル4F"
         }
       }
     },
