@@ -2706,6 +2706,55 @@
           "observed_text": "WEEKLY SESSIONS; JAZZ & BAR Dolphin; TUESDAY; POP SONG LIVE & SESSION; J-POP / CITY POP / WORLD POP; 2026.12.22 TUE; START 20:00; CHARGE ¥2,000 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST PF 黒川薫 / BA 中山とも / DR 永見拓也. Original design retained; title and subtitle updated."
         }
       }
+    },
+    {
+      "review_id": "visual-20261212-20261221-free-improvisation",
+      "kind": "visual_review",
+      "reviewer": "ARIA visual review",
+      "reviewed_at": "2026-12-12T08:57:24.277Z",
+      "pixels_inspected": true,
+      "transcription": "SESSION SERIES; JAZZ & BAR Dolphin; MONDAY; FREE IMPROVISATION SESSION; 2026.12.21 MON; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST PF 岩村入吹 / BA 中山とも / DR 永見拓也.",
+      "image_path": "assets/flyers/flyer_20261221_free-improvisation-session.png",
+      "image_sha256": "ec02376e4672c81d3a08b1b6e2a5e68718ca4c54fc67336f452386b043dd6e88",
+      "covered_dates": [
+        "2026-12-21"
+      ],
+      "targets": {
+        "2026-12-21_free-improvisation-session": {
+          "facts": {
+            "id": "2026-12-21_free-improvisation-session",
+            "date": "2026-12-21",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Pf",
+                "name": "岩村入吹"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "FREE IMPROVISATION SESSION",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "7193b416a23d446442ac1b267fe9ffeb41fe172fdf7f0749da1e8e783c8e9d87",
+          "observed_text": "SESSION SERIES; JAZZ & BAR Dolphin; MONDAY; FREE IMPROVISATION SESSION; 2026.12.21 MON; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST PF 岩村入吹 / BA 中山とも / DR 永見拓也."
+        }
+      }
     }
   ]
 }
