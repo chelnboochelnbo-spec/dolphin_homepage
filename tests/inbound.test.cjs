@@ -82,9 +82,14 @@ test('Google Form prefill contains only public event facts and uses verified ent
 });
 
 test('approved closures and December 28 opening agree with the operating schedule', () => {
-  for (const day of ['2026-11-17','2026-11-18','2026-12-14','2026-12-21','2027-01-18']) {
+  for (const day of ['2026-11-17','2026-11-18','2026-12-14','2027-01-18']) {
     assert.equal(operatingDay(day, data.events, operations).state, 'closed', day);
   }
+  const specialSession = operatingDay('2026-12-21', data.events, operations);
+  assert.equal(specialSession.state, 'event');
+  assert.deepEqual(specialSession.events.map(({id, open, start}) => ({id, open, start})), [
+    {id: '2026-12-21_free-improvisation-session', open: '19:00', start: '20:00'},
+  ]);
   assert.equal(operatingDay('2026-12-28', data.events, operations).state, 'bar');
   for (const day of ['2026-12-06','2026-12-09','2027-01-01','2027-01-06']) {
     assert.equal(operatingDay(day, data.events, operations).state, 'closed', day);
