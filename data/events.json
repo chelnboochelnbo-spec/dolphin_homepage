@@ -7335,6 +7335,54 @@
         "instagram": "",
         "external_links": []
       }
+    },
+    {
+      "id": "2027-02-05_the-jazz-heads-my-funniest-valentine",
+      "date": "2027-02-05",
+      "title": "The Jazz Heads「My Funniest Valentine💘」",
+      "event_type": "live",
+      "status": "published",
+      "open": null,
+      "start": null,
+      "charge": "Charge ¥2,000",
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "Mojo Oda"
+        },
+        {
+          "instrument": "Ba",
+          "name": "板坂正豪"
+        },
+        {
+          "instrument": "Pf",
+          "name": "佐藤千春"
+        },
+        {
+          "instrument": "Vo",
+          "name": "Etsuko"
+        }
+      ],
+      "description": "",
+      "display": {
+        "subtitle": "（私の最高におかしくて愛しい人）"
+      },
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
     }
   ]
 }
