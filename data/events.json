@@ -7242,6 +7242,34 @@
         "instagram": "",
         "external_links": []
       }
+    },
+    {
+      "id": "2027-01-09_saturday-jam-session",
+      "date": "2027-01-09",
+      "title": "Saturday Jam Session",
+      "event_type": "session",
+      "status": "published",
+      "open": "19:00",
+      "start": "20:00",
+      "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
+      "performers": [],
+      "description": "",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
     }
   ]
 }
