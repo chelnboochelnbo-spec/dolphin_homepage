@@ -2656,6 +2656,56 @@
           "observed_text": "WEEKLY SESSIONS; JAZZ & BAR Dolphin; TUESDAY; POP SONG LIVE & SESSION; J-POP / CITY POP / WORLD POP; 2026.12.15 TUE; START 20:00; CHARGE ¥2,500 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT 櫻井祐二 / BA 中山とも / DR 永見拓也 / VO ARISA. Existing artwork retained."
         }
       }
+    },
+    {
+      "review_id": "visual-20261212-20261222-pop-song",
+      "kind": "visual_review",
+      "reviewer": "ARIA visual review",
+      "reviewed_at": "2026-12-12T08:50:42.588Z",
+      "pixels_inspected": true,
+      "transcription": "WEEKLY SESSIONS; JAZZ & BAR Dolphin; TUESDAY; POP SONG LIVE & SESSION; J-POP / CITY POP / WORLD POP; 2026.12.22 TUE; START 20:00; CHARGE ¥2,000 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST PF 黒川薫 / BA 中山とも / DR 永見拓也. Original design retained; title and subtitle updated.",
+      "image_path": "assets/flyers/flyer_20261222_pop-song-live-session.png",
+      "image_sha256": "8e43e6d78779a73efb082eacd5f6bc189cf60a85731194ca9f662772e3fa748d",
+      "covered_dates": [
+        "2026-12-22"
+      ],
+      "targets": {
+        "2026-12-22_j-pop-live-session": {
+          "facts": {
+            "id": "2026-12-22_j-pop-live-session",
+            "date": "2026-12-22",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Pf",
+                "name": "黒川薫",
+                "artist_id": "kaoru-kurokawa"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "POP SONG LIVE & SESSION",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "496aebad7a598de04034c41d14335714228dc125c5e89854cbf3b06b1e20efdc",
+          "observed_text": "WEEKLY SESSIONS; JAZZ & BAR Dolphin; TUESDAY; POP SONG LIVE & SESSION; J-POP / CITY POP / WORLD POP; 2026.12.22 TUE; START 20:00; CHARGE ¥2,000 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST PF 黒川薫 / BA 中山とも / DR 永見拓也. Original design retained; title and subtitle updated."
+        }
+      }
     }
   ]
 }
