@@ -1,6 +1,7 @@
 const {chromium}=require('playwright');
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {spawn,execFileSync}=require('node:child_process');
+const http=require('node:http'),https=require('node:https');
 const origin=process.env.CALENDAR_BASE_URL||'http://127.0.0.1:8766';
 const output=path.join(process.env.RUNNER_TEMP||process.env.TEMP||'/tmp','dolphin-calendar-previews');
 // The same explicit JST date drives the Python renderer and browser clock.
@@ -12,7 +13,17 @@ const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-1
  const server=process.env.CALENDAR_BASE_URL?null:spawn(process.env.PYTHON||'python',['-m','http.server','8766','--bind','127.0.0.1'],{stdio:'ignore'});
  let browser;
  try{
-  for(let i=0;i<60;i++){try{if((await fetch(origin)).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
+  // Use HEAD to avoid aborting a large HTML body in Node's fetch parser.
+  const ping=()=>new Promise(resolve=>{
+   const client=origin.startsWith('https:')?https:http;
+   const req=client.request(origin,{method:'HEAD',timeout:1500,agent:false},res=>{
+    res.resume();resolve(res.statusCode>=200&&res.statusCode<400);
+   });
+   req.on('timeout',()=>req.destroy());req.on('error',()=>resolve(false));req.end();
+  });
+  let ready=false;
+  for(let i=0;i<60;i++){if(await ping()){ready=true;break;}await new Promise(r=>setTimeout(r,100));}
+  assert(ready,'Calendar fixture web server did not respond');
   browser=await chromium.launch({headless:true,...(process.env.EDGE_PATH?{executablePath:process.env.EDGE_PATH}:{})});
   for(const fixtureDate of fixtureDates){
    const fixtureHtml=execFileSync(process.env.PYTHON||'python',['-X','utf8','tests/home_calendar_fixture.py',fixtureDate],{encoding:'utf8',maxBuffer:10*1024*1024});
