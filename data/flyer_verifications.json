@@ -2603,6 +2603,59 @@
           "observed_text": "A VERY JAZZY CHRISTMAS LIVE & SESSION; 2026.12.25 FRI; OPEN 19:00 / START 20:00; Vo 岩崎久美子 / Pf 安部誠彦 / Ba 中山とも / Dr 永見拓也; 一般 ¥2,000＋2ドリンクオーダー／学生 ¥1,000＋1ドリンクオーダー; JAZZ & BAR DOLPHIN; 石川県金沢市片町 2-13-11 ミリオンビル 4F."
         }
       }
+    },
+    {
+      "review_id": "visual-20261212-20261215-pop-song",
+      "kind": "visual_review",
+      "reviewer": "ARIA visual review",
+      "reviewed_at": "2026-12-12T03:46:50.309Z",
+      "pixels_inspected": true,
+      "transcription": "WEEKLY SESSIONS; JAZZ & BAR Dolphin; TUESDAY; POP SONG LIVE & SESSION; J-POP / CITY POP / WORLD POP; 2026.12.15 TUE; START 20:00; CHARGE ¥2,500 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT 櫻井祐二 / BA 中山とも / DR 永見拓也 / VO ARISA. Existing artwork retained.",
+      "image_path": "assets/flyers/flyer_20261215_pop-song-live-session.png",
+      "image_sha256": "22907751235d7def5d079ba3166f3b7b52fee286a85a539560c053eb71828f5d",
+      "covered_dates": [
+        "2026-12-15"
+      ],
+      "targets": {
+        "2026-12-15_j-pop-live-session": {
+          "facts": {
+            "id": "2026-12-15_j-pop-live-session",
+            "date": "2026-12-15",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,500 2Drink Order / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "櫻井祐二"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              },
+              {
+                "instrument": "Vo",
+                "name": "ARISA"
+              }
+            ],
+            "title": "POP SONG LIVE & SESSION",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "62cd0a0c8576f8c7a317930471fcab7f3e71e2872b5310a5b71fed6e980f046e",
+          "observed_text": "WEEKLY SESSIONS; JAZZ & BAR Dolphin; TUESDAY; POP SONG LIVE & SESSION; J-POP / CITY POP / WORLD POP; 2026.12.15 TUE; START 20:00; CHARGE ¥2,500 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT 櫻井祐二 / BA 中山とも / DR 永見拓也 / VO ARISA. Existing artwork retained."
+        }
+      }
     }
   ]
 }
