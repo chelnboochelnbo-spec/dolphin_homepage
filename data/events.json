@@ -7432,6 +7432,47 @@
         "instagram": "",
         "external_links": []
       }
+    },
+    {
+      "id": "2027-01-15_song-in-motion",
+      "date": "2027-01-15",
+      "title": "SONG IN MOTION",
+      "event_type": "live_session",
+      "status": "published",
+      "open": "19:00",
+      "start": "20:00",
+      "charge": "Music Charge ¥2,000",
+      "performers": [
+        {
+          "instrument": "Vo",
+          "name": "花川典江"
+        },
+        {
+          "instrument": "Pf",
+          "name": "村中千晶"
+        },
+        {
+          "instrument": "Ba",
+          "name": "川東優紀"
+        }
+      ],
+      "description": "花川典江の歌に、村中千晶のピアノと川東優紀のベースが応える、3人のライブ＆セッション。演奏での参加も、ライブ鑑賞のみのご来店も歓迎です。",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "ready",
+        "source": "owner_approved_flyer",
+        "github_path": "assets/flyers/flyer_20270115_song-in-motion.png",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
     }
   ]
 }

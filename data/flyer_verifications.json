@@ -2808,6 +2808,53 @@
           "observed_text": "THE JAZZ HEADS / My Funniest Valentine / 2027.02.05 FRI / Start 20:00 / Charge ¥2,000 / Gt Mojo Oda / Ba 板坂正豪 / Pf 佐藤千春 / Vo Etsuko / JAZZ & BAR DOLPHIN / 石川県金沢市片町2-13-11 ミリオンビル4F / no heart symbol"
         }
       }
+    },
+    {
+      "review_id": "visual-20261213-song-in-motion",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct pixel inspection",
+      "reviewed_at": "2026-12-13T10:48:05+09:00",
+      "pixels_inspected": true,
+      "transcription": "SONG IN MOTION / LIVE & SESSION / 2027.01.15 FRI / OPEN 19:00 / START 20:00 / MUSIC CHARGE ¥2,000 / Vo 花川典江 / Pf 村中千晶 / Ba 川東優紀 / JAZZ & BAR DOLPHIN / 石川県金沢市片町2-13-11 ミリオンビル4F",
+      "image_path": "assets/flyers/flyer_20270115_song-in-motion.png",
+      "image_sha256": "bdf1ff8680c683bdb91e8125a0578e10d70797a39dd004cbcdca1ca27715c2d4",
+      "covered_dates": [
+        "2027-01-15"
+      ],
+      "targets": {
+        "2027-01-15_song-in-motion": {
+          "facts": {
+            "id": "2027-01-15_song-in-motion",
+            "date": "2027-01-15",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Music Charge ¥2,000",
+            "performers": [
+              {
+                "instrument": "Vo",
+                "name": "花川典江"
+              },
+              {
+                "instrument": "Pf",
+                "name": "村中千晶"
+              },
+              {
+                "instrument": "Ba",
+                "name": "川東優紀"
+              }
+            ],
+            "title": "SONG IN MOTION",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "2d250c8717f9347b3557f6c57ae14ec695e758f0350ee5590268cf2a8e6495d7",
+          "observed_text": "SONG IN MOTION / LIVE & SESSION / 2027.01.15 FRI / OPEN 19:00 / START 20:00 / MUSIC CHARGE ¥2,000 / Vo 花川典江 / Pf 村中千晶 / Ba 川東優紀 / JAZZ & BAR DOLPHIN / 石川県金沢市片町2-13-11 ミリオンビル4F"
+        }
+      }
     }
   ]
 }
