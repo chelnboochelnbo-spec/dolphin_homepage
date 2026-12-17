@@ -62,12 +62,12 @@ const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-1
     '2026-10':[['2026-10-14','休業'],['2026-10-26','休業']],
     '2026-11':[['2026-11-17','休業'],['2026-11-18','休業']],
     '2026-12':[['2026-12-14','休業'],['2026-12-21','FREE IMPROVISATION SESSION'],['2026-12-28','通常営業']],
-    '2027-01':[['2027-01-02','休業']],
-    '2027-05':[['2027-05-03','通常営業'],['2027-05-05','通常営業'],['2027-05-09','通常営業']]
+    '2027-01':[['2027-01-02','休業'],['2027-01-11','休業'],['2027-01-18','FREE IMPROVISATION SESSION'],['2027-01-25','FREE IMPROVISATION SESSION']],
+    '2027-05':[['2027-05-03','通常営業'],['2027-05-05','FUNK LIVE & SESSION'],['2027-05-09','通常営業']]
    })){
     if(!months.includes(m))continue;
     await page.locator(`[data-calendar-month="${m}"]`).click();
-    for(const [day,label] of tests) assert((await page.locator(`[data-calendar-date="${day}"]`).innerText()).includes(label));
+    for(const [day,label] of tests) assert((await page.locator(`[data-calendar-date="${day}"]`).innerText()).includes(label), `${day} should show ${label}`);
     if(m==='2027-01')assert(!(await page.locator('[data-calendar-date="2027-01-02"]').innerText()).includes('Saturday Jam'));
    }
    const linkFixture=months.includes('2026-11')?['2026-11','2026-11-28_balloon-vine-trio','Balloon vine Trio']:
