@@ -189,7 +189,14 @@ class Migration(unittest.TestCase):
             if event['date']>='2026-10-07' and event['title'] in {
                 'Kiraku Jam','Open Groove Night Jam Session','Saturday Jam Session 2','Monthly Voices 〜Vocal Session〜'}:
                 with self.subTest(event=event['id']):
-                    if event['id'] in policy_artwork_holds:
+                    if (event['title'] == 'Saturday Jam Session 2'
+                            and event['date'] >= '2027-04-01'
+                            and event.get('flyer', {}).get('status') == 'missing'):
+                        # Dates can publish without artwork; never publish an absent or unapproved image.
+                        self.assertEqual(event['status'], 'published')
+                        self.assertFalse(event['flyer']['github_path'])
+                        self.assertFalse(guard.website_decision(event).allowed)
+                    elif event['id'] in policy_artwork_holds:
                         self.assertIn('1Drink Order', event['charge'])
                         self.assertFalse(guard.website_decision(event).allowed)
                     else:
