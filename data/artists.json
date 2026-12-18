@@ -1215,11 +1215,16 @@
       "artist_name_en": "Ko Omura",
       "instrument": "Drums",
       "photo": "",
-      "profile": "ドラマー、タブラ奏者。ジャズとインド音楽の両方を学び、国内外で演奏。DOLPHINでの出演は下記の公演履歴に掲載。",
+      "profile": "ドラマー、タブラ奏者。ジャズとインド音楽の両方を学び、国内外で演奏。DOLPHINでは古谷淳トリオに出演し、リズムのワークショップでは講師を務めた。",
       "website": "https://kojazz0829.wixsite.com/1981/about-1-c1r5k",
       "instagram": "",
       "youtube": "",
       "appearances": [
+        {
+          "date": "2026-06-28",
+          "event_title": "Rhythm Workshop",
+          "event_url": "/events/2026-06-28_legacy-ca0767d750/"
+        },
         {
           "date": "2026-04-24",
           "event_title": "古谷淳トリオ",
@@ -2103,8 +2108,8 @@
       "artist_name_en": "Grigoris Theodoridis",
       "instrument": "Bass",
       "photo": "",
-      "profile": "ベーシスト。DOLPHINの公演「MIKIKO & GRIGORIS TRIO JAPAN TOUR 2026」に演奏で参加。",
-      "website": "",
+      "profile": "ギリシャ出身のコントラバス奏者。オランダのハーグ王立音楽院でジャズを学び、自身のトリオで『Green of Silence』を発表。DOLPHINでは永武幹子、服部正嗣とのトリオで出演。",
+      "website": "https://iridamusic.eu/el/artist/grigoris-theodoridis-2/",
       "instagram": "",
       "youtube": "",
       "appearances": [
@@ -2351,6 +2356,24 @@
           "date": "2026-12-16",
           "event_title": "FUNK LIVE & SESSION",
           "event_url": "/events/2026-12-16_funk-live-session/"
+        }
+      ]
+    },
+    {
+      "id": "artist-hayato-yokoyama",
+      "artist_name": "横山隼斗",
+      "artist_name_en": "",
+      "instrument": "Drums",
+      "photo": "",
+      "profile": "ドラマー。DOLPHINでは宇野秀哉（ピアノ）、帆苅拓哉（ベース）とBalloon vine Trioで出演。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "event_title": "Balloon vine Trio",
+          "event_url": "/events/2026-11-28_balloon-vine-trio/"
         }
       ]
     }
