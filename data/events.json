@@ -5424,25 +5424,34 @@
     {
       "id": "2027-04-15_sugadairo",
       "date": "2027-04-15",
-      "title": "スガダイロー",
+      "title": "スガダイロートリオ",
       "event_type": "live",
       "status": "published",
-      "open": null,
-      "start": null,
-      "charge": null,
+      "open": "19:00",
+      "start": "20:00",
+      "charge": "前売り ¥4,500 / 当日 ¥5,000",
       "performers": [
         {
+          "instrument": "Pf",
           "name": "スガダイロー",
           "artist_id": "sugadairo"
+        },
+        {
+          "instrument": "Ba",
+          "name": "東保 光"
+        },
+        {
+          "instrument": "Dr",
+          "name": "服部正嗣"
         }
       ],
-      "description": "",
+      "description": "スガダイロー（ピアノ）、東保 光（ベース）、服部正嗣（ドラム）によるトリオ。フリージャズを軸に、三人が音を受け渡しながら、その場で演奏を組み立てます。金沢・片町のDOLPHINで、三人の即興を間近でお聴きください。",
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "owner_approved_flyer",
+        "github_path": "assets/flyers/flyer_20270415_sugadairo-trio.png",
         "canva_design_id": null
       },
       "archive": {

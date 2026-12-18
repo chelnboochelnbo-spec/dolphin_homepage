@@ -3015,6 +3015,54 @@
           "observed_text": "POP SONG LIVE & SESSION / J-POP / CITY POP / WORLD POP / 2027.01.26 TUE / START 20:00 / CHARGE ¥2,500 + 2 DRINK ORDER / STUDENT ¥1,000 + 1 DRINK ORDER / Gt 櫻井祐二 / Ba 中山とも / Dr 永見拓也 / Vo ARISA"
         }
       }
+    },
+    {
+      "review_id": "visual-20261218-2027-04-15-sugadairo-trio",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct pixel inspection of owner-approved original",
+      "reviewed_at": "2026-12-18T04:54:26.350Z",
+      "pixels_inspected": true,
+      "transcription": "スガダイロートリオ / 2027.04.15 THU / 開場 19:00 開演 20:00 / 前売り ¥4,500 当日 ¥5,000 / スガダイロー / Dairo Suga – Piano / 東保 光 / Hikaru Toho – Bass / 服部正嗣 / Masatsugu Hattori – Drums / JAZZ & BAR DOLPHIN",
+      "image_path": "assets/flyers/flyer_20270415_sugadairo-trio.png",
+      "image_sha256": "4d720844a3eef54acddeda217bda6b55f87fa16f8db40015fb5c8fa64f2b47fe",
+      "covered_dates": [
+        "2027-04-15"
+      ],
+      "targets": {
+        "2027-04-15_sugadairo": {
+          "facts": {
+            "id": "2027-04-15_sugadairo",
+            "date": "2027-04-15",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "前売り ¥4,500 / 当日 ¥5,000",
+            "performers": [
+              {
+                "instrument": "Pf",
+                "name": "スガダイロー",
+                "artist_id": "sugadairo"
+              },
+              {
+                "instrument": "Ba",
+                "name": "東保 光"
+              },
+              {
+                "instrument": "Dr",
+                "name": "服部正嗣"
+              }
+            ],
+            "title": "スガダイロートリオ",
+            "event_type": "live",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "8cee4010fed13081fee91461c38d0f3e9b2971980314225a75b1ae9afec6a236",
+          "observed_text": "スガダイロートリオ / 2027.04.15 THU / 開場 19:00 開演 20:00 / 前売り ¥4,500 当日 ¥5,000 / スガダイロー / Dairo Suga – Piano / 東保 光 / Hikaru Toho – Bass / 服部正嗣 / Masatsugu Hattori – Drums / JAZZ & BAR DOLPHIN"
+        }
+      }
     }
   ]
 }
