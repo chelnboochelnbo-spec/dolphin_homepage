@@ -5952,7 +5952,7 @@
         "mode": "human",
         "status": "ready",
         "source": "owner_approved_flyer",
-        "github_path": "assets/flyers/flyer_20261222_pop-song-live-session.png",
+        "github_path": "assets/flyers/flyer_20261222_pop-song_2500-approved.png",
         "canva_design_id": null
       },
       "archive": {
@@ -6122,9 +6122,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "owner_approved_flyer",
+        "github_path": "assets/flyers/flyer_20270112_pop-song_2500-approved.png",
         "canva_design_id": null
       },
       "archive": {
@@ -6290,9 +6290,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "owner_approved_flyer",
+        "github_path": "assets/flyers/flyer_20270126_pop-song_2500-approved.png",
         "canva_design_id": null
       },
       "archive": {

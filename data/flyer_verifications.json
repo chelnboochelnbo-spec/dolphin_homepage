@@ -2855,6 +2855,166 @@
           "observed_text": "SONG IN MOTION / LIVE & SESSION / 2027.01.15 FRI / OPEN 19:00 / START 20:00 / MUSIC CHARGE ¥2,000 / Vo 花川典江 / Pf 村中千晶 / Ba 川東優紀 / JAZZ & BAR DOLPHIN / 石川県金沢市片町2-13-11 ミリオンビル4F"
         }
       }
+    },
+    {
+      "review_id": "visual-20261218-2026-12-22_j-pop-live-session-2500",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct pixel inspection",
+      "reviewed_at": "2026-12-18T13:26:38+09:00",
+      "pixels_inspected": true,
+      "transcription": "POP SONG LIVE & SESSION / J-POP / CITY POP / WORLD POP / 2026.12.22 TUE / START 20:00 / CHARGE ¥2,500 + 2 DRINK ORDER / STUDENT ¥1,000 + 1 DRINK ORDER / Vo すぎせの / Pf 黒川薫 / Ba 中山とも / Dr 永見拓也",
+      "image_path": "assets/flyers/flyer_20261222_pop-song_2500-approved.png",
+      "image_sha256": "eeb6185ca8e03411dc2a491577df57dde50aa80e22ddfd026bc35c846559a10e",
+      "covered_dates": [
+        "2026-12-22"
+      ],
+      "targets": {
+        "2026-12-22_j-pop-live-session": {
+          "facts": {
+            "id": "2026-12-22_j-pop-live-session",
+            "date": "2026-12-22",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,500 2Drink Order / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Vo",
+                "name": "すぎせの"
+              },
+              {
+                "instrument": "Pf",
+                "name": "黒川薫",
+                "artist_id": "kaoru-kurokawa"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "POP SONG LIVE & SESSION",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "703be205104e6509b64494426c294d93669d58de968a8667e8c3885de860b482",
+          "observed_text": "POP SONG LIVE & SESSION / J-POP / CITY POP / WORLD POP / 2026.12.22 TUE / START 20:00 / CHARGE ¥2,500 + 2 DRINK ORDER / STUDENT ¥1,000 + 1 DRINK ORDER / Vo すぎせの / Pf 黒川薫 / Ba 中山とも / Dr 永見拓也"
+        }
+      }
+    },
+    {
+      "review_id": "visual-20261218-2027-01-12_j-pop-live-session-2500",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct pixel inspection",
+      "reviewed_at": "2026-12-18T13:26:38+09:00",
+      "pixels_inspected": true,
+      "transcription": "POP SONG LIVE & SESSION / J-POP / CITY POP / WORLD POP / 2027.01.12 TUE / START 20:00 / CHARGE ¥2,500 + 2 DRINK ORDER / STUDENT ¥1,000 + 1 DRINK ORDER / Gt 櫻井祐二 / Ba 中山とも / Dr 永見拓也 / Vo ARISA",
+      "image_path": "assets/flyers/flyer_20270112_pop-song_2500-approved.png",
+      "image_sha256": "43f5f62485955ad3f3e673aa276fca6f58e65c0562e39365fe8098e822444b06",
+      "covered_dates": [
+        "2027-01-12"
+      ],
+      "targets": {
+        "2027-01-12_j-pop-live-session": {
+          "facts": {
+            "id": "2027-01-12_j-pop-live-session",
+            "date": "2027-01-12",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,500 2Drink Order / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "櫻井祐二"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              },
+              {
+                "instrument": "Vo",
+                "name": "ARISA"
+              }
+            ],
+            "title": "POP SONG LIVE & SESSION",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "e2556527f10d28f59c96f9ec6b8493b1734e4c0574e5a64fecd2fd3c7d0d1e32",
+          "observed_text": "POP SONG LIVE & SESSION / J-POP / CITY POP / WORLD POP / 2027.01.12 TUE / START 20:00 / CHARGE ¥2,500 + 2 DRINK ORDER / STUDENT ¥1,000 + 1 DRINK ORDER / Gt 櫻井祐二 / Ba 中山とも / Dr 永見拓也 / Vo ARISA"
+        }
+      }
+    },
+    {
+      "review_id": "visual-20261218-2027-01-26_j-pop-live-session-2500",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct pixel inspection",
+      "reviewed_at": "2026-12-18T13:26:38+09:00",
+      "pixels_inspected": true,
+      "transcription": "POP SONG LIVE & SESSION / J-POP / CITY POP / WORLD POP / 2027.01.26 TUE / START 20:00 / CHARGE ¥2,500 + 2 DRINK ORDER / STUDENT ¥1,000 + 1 DRINK ORDER / Gt 櫻井祐二 / Ba 中山とも / Dr 永見拓也 / Vo ARISA",
+      "image_path": "assets/flyers/flyer_20270126_pop-song_2500-approved.png",
+      "image_sha256": "d31bdaa48824714ee3fd2664988d52427c4efe45137ec9f30e5165a2f3432a32",
+      "covered_dates": [
+        "2027-01-26"
+      ],
+      "targets": {
+        "2027-01-26_j-pop-live-session": {
+          "facts": {
+            "id": "2027-01-26_j-pop-live-session",
+            "date": "2027-01-26",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,500 2Drink Order / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "櫻井祐二"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              },
+              {
+                "instrument": "Vo",
+                "name": "ARISA"
+              }
+            ],
+            "title": "POP SONG LIVE & SESSION",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "822abb108c2344ab4332a14927fbf4b7a0024b447f08b3da7fa999384dae1f50",
+          "observed_text": "POP SONG LIVE & SESSION / J-POP / CITY POP / WORLD POP / 2027.01.26 TUE / START 20:00 / CHARGE ¥2,500 + 2 DRINK ORDER / STUDENT ¥1,000 + 1 DRINK ORDER / Gt 櫻井祐二 / Ba 中山とも / Dr 永見拓也 / Vo ARISA"
+        }
+      }
     }
   ]
 }
