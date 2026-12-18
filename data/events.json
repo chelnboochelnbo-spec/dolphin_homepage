@@ -4675,6 +4675,82 @@
       }
     },
     {
+      "id": "2027-02-01_free-improvisation-session",
+      "date": "2027-02-01",
+      "title": "FREE IMPROVISATION SESSION",
+      "event_type": "session",
+      "status": "published",
+      "open": "19:00",
+      "start": "20:00",
+      "charge": "チャージ ¥2,000",
+      "performers": [
+        {
+          "instrument": "Pf",
+          "name": "岩村入吹"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
+        }
+      ],
+      "description": "自由な即興演奏を楽しむジャムセッション。聴くだけのご来店も歓迎です。",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
+    },
+    {
+      "id": "2027-02-08_free-improvisation-session",
+      "date": "2027-02-08",
+      "title": "FREE IMPROVISATION SESSION",
+      "event_type": "session",
+      "status": "published",
+      "open": "19:00",
+      "start": "20:00",
+      "charge": "チャージ ¥2,000",
+      "performers": [
+        {
+          "instrument": "Pf",
+          "name": "岩村入吹"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
+        }
+      ],
+      "description": "自由な即興演奏を楽しむジャムセッション。聴くだけのご来店も歓迎です。",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
+    },
+    {
       "id": "2027-02-06_saturday-jam-session-1",
       "date": "2027-02-13",
       "title": "Saturday Jam Session 1",
@@ -4728,6 +4804,44 @@
         }
       ],
       "description": "",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
+    },
+    {
+      "id": "2027-02-15_free-improvisation-session",
+      "date": "2027-02-15",
+      "title": "FREE IMPROVISATION SESSION",
+      "event_type": "session",
+      "status": "published",
+      "open": "19:00",
+      "start": "20:00",
+      "charge": "チャージ ¥2,000",
+      "performers": [
+        {
+          "instrument": "Pf",
+          "name": "岩村入吹"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
+        }
+      ],
+      "description": "自由な即興演奏を楽しむジャムセッション。聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
