@@ -6699,6 +6699,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "鳥内 海治志"
+        },
+        {
           "instrument": "Ba",
           "name": "中山とも",
           "artist_id": "tomo-nakayama"
@@ -6709,7 +6713,7 @@
           "artist_id": "takuya-nagami"
         }
       ],
-      "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。\nベース・ドラム以外の出演者は決まり次第お知らせします。",
+      "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。\n追加の出演者は決まり次第お知らせします。",
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
@@ -7027,6 +7031,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "鳥内 海治志"
+        },
+        {
           "instrument": "Ba",
           "name": "中山とも",
           "artist_id": "tomo-nakayama"
@@ -7037,7 +7045,7 @@
           "artist_id": "takuya-nagami"
         }
       ],
-      "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。\nベース・ドラム以外の出演者は決まり次第お知らせします。",
+      "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。\n追加の出演者は決まり次第お知らせします。",
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
@@ -8014,6 +8022,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "鳥内 海治志"
+        },
+        {
           "instrument": "Dr",
           "name": "永見拓也",
           "artist_id": "takuya-nagami"
@@ -8502,6 +8514,10 @@
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
+        {
+          "instrument": "Gt",
+          "name": "鳥内 海治志"
+        },
         {
           "instrument": "Dr",
           "name": "永見拓也",
@@ -8995,6 +9011,10 @@
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
+        {
+          "instrument": "Gt",
+          "name": "鳥内 海治志"
+        },
         {
           "instrument": "Dr",
           "name": "永見拓也",
@@ -9595,6 +9615,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "鳥内 海治志"
+        },
+        {
           "instrument": "Dr",
           "name": "永見拓也",
           "artist_id": "takuya-nagami"
@@ -10084,6 +10108,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "鳥内 海治志"
+        },
+        {
           "instrument": "Dr",
           "name": "永見拓也",
           "artist_id": "takuya-nagami"
@@ -10572,6 +10600,10 @@
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
+        {
+          "instrument": "Gt",
+          "name": "鳥内 海治志"
+        },
         {
           "instrument": "Dr",
           "name": "永見拓也",
@@ -11172,6 +11204,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "鳥内 海治志"
+        },
+        {
           "instrument": "Dr",
           "name": "永見拓也",
           "artist_id": "takuya-nagami"
@@ -11665,6 +11701,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "鳥内 海治志"
+        },
+        {
           "instrument": "Dr",
           "name": "永見拓也",
           "artist_id": "takuya-nagami"
@@ -12153,6 +12193,10 @@
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
+        {
+          "instrument": "Gt",
+          "name": "鳥内 海治志"
+        },
         {
           "instrument": "Dr",
           "name": "永見拓也",
