@@ -3065,6 +3065,62 @@
           "observed_text": "スガダイロートリオ / 2027.04.15 THU / 開場 19:00 開演 20:00 / 前売り ¥4,500 当日 ¥5,000 / スガダイロー / Dairo Suga – Piano / 東保 光 / Hikaru Toho – Bass / 服部正嗣 / Masatsugu Hattori – Drums / JAZZ & BAR DOLPHIN"
         }
       }
+    },
+    {
+      "review_id": "visual-20261218-2026-12-31-countdown-session",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct visual inspection of owner-provided flyer",
+      "reviewed_at": "2026-12-18T05:33:45.231Z",
+      "pixels_inspected": true,
+      "transcription": "2026→2027 COUNTDOWN SESSION; 12.31 THU; CHARGE ¥2,500; 各種おつまみ・年越しそば付き; Pf 岩村入吹; Ba 中山とも; Dr 永見拓也; JAZZ & BAR DOLPHIN; no opening or start time printed.",
+      "image_path": "assets/flyers/flyer_20261231_countdown-session.png",
+      "image_sha256": "f7c50ee9c7cbad11d7c0c2f919e4ee34054f0f978dfb9a267ed0f50d3fa6d46c",
+      "covered_dates": [
+        "2026-12-31"
+      ],
+      "targets": {
+        "2026-12-31_countdown-session": {
+          "facts": {
+            "id": "2026-12-31_countdown-session",
+            "date": "2026-12-31",
+            "end_date": null,
+            "open": null,
+            "start": null,
+            "charge": "Charge ¥2,500（各種おつまみ・年越しそば付き）",
+            "performers": [
+              {
+                "instrument": "Pf",
+                "name": "岩村入吹"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "2026→2027 COUNTDOWN SESSION",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": {
+              "detail_lines": [
+                {
+                  "icon": "clock",
+                  "text": "開始時刻未定 / Start time to be announced."
+                }
+              ]
+            }
+          },
+          "fingerprint": "eb3a1e61b02e6bba0c138e9f7142af30362de957057f96c6cfa119eb68f0df9e",
+          "observed_text": "2026→2027 COUNTDOWN SESSION; 12.31 THU; CHARGE ¥2,500; 各種おつまみ・年越しそば付き; Pf 岩村入吹; Ba 中山とも; Dr 永見拓也; JAZZ & BAR DOLPHIN; no opening or start time printed."
+        }
+      }
     }
   ]
 }

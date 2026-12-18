@@ -5246,20 +5246,35 @@
     {
       "id": "2026-12-31_countdown-session",
       "date": "2026-12-31",
-      "title": "2026→2027 countdown session",
+      "title": "2026→2027 COUNTDOWN SESSION",
       "event_type": "session",
       "status": "published",
       "open": null,
       "start": null,
-      "charge": "Charge ¥2,500",
-      "performers": [],
-      "description": "開始時刻未定 / Start time to be announced.",
+      "charge": "Charge ¥2,500（各種おつまみ・年越しそば付き）",
+      "performers": [
+        {
+          "instrument": "Pf",
+          "name": "岩村入吹"
+        },
+        {
+          "instrument": "Ba",
+          "name": "中山とも",
+          "artist_id": "tomo-nakayama"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
+        }
+      ],
+      "description": "2026年の締めくくりは、DOLPHINで年越しセッション。演奏に参加する方も、聴いて過ごす方も歓迎です。開始時刻は決まり次第お知らせします。",
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "owner_approved_flyer",
+        "github_path": "assets/flyers/flyer_20261231_countdown-session.png",
         "canva_design_id": null
       },
       "archive": {
