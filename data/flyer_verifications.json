@@ -3045,11 +3045,13 @@
               },
               {
                 "instrument": "Ba",
-                "name": "東保 光"
+                "name": "東保 光",
+                "artist_id": "hikaru-toho"
               },
               {
                 "instrument": "Dr",
-                "name": "服部正嗣"
+                "name": "服部正嗣",
+                "artist_id": "masatsugu-hattori"
               }
             ],
             "title": "スガダイロートリオ",
@@ -3059,7 +3061,7 @@
             "cancellation": null,
             "display": null
           },
-          "fingerprint": "8cee4010fed13081fee91461c38d0f3e9b2971980314225a75b1ae9afec6a236",
+          "fingerprint": "76937fe44490b23aad5880ec6bad6287a8b72737f449939131123e58a05d98b5",
           "observed_text": "スガダイロートリオ / 2027.04.15 THU / 開場 19:00 開演 20:00 / 前売り ¥4,500 当日 ¥5,000 / スガダイロー / Dairo Suga – Piano / 東保 光 / Hikaru Toho – Bass / 服部正嗣 / Masatsugu Hattori – Drums / JAZZ & BAR DOLPHIN"
         }
       }

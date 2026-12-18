@@ -5438,11 +5438,13 @@
         },
         {
           "instrument": "Ba",
-          "name": "東保 光"
+          "name": "東保 光",
+          "artist_id": "hikaru-toho"
         },
         {
           "instrument": "Dr",
-          "name": "服部正嗣"
+          "name": "服部正嗣",
+          "artist_id": "masatsugu-hattori"
         }
       ],
       "description": "スガダイロー（ピアノ）、東保 光（ベース）、服部正嗣（ドラム）によるトリオ。フリージャズを軸に、三人が音を受け渡しながら、その場で演奏を組み立てます。金沢・片町のDOLPHINで、三人の即興を間近でお聴きください。",
