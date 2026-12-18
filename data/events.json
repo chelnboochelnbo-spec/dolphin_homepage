@@ -6404,6 +6404,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        },
+        {
           "instrument": "Ba",
           "name": "中山とも",
           "artist_id": "tomo-nakayama"
@@ -6442,6 +6446,10 @@
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        },
         {
           "instrument": "Ba",
           "name": "中山とも",
@@ -6560,6 +6568,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        },
+        {
           "instrument": "Ba",
           "name": "中山とも",
           "artist_id": "tomo-nakayama"
@@ -6598,6 +6610,10 @@
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        },
         {
           "instrument": "Ba",
           "name": "中山とも",
@@ -6716,6 +6732,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        },
+        {
           "instrument": "Ba",
           "name": "中山とも",
           "artist_id": "tomo-nakayama"
@@ -6754,6 +6774,10 @@
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        },
         {
           "instrument": "Ba",
           "name": "中山とも",
@@ -6872,6 +6896,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        },
+        {
           "instrument": "Ba",
           "name": "中山とも",
           "artist_id": "tomo-nakayama"
@@ -6910,6 +6938,10 @@
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        },
         {
           "instrument": "Ba",
           "name": "中山とも",
@@ -7594,7 +7626,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -7622,7 +7659,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -7650,7 +7692,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -7706,7 +7753,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -7762,7 +7814,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -7790,7 +7847,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -7818,7 +7880,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -7958,7 +8025,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8014,7 +8086,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8070,7 +8147,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8098,7 +8180,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8154,7 +8241,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8210,7 +8302,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8266,7 +8363,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8322,7 +8424,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8406,7 +8513,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8462,7 +8574,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8518,7 +8635,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8574,7 +8696,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8602,7 +8729,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8658,7 +8790,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8826,7 +8963,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8854,7 +8996,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8882,7 +9029,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -8966,7 +9118,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9022,7 +9179,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9050,7 +9212,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9078,7 +9245,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9190,7 +9362,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9274,7 +9451,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9330,7 +9512,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9386,7 +9573,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9442,7 +9634,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9470,7 +9667,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9526,7 +9728,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9582,7 +9789,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9722,7 +9934,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9750,7 +9967,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9778,7 +10000,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9834,7 +10061,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9918,7 +10150,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -9946,7 +10183,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10086,7 +10328,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10142,7 +10389,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10198,7 +10450,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10226,7 +10483,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10282,7 +10544,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10338,7 +10605,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10394,7 +10666,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10450,7 +10727,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10534,7 +10816,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10590,7 +10877,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10646,7 +10938,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10702,7 +10999,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10730,7 +11032,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10786,7 +11093,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10842,7 +11154,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -10982,7 +11299,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -11010,7 +11332,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -11038,7 +11365,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "ファンクやソウルを中心に、グルーヴと即興演奏を楽しむライブ＆セッション。演奏での参加も、聴くだけのご来店も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -11094,7 +11426,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -11178,7 +11515,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "",
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -11206,7 +11548,12 @@
       "open": null,
       "start": "20:00",
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
-      "performers": [],
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        }
+      ],
       "description": "J-POPやシティポップを中心に、生演奏と即興を楽しむポップソングセッション。ボーカルや楽器での参加も、ライブ鑑賞だけのご来店も歓迎です。海外の楽曲は今後順次追加予定です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
