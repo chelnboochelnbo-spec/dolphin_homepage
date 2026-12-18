@@ -733,24 +733,6 @@
       ]
     },
     {
-      "id": "artist-078e863324f",
-      "artist_name": "酒井朝日",
-      "artist_name_en": "",
-      "instrument": "Bass",
-      "photo": "",
-      "profile": "ベーシスト。DOLPHINの公演「Tribute to Sonny Rollins Live&Session」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-02-14",
-          "event_title": "Tribute to Sonny Rollins Live&Session",
-          "event_url": "/events/2026-02-14_legacy-e99d6088fc/"
-        }
-      ]
-    },
-    {
       "id": "artist-8eb45379428",
       "artist_name": "林綾子",
       "artist_name_en": "",
@@ -1104,24 +1086,6 @@
           "date": "2026-03-18",
           "event_title": "祝！卒業 卒業ライブ＆セッション\"New Beginnings!\"",
           "event_url": "/events/2026-03-18_legacy-fe04a03a65/"
-        }
-      ]
-    },
-    {
-      "id": "artist-b9fef1fffa5",
-      "artist_name": "ヤマト",
-      "artist_name_en": "",
-      "instrument": "Bass",
-      "photo": "",
-      "profile": "ベーシスト。DOLPHINの公演「Tribute to Pat Metheny Live&Session」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-03-22",
-          "event_title": "Tribute to Pat Metheny Live&Session",
-          "event_url": "/events/2026-03-22_legacy-6da8a095ca/"
         }
       ]
     },
@@ -1674,24 +1638,6 @@
       ]
     },
     {
-      "id": "artist-4b63ff26eaf",
-      "artist_name": "Takezo",
-      "artist_name_en": "Takezo",
-      "instrument": "Drums",
-      "photo": "",
-      "profile": "ドラマー。DOLPHINの公演「ADvance」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-08-11",
-          "event_title": "ADvance",
-          "event_url": "/events/2026-08-11_legacy-5389f9027d/"
-        }
-      ]
-    },
-    {
       "id": "artist-87de3457ec5",
       "artist_name": "山根幸二",
       "artist_name_en": "",
@@ -2139,24 +2085,6 @@
       ]
     },
     {
-      "id": "artist-ed09001dc02",
-      "artist_name": "今村さゆる",
-      "artist_name_en": "",
-      "instrument": "Piano",
-      "photo": "",
-      "profile": "ピアニスト。DOLPHINの公演「B. Slope」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-11-13",
-          "event_title": "B. Slope",
-          "event_url": "/events/2026-11-13_legacy-54c9cb6b6b/"
-        }
-      ]
-    },
-    {
       "id": "artist-41de269b1d7",
       "artist_name": "板坂正豪",
       "artist_name_en": "",
@@ -2338,24 +2266,6 @@
           "date": "2026-12-15",
           "event_title": "POP SONG LIVE & SESSION",
           "event_url": "/events/2026-12-15_j-pop-live-session/"
-        }
-      ]
-    },
-    {
-      "id": "artist-7515ae2aa78",
-      "artist_name": "ハリモトナオキ",
-      "artist_name_en": "",
-      "instrument": "Bass",
-      "photo": "",
-      "profile": "ベーシスト。DOLPHINの公演「FUNK LIVE & SESSION」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-12-16",
-          "event_title": "FUNK LIVE & SESSION",
-          "event_url": "/events/2026-12-16_funk-live-session/"
         }
       ]
     },
