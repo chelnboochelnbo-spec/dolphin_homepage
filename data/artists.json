@@ -357,24 +357,6 @@
       ]
     },
     {
-      "id": "mikiko",
-      "artist_name": "MIKIKO",
-      "artist_name_en": "MIKIKO",
-      "instrument": "Vocal",
-      "photo": "",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-11-03",
-          "event_title": "MIKIKO & GRIGORIS TRIO JAPAN TOUR 2026",
-          "event_url": ""
-        }
-      ]
-    },
-    {
       "id": "takashi-sugawara",
       "artist_name": "菅原高志",
       "artist_name_en": "Takashi Sugawara",
@@ -388,24 +370,6 @@
         {
           "date": "2026-02-20",
           "event_title": "菅原高志 北陸Tour2026",
-          "event_url": ""
-        }
-      ]
-    },
-    {
-      "id": "mikio-kawashima",
-      "artist_name": "川嶋幹男",
-      "artist_name_en": "Mikio Kawashima",
-      "instrument": "Sax",
-      "photo": "",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-05-30",
-          "event_title": "Mikio Kawashima Birthday Live & Session",
           "event_url": ""
         }
       ]
