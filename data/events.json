@@ -7364,6 +7364,49 @@
       }
     },
     {
+      "id": "2026-12-28_guitar-trio-live-session",
+      "date": "2026-12-28",
+      "title": "Guitar Trio Live & Session",
+      "event_type": "live_session",
+      "status": "published",
+      "open": "19:00",
+      "start": "20:00",
+      "charge": "Charge ¥2,000",
+      "performers": [
+        {
+          "instrument": "Gt",
+          "name": "居村 猛"
+        },
+        {
+          "instrument": "Ba",
+          "name": "中山とも",
+          "artist_id": "tomo-nakayama"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
+        }
+      ],
+      "description": "",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
+    },
+    {
       "id": "2026-12-29_yuka-konishi-chordless-trio",
       "date": "2026-12-29",
       "title": "小西佑果コードレストリオ Live & Session",
