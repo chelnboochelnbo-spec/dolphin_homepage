@@ -7497,7 +7497,8 @@
       "performers": [
         {
           "instrument": "Pf",
-          "name": "平尾隆"
+          "name": "平尾隆",
+          "artist_id": "artist-17626d0c015"
         },
         {
           "instrument": "Ba",
