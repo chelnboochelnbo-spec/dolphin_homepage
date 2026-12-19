@@ -4540,9 +4540,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270114_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -4622,9 +4622,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270121_monthly-voices-vocal-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -4660,9 +4660,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270128_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -4698,9 +4698,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270201_free-improvisation-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -4736,9 +4736,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270208_free-improvisation-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -4807,9 +4807,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270211_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -4845,9 +4845,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270215_free-improvisation-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -4889,9 +4889,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270218_monthly-voices-vocal-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -4970,9 +4970,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270225_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -5041,9 +5041,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270311_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -5085,9 +5085,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270318_monthly-voices-vocal-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -5166,9 +5166,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270325_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -5205,9 +5205,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270107_open-groove-night-jam-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -5249,9 +5249,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270204_open-groove-night-jam-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -5293,9 +5293,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270304_open-groove-night-jam-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6321,6 +6321,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        },
+        {
           "instrument": "Ba",
           "name": "中山とも",
           "artist_id": "tomo-nakayama"
@@ -6335,9 +6339,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270113_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6374,9 +6378,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270119_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6417,9 +6421,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270120_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6489,6 +6493,10 @@
       "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
       "performers": [
         {
+          "instrument": "Gt",
+          "name": "櫻井祐二"
+        },
+        {
           "instrument": "Ba",
           "name": "中山とも",
           "artist_id": "tomo-nakayama"
@@ -6503,9 +6511,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270127_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6542,9 +6550,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270202_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6585,9 +6593,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270203_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6628,9 +6636,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270209_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6671,9 +6679,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270210_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6710,9 +6718,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270216_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6753,9 +6761,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270217_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6796,9 +6804,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270223_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6839,9 +6847,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270224_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6878,9 +6886,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270302_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6921,9 +6929,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270303_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -6964,9 +6972,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270309_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7007,9 +7015,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270310_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7046,9 +7054,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270316_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7089,9 +7097,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270317_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7132,9 +7140,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270323_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7175,9 +7183,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270324_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7214,9 +7222,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270330_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7253,9 +7261,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270331_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7819,9 +7827,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270401_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7881,9 +7889,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270406_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7919,9 +7927,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270407_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7957,9 +7965,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270408_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -7995,9 +8003,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270413_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8033,9 +8041,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270414_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8100,9 +8108,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270420_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8138,9 +8146,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270421_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8176,9 +8184,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270422_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8214,9 +8222,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270427_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8252,9 +8260,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270428_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8286,9 +8294,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270429_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8348,9 +8356,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270504_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8386,9 +8394,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270505_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8420,9 +8428,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270506_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8458,9 +8466,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270511_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8496,9 +8504,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270512_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8534,9 +8542,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270513_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8601,9 +8609,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270518_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8639,9 +8647,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270519_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8673,9 +8681,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270520_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8711,9 +8719,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270525_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8749,9 +8757,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270526_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8787,9 +8795,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270527_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8821,9 +8829,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270601_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8859,9 +8867,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270602_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8893,9 +8901,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270603_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8959,9 +8967,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270608_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -8997,9 +9005,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270609_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9035,9 +9043,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270610_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9069,9 +9077,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270615_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9107,9 +9115,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270616_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9141,9 +9149,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270617_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9212,9 +9220,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270622_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9250,9 +9258,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270623_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9288,9 +9296,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270624_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9322,9 +9330,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270629_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9356,9 +9364,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270630_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9390,9 +9398,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270701_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9452,9 +9460,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270706_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9490,9 +9498,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270707_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9528,9 +9536,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270708_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9566,9 +9574,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270713_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9604,9 +9612,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270714_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9638,9 +9646,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270715_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9705,9 +9713,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270720_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9743,9 +9751,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270721_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9781,9 +9789,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270722_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9819,9 +9827,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270727_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9857,9 +9865,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270728_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9891,9 +9899,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270729_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9925,9 +9933,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270803_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9963,9 +9971,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270804_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -9997,9 +10005,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270805_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10063,9 +10071,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270810_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10101,9 +10109,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270811_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10139,9 +10147,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270812_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10173,9 +10181,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270817_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10211,9 +10219,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270818_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10245,9 +10253,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270819_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10316,9 +10324,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270824_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10354,9 +10362,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270825_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10392,9 +10400,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270826_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10426,9 +10434,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270831_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10464,9 +10472,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270901_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10498,9 +10506,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270902_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10560,9 +10568,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270907_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10598,9 +10606,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270908_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10636,9 +10644,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270909_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10674,9 +10682,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270914_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10712,9 +10720,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270915_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10746,9 +10754,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270916_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10813,9 +10821,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270921_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10851,9 +10859,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270922_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10889,9 +10897,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270923_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10927,9 +10935,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270928_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10961,9 +10969,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270929_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -10995,9 +11003,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270930_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11057,9 +11065,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271005_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11095,9 +11103,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271006_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11129,9 +11137,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271007_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11167,9 +11175,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271012_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11205,9 +11213,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271013_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11243,9 +11251,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271014_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11310,9 +11318,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271019_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11348,9 +11356,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271020_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11382,9 +11390,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271021_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11420,9 +11428,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271026_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11458,9 +11466,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271027_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11496,9 +11504,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271028_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11530,9 +11538,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271102_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11568,9 +11576,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271103_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11602,9 +11610,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271104_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11668,9 +11676,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271109_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11706,9 +11714,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271110_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11744,9 +11752,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271111_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11778,9 +11786,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271116_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11816,9 +11824,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271117_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11850,9 +11858,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271118_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11921,9 +11929,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271123_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11959,9 +11967,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271124_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -11997,9 +12005,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271125_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12031,9 +12039,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271130_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12069,9 +12077,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271201_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12103,9 +12111,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271202_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12165,9 +12173,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271207_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12203,9 +12211,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271208_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12241,9 +12249,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271209_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12279,9 +12287,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271214_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12317,9 +12325,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271215_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12351,9 +12359,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271216_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12418,9 +12426,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271221_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12456,9 +12464,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271222_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12494,9 +12502,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271223_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12532,9 +12540,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271228_j-pop-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12566,9 +12574,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271229_funk-live-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12600,9 +12608,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20271230_kiraku-jam.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12638,9 +12646,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270118_free-improvisation-session.webp",
         "canva_design_id": null
       },
       "archive": {
@@ -12676,9 +12684,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270125_free-improvisation-session.webp",
         "canva_design_id": null
       },
       "archive": {
