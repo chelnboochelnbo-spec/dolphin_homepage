@@ -122,7 +122,15 @@ fs.mkdirSync(out, { recursive: true });
       });
       const page = await context.newPage();
       await page.clock.install({time:new Date('2026-10-13T03:00:00Z')});
+      // Ensure the two non-stalled reads have delivered their bodies before advancing the fake clock.
+      // Otherwise the jump races and aborts the events/tombstone reads as well as operations.
+      const delivered = Promise.all(['/data/events.json','/data/publication_tombstones.json'].map(async path => {
+        const res = await page.waitForResponse(r=>new URL(r.url()).pathname===path && r.ok());
+        await res.finished();
+      }));
       await page.goto(origin+'/en/',{waitUntil:'domcontentloaded'});
+      await delivered;
+      await page.waitForFunction(()=>['/data/events.json','/data/publication_tombstones.json'].every(path=>performance.getEntriesByType('resource').some(r=>new URL(r.name).pathname===path)));
       await page.clock.runFor(11000);
       await page.waitForFunction(()=>document.querySelector('#englishWeek').getAttribute('aria-busy')==='false');
       assert.equal(await page.locator('#englishWeek [data-state="unknown"]').count(),7);
