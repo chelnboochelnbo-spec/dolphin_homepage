@@ -15,10 +15,6 @@
   ],
   "photography": "allowed",
   "coming_soon": ["2027-01-29", "2027-01-30", "2027-02-06"],
-  "coming_soon_details": {
-    "2027-01-29": {"title": "西田楓企画", "note": "開始予定 20:00｜詳細調整中"},
-    "2027-01-30": {"title": "丸杉さん企画", "note": "詳細調整中"}
-  },
   "overrides": {
     "2027-02-07": {
       "state": "closed"

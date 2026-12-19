@@ -65,13 +65,7 @@ def render_calendar(events, operations, today, root):
                                       + escape(e['title']) + '</a>' for e in matches)
                 elif day >= today and iso in previews:
                     state = 'coming-soon'
-                    preview = operations.get('coming_soon_details', {}).get(iso)
-                    if preview:
-                        content = '<span class="calendar-state">【仮予定】' + escape(preview['title']) + '</span>'
-                        if preview.get('note'):
-                            content += '<small>' + escape(preview['note']) + '</small>'
-                    else:
-                        content = '<span class="calendar-state">Coming Soon</span>'
+                    content = '<span class="calendar-state">Coming Soon</span>'
                 elif (not closure_known and not state) or day > horizon or day < today:
                     content = '<span class="calendar-empty">予定の登録なし</span>'
                 else:
