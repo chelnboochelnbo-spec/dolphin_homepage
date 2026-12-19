@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "approved": false,
+  "approvalRef": "EXAMPLE_ONLY",
+  "eventUrl": "https://www.bardolphin-kanazawa.com/events/2099-01-02_example/",
+  "slot": "announcement",
+  "channels": [
+    "instagram",
+    "facebook"
+  ],
+  "caption": "公開前・サンプルのみ。",
+  "imageUrl": "https://www.bardolphin-kanazawa.com/assets/flyers/example-immutable.jpg",
+  "imageSha256": "0000000000000000000000000000000000000000000000000000000000000000",
+  "publishAt": "2099-01-01T18:00:00+09:00",
+  "expiresAt": "2099-01-02T16:00:00+09:00"
+}
