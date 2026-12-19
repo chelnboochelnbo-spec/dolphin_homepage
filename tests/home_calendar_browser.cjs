@@ -77,9 +77,13 @@ const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-1
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    await page.locator('#home-calendar').screenshot({path:path.join(output,`calendar-${fixtureDate}-${width}.png`)});
    if(linkFixture){
-    const link=page.locator(`.calendar-event[href="/events/${linkFixture[1]}/"]`);
+    const link=page.locator(`.calendar-event[href*="/events/${linkFixture[1]}/"]`);
+    const eventUrl=new URL(await link.getAttribute("href"),page.url());
+    assert.equal(eventUrl.pathname,`/events/${linkFixture[1]}/`);
+    assert.equal(eventUrl.searchParams.get("fromCalendar"),"home");
+    assert.equal(eventUrl.searchParams.get("calendarMonth"),linkFixture[0]);
     await link.scrollIntoViewIfNeeded();await link.focus();await page.keyboard.press('Enter');
-    await page.waitForURL(`**/events/${linkFixture[1]}/`);
+    await page.waitForURL(url=>url.pathname===eventUrl.pathname && url.searchParams.get("fromCalendar")==="home" && url.searchParams.get("calendarMonth")===linkFixture[0]);
     assert.equal(await page.locator('h1').innerText(),linkFixture[2]);
    }
    await context.close();
