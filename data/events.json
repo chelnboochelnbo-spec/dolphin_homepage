@@ -6250,8 +6250,8 @@
       "flyer": {
         "mode": "human",
         "status": "ready",
-        "source": "owner_template_date_cast_20261128",
-        "github_path": "assets/flyers/dolphin_2026-12-23_funk.jpg",
+        "source": "owner_approved_flyer",
+        "github_path": "assets/flyers/flyer_20261223_funk_lineup_corrected.webp",
         "canva_design_id": null
       },
       "archive": {
