@@ -9987,6 +9987,56 @@
           "observed_text": "WEDNESDAY FUNK SESSION; 2026.12.23 WED; START 20:00; CHARGE ¥2,000 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT 中山とも / BA Sugaya Kazumasa / DR 永見拓也."
         }
       }
+    },
+    {
+      "review_id": "visual-20261220-restore-hirao-trio-20270108",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected owner-approved flyer",
+      "reviewed_at": "2026-12-19T23:20:18.159222+00:00",
+      "pixels_inspected": true,
+      "transcription": "平尾隆トリオ; 2027.01.08 FRI; OPEN 19:00 / START 20:00; CHARGE ¥2,000; Pf 平尾隆 / Ba 中山とも / Dr 永見拓也; JAZZ & BAR DOLPHIN / 石川県金沢市片町2-13-11 ミリオンビル4F",
+      "image_path": "assets/flyers/flyer_20270108_hirao-trio.webp",
+      "image_sha256": "8a165c24ab11c0e86beb69cdecb2c06dc3becb6b3dd2773f82e98b00a6817e40",
+      "covered_dates": [
+        "2027-01-08"
+      ],
+      "targets": {
+        "2027-01-08_takashi-hirao-trio": {
+          "facts": {
+            "id": "2027-01-08_takashi-hirao-trio",
+            "date": "2027-01-08",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥2,000",
+            "performers": [
+              {
+                "instrument": "Pf",
+                "name": "平尾隆",
+                "artist_id": "artist-17626d0c015"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "平尾隆トリオ",
+            "event_type": "live",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "919e7ee90f7de57a05cf3370a00a80cb0c2b31abf280d29bf283d974e70db7f9",
+          "observed_text": "平尾隆トリオ; 2027.01.08 FRI; OPEN 19:00 / START 20:00; CHARGE ¥2,000; Pf 平尾隆 / Ba 中山とも / Dr 永見拓也; JAZZ & BAR DOLPHIN / 石川県金沢市片町2-13-11 ミリオンビル4F"
+        }
+      }
     }
   ]
 }
