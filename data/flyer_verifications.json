@@ -9938,6 +9938,55 @@
           "observed_text": "THURSDAY JAZZ VOCAL SESSION; 2027.12.30 THU; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST DR 永見拓也"
         }
       }
+    },
+    {
+      "review_id": "visual-weekday-20261219-restore-20261223-funk",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected existing approved corrected flyer",
+      "reviewed_at": "2026-12-19T08:50:08.648515+00:00",
+      "pixels_inspected": true,
+      "transcription": "WEDNESDAY FUNK SESSION; 2026.12.23 WED; START 20:00; CHARGE ¥2,000 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT 中山とも / BA Sugaya Kazumasa / DR 永見拓也.",
+      "image_path": "assets/flyers/flyer_20261223_funk_lineup_corrected.webp",
+      "image_sha256": "1cb57945d36291ab491e0c751cec3fe77ffa454eb495601d36f6a680a0e2d8b2",
+      "covered_dates": [
+        "2026-12-23"
+      ],
+      "targets": {
+        "2026-12-23_funk-live-session": {
+          "facts": {
+            "id": "2026-12-23_funk-live-session",
+            "date": "2026-12-23",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,000 2Drink Order / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Ba",
+                "name": "Sugaya Kazumasa"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "FUNK LIVE & SESSION",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "47a285aa7069fe43026df6b2a3739157b2f8c656c30827b1ef37388694102fe9",
+          "observed_text": "WEDNESDAY FUNK SESSION; 2026.12.23 WED; START 20:00; CHARGE ¥2,000 + 2 DRINK ORDER; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT 中山とも / BA Sugaya Kazumasa / DR 永見拓也."
+        }
+      }
     }
   ]
 }
