@@ -54,6 +54,10 @@ on:
       - 'automation/render_operating_schedule.py'
       - 'automation/render_artists.py'
       - 'automation/render_event_pages.py'
+      - 'automation/render_search.py'
+      - 'sitemap.xml'
+      - 'index.html'
+      - 'schedule.html'
       - 'automation/render_archive.py'
       - 'automation/clean_generated.py'
       - 'automation/apply_brand_theme.py'
@@ -112,6 +116,10 @@ on:
       - 'automation/render_operating_schedule.py'
       - 'automation/render_artists.py'
       - 'automation/render_event_pages.py'
+      - 'automation/render_search.py'
+      - 'sitemap.xml'
+      - 'index.html'
+      - 'schedule.html'
       - 'automation/render_archive.py'
       - 'automation/clean_generated.py'
       - 'automation/apply_brand_theme.py'
@@ -162,6 +170,9 @@ jobs:
       - name: Render LIVE ARCHIVE from the same EVENT database
         run: python automation/render_archive.py
 
+      - name: Render search discovery metadata and sitemap
+        run: python automation/render_search.py
+
       - name: Normalize generated markup
         run: python automation/clean_generated.py
 
@@ -207,13 +218,13 @@ jobs:
       - name: Commit generated views
         if: github.event_name != 'pull_request'
         run: |
-          if git diff --quiet -- '*.html'; then
+          if git diff --quiet -- '*.html' sitemap.xml; then
             echo "No generated view changes."
             exit 0
           fi
           git config user.name "dolphin-content-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -- '*.html'
+          git add -- '*.html' sitemap.xml
           git commit -m "chore: render DOLPHIN schedule and live archive"
           git push
 

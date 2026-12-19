@@ -61,7 +61,7 @@ const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-1
    for(const [m,tests] of Object.entries({
     '2026-10':[['2026-10-14','休業'],['2026-10-26','休業']],
     '2026-11':[['2026-11-17','休業'],['2026-11-18','休業']],
-    '2026-12':[['2026-12-14','休業'],['2026-12-21','FREE IMPROVISATION SESSION'],['2026-12-28','通常営業']],
+    '2026-12':[['2026-12-14','休業'],['2026-12-21','FREE IMPROVISATION SESSION'],['2026-12-28','Guitar Trio Live']],
     '2027-01':[['2027-01-02','休業'],['2027-01-11','休業'],['2027-01-18','FREE IMPROVISATION SESSION'],['2027-01-25','FREE IMPROVISATION SESSION']],
     '2027-05':[['2027-05-03','通常営業'],['2027-05-05','FUNK LIVE & SESSION'],['2027-05-09','通常営業']]
    })){
@@ -77,9 +77,13 @@ const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-1
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
    await page.locator('#home-calendar').screenshot({path:path.join(output,`calendar-${fixtureDate}-${width}.png`)});
    if(linkFixture){
-    const link=page.locator(`.calendar-event[href="/events/${linkFixture[1]}/"]`);
+    const link=page.locator(`.calendar-event[href*="/events/${linkFixture[1]}/"]`);
+    const eventUrl=new URL(await link.getAttribute("href"),page.url());
+    assert.equal(eventUrl.pathname,`/events/${linkFixture[1]}/`);
+    assert.equal(eventUrl.searchParams.get("fromCalendar"),"home");
+    assert.equal(eventUrl.searchParams.get("calendarMonth"),linkFixture[0]);
     await link.scrollIntoViewIfNeeded();await link.focus();await page.keyboard.press('Enter');
-    await page.waitForURL(`**/events/${linkFixture[1]}/`);
+    await page.waitForURL(url=>url.pathname===eventUrl.pathname && url.searchParams.get("fromCalendar")==="home" && url.searchParams.get("calendarMonth")===linkFixture[0]);
     assert.equal(await page.locator('h1').innerText(),linkFixture[2]);
    }
    await context.close();

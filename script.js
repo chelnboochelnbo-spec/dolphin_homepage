@@ -101,20 +101,24 @@ async function initTonight() {
     dateEl.textContent = formatTonightDate(today);
 
     try {
-        const [operationsResponse, eventsResponse] = await Promise.all([
+        const [operationsResponse, eventsResponse, tombstoneResponse] = await Promise.all([
             fetch('data/operations.json', { cache: 'no-store' }),
-            fetch('data/events.json', { cache: 'no-store' })
+            fetch('data/events.json', { cache: 'no-store' }),
+            fetch('data/publication_tombstones.json', { cache: 'no-store' })
         ]);
-        if (!operationsResponse.ok || !eventsResponse.ok) throw new Error('Today data unavailable');
+        if (!operationsResponse.ok || !eventsResponse.ok || !tombstoneResponse.ok) throw new Error('Today data unavailable');
 
         const operations = await operationsResponse.json();
         const eventData = await eventsResponse.json();
+        const tombstones = (await tombstoneResponse.json()).events;
+        if (!Array.isArray(tombstones)) throw new Error('Cancellation guard unavailable');
         let override = operations.overrides?.[today] || null;
         const event = (eventData.events || []).find(item => {
             const end = item.end_date || item.date;
-            return ['ready', 'published'].includes(item.status) && !item.cancelled && !item.cancellation && item.date <= today && end >= today;
+            const tombstoned = tombstones.some(t => t.event_id === item.id || (t.date === item.date && t.title.trim().toLowerCase() === item.title.trim().toLowerCase()));
+            return ['ready', 'published'].includes(item.status) && !item.cancelled && !item.cancellation && !tombstoned && item.date <= today && end >= today;
         });
-        if (!override && !event && isRegularClosure(today, operations)) {
+        if (!override && !event && !operations.coming_soon?.includes(today) && isRegularClosure(today, operations)) {
             override = { state: 'closed' };
         }
 
@@ -145,6 +149,19 @@ async function initTonight() {
             linkEl.href = `/events/${event.id}/`;
             linkEl.textContent = 'イベント詳細';
             if (ticker) ticker.textContent = `TONIGHT: ${typeEl.textContent} · ${event.title} · ${timeLabel}`;
+            return;
+        }
+
+        if (operations.coming_soon?.includes(today)) {
+            card.dataset.state = 'coming-soon';
+            typeEl.textContent = 'Coming Soon';
+            titleEl.textContent = 'Coming Soon';
+            noteEl.textContent = '';
+            openEl.textContent = '—';
+            priceEl.textContent = '—';
+            linkEl.href = 'schedule.html';
+            linkEl.textContent = '今後の予定を見る';
+            if (ticker) ticker.textContent = 'Coming Soon';
             return;
         }
 

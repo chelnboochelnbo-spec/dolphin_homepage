@@ -115,18 +115,32 @@ fs.mkdirSync(out, { recursive: true });
     // A stalled operations response must stop loading after the bounded timeout.
     {
       const context = await browser.newContext();
+      let operationsHeld = false;
       await context.route('**/*', route => {
         const url = new URL(route.request().url());
-        if(url.pathname==='/data/operations.json') return; // Hold without fulfilling.
+        if(url.pathname==='/data/operations.json') {
+          operationsHeld = true;
+          return; // Deliberately hold without fulfilling.
+        }
         return url.origin===origin ? route.continue() : route.abort();
       });
       const page = await context.newPage();
-      await page.clock.install({time:new Date('2026-10-13T03:00:00Z')});
+      // Fix only the calendar date. Let native timers and fetch/body parsing run
+      // in real time so ticking a fake clock cannot abort successful reads.
+      // The DOM tests separately verify the exact ten-second abort boundary.
+      await page.clock.setFixedTime(new Date('2026-10-13T03:00:00Z'));
+      const delivered = Promise.all(['/data/events.json','/data/publication_tombstones.json'].map(async path => {
+        const res = await page.waitForResponse(r=>new URL(r.url()).pathname===path && r.ok());
+        await res.finished();
+      }));
       await page.goto(origin+'/en/',{waitUntil:'domcontentloaded'});
-      await page.clock.runFor(11000);
-      await page.waitForFunction(()=>document.querySelector('#englishWeek').getAttribute('aria-busy')==='false');
+      await delivered;
+      await page.waitForFunction(()=>document.querySelector('#englishWeek').getAttribute('aria-busy')==='false',null,{timeout:15000});
+      assert(operationsHeld,'The operations response was not actually stalled');
       assert.equal(await page.locator('#englishWeek [data-state="unknown"]').count(),7);
+      assert.equal(await page.locator('#englishWeek [data-state="bar"]').count(),0);
       assert(await page.locator('#event option').count()>2,'A stalled operations read hid loaded events');
+      assert.equal(await page.locator('#event option[value="2026-10-15_stakes-is-high"]').count(),1,'A published event disappeared after the operations timeout');
       await context.close();
     }
     // Preserve a newer user choice made while a midnight refresh is pending.
