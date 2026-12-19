@@ -6,7 +6,7 @@
   const jst = new Intl.DateTimeFormat('en', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' });
   const parts = Object.fromEntries(jst.formatToParts(new Date()).map(({type,value}) => [type,value]));
   const today = [parts.year, parts.month, parts.day].join('-');
-  const types = { jpop:'POP SONG LIVE & SESSION', funk:'FUNK LIVE & SESSION', vocal:'JAZZ VOCAL SESSION' };
+  const types = { improv:'FREE IMPROVISATION SESSION', jpop:'POP SONG LIVE & SESSION', funk:'FUNK LIVE & SESSION', vocal:'JAZZ VOCAL SESSION' };
   const normalize = (s) => s.trim().replace(/\s+/g, ' ').toUpperCase();
   const jp = new Intl.DateTimeFormat('ja-JP', { year:'numeric', month:'numeric', day:'numeric', weekday:'short', timeZone:'Asia/Tokyo' });
   fetch('/schedule.html', {cache:'no-cache', credentials:'same-origin'})
@@ -30,7 +30,7 @@
         const kind = list.dataset.wsEvents;
         const found = entries.filter((event) => kind === 'weekend'
           ? [5,6].includes(event.when.getUTCDay())
-          : normalize(event.title) === types[kind]).slice(0, kind === 'weekend' ? 4 : 5);
+          : normalize(event.title) === types[kind] && (kind !== 'improv' || event.when.getUTCDay() === 1)).slice(0, kind === 'weekend' ? 4 : 5);
         const status = list.parentElement.querySelector('[data-ws-status]');
         if (!found.length) { if (status) status.hidden = false; continue; }
         for (const event of found) {

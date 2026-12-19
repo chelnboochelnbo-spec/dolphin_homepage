@@ -25,7 +25,8 @@
 .ws-intro{max-width:49rem;color:#e0ddd7}
 .ws-intro p+p{margin-top:.67rem}
 .ws-hero .ws-hero-note{font-size:.84rem;color:#c3bfb8;margin-top:1.45rem}
-.ws-jump{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-top:12px}
+.ws-jump{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:9px;margin-top:12px}
+.ws-jump-improv{--ws-tint:#e5e1db}
 .ws-jump-jpop{--ws-tint:var(--ws-blue)}
 .ws-jump-funk{--ws-tint:var(--ws-orange)}
 .ws-jump-vocal{--ws-tint:var(--ws-pink)}
