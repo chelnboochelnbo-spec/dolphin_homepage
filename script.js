@@ -1,5 +1,6 @@
 document.addEventListener('DOMContentLoaded', () => {
     initScheduleFilter();
+    initEventReturn();
 
     initTonight();
 
@@ -226,6 +227,9 @@ function initScheduleFilter() {
     filterBtns.forEach(btn => {
         btn.addEventListener('click', () => {
             setActiveTab(btn.dataset.month);
+            if (window.location.pathname === '/schedule.html') {
+                window.history.replaceState({ ...window.history.state, dolphinScheduleMonth: btn.dataset.month }, '');
+            }
         });
     });
 
@@ -308,11 +312,52 @@ function initScheduleFilter() {
     });
 
     // The earliest upcoming event determines the initial tab, even across years.
-    if (firstAvailableMonthId) {
+    const savedMonth = window.location.pathname === '/schedule.html' ? window.history.state?.dolphinScheduleMonth : null;
+    if (savedMonth && monthGroups.some(group => group.id === savedMonth && group.querySelector('.lineup-item:not(.past-event)'))) {
+        setActiveTab(savedMonth);
+    } else if (firstAvailableMonthId) {
         setActiveTab(firstAvailableMonthId);
         const nav = document.querySelector('.month-nav');
         if (nav) nav.scrollLeft = 0;
     } else if (filterBtns.length > 0) {
         setActiveTab(filterBtns[0].dataset.month);
     }
+}
+
+function initEventReturn() {
+    const detail = document.querySelector('main.event-detail');
+    if (!detail || detail.querySelector('.event-return')) return;
+
+    // Use Back only when the event was opened from a schedule on this site.
+    // Otherwise, the link remains a safe, usable route to the schedule.
+    const schedulePaths = new Set(['/', '/index.html', '/schedule.html', '/en/', '/en/index.html', '/zh-hant/', '/zh-hant/index.html']);
+    let previous = null;
+    try {
+        const referrer = new URL(document.referrer);
+        if (referrer.origin === window.location.origin && schedulePaths.has(referrer.pathname)) previous = referrer;
+    } catch (_) { /* No referrer on a direct visit. */ }
+
+    const toolbar = document.createElement('div');
+    toolbar.className = 'event-return';
+    const link = document.createElement('a');
+    link.className = 'event-return-link';
+    link.href = previous ? previous.href : '/schedule.html';
+    link.setAttribute('aria-label', '公演詳細を閉じてスケジュールに戻る');
+
+    const icon = document.createElement('span');
+    icon.className = 'event-return-icon';
+    icon.setAttribute('aria-hidden', 'true');
+    icon.textContent = '×';
+    link.append(icon, document.createTextNode('スケジュールに戻る'));
+
+    link.addEventListener('click', event => {
+        if (!previous || event.defaultPrevented || event.button !== 0 ||
+            event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        const canGoBack = window.navigation?.canGoBack ?? window.history.length > 1;
+        if (!canGoBack) return;
+        event.preventDefault();
+        window.history.back();
+    });
+    toolbar.append(link);
+    detail.prepend(toolbar);
 }

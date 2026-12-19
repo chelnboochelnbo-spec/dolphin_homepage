@@ -137,3 +137,39 @@
 .event-profile + .event-profile { margin-top: 2.25rem; }
 .event-profile h3 { margin: 0 0 1rem; color: #eee; font-size: 1.2rem; }
 .event-profile p + p { margin-top: .9rem; }
+
+/* Return control on event details only. */
+.event-return {
+    display: flex;
+    justify-content: flex-end;
+    position: sticky;
+    top: 6.25rem;
+    z-index: 5;
+    margin: 0 0 1rem;
+    pointer-events: none;
+}
+
+.event-return-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .55rem;
+    min-height: 44px;
+    padding: .45rem .8rem;
+    border: 1px solid #666;
+    border-radius: 3px;
+    background: #151515;
+    color: #fff;
+    text-decoration: none;
+    font-size: .82rem;
+    line-height: 1.25;
+    pointer-events: auto;
+}
+
+.event-return-icon { font: 400 1.55rem/1 Arial, sans-serif; }
+.event-return-link:hover,
+.event-return-link:focus-visible { border-color: #fff; color: #fff; }
+.event-return-link:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }
+
+@media (max-width: 760px) {
+    .event-return { top: 5.25rem; }
+}
