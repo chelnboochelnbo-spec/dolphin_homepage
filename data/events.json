@@ -7486,6 +7486,49 @@
       }
     },
     {
+      "id": "2027-01-08_takashi-hirao-trio",
+      "date": "2027-01-08",
+      "title": "平尾隆トリオ",
+      "event_type": "live",
+      "status": "published",
+      "open": "19:00",
+      "start": "20:00",
+      "charge": "Charge ¥2,000",
+      "performers": [
+        {
+          "instrument": "Pf",
+          "name": "平尾隆"
+        },
+        {
+          "instrument": "Ba",
+          "name": "中山とも",
+          "artist_id": "tomo-nakayama"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
+        }
+      ],
+      "description": "",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
+    },
+    {
       "id": "2027-01-09_saturday-jam-session",
       "date": "2027-01-09",
       "title": "Saturday Jam Session",
