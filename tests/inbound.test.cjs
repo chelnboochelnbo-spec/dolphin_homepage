@@ -97,8 +97,22 @@ test('approved closures and December 28 opening agree with the operating schedul
   assert.deepEqual(specialSession.events.map(({id, open, start}) => ({id, open, start})), [
     {id: '2026-12-21_free-improvisation-session', open: '19:00', start: '20:00'},
   ]);
-  assert.equal(operatingDay('2026-12-28', data.events, operations).state, 'bar');
+  assert.equal(operatingDay('2026-12-28', [], operations).state, 'bar');
+  const december28 = operatingDay('2026-12-28', data.events, operations);
+  assert.equal(december28.state, 'event');
+  assert.ok(december28.events.some(event => event.id === '2026-12-28_guitar-trio-live-session'));
   for (const day of ['2026-12-06','2026-12-09','2027-01-01','2027-01-06']) {
     assert.equal(operatingDay(day, data.events, operations).state, 'closed', day);
   }
+});
+
+
+test('public preview without a published event stays Coming Soon, not a bar night', () => {
+  const ops = structuredClone(operations);
+  const day = '2027-01-29';
+  ops.coming_soon = [day];
+  assert.equal(operatingDay(day, [], ops).state, 'coming-soon');
+  assert.equal(operatingDay(day, [fixture({date:day})], ops).state, 'event');
+  ops.overrides[day] = {state:'closed'};
+  assert.equal(operatingDay(day, [fixture({date:day})], ops).state, 'closed');
 });

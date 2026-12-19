@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import re
 import shutil
 from datetime import date
 from html import escape
@@ -50,11 +51,11 @@ def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
         "name": event["title"],
         "url": f"{BASE_URL}{event_url(event)}",
         "startDate": start_date,
-        "endDate": end.isoformat(),
-        "eventStatus": "https://schema.org/EventCompleted" if event_is_past(event) else "https://schema.org/EventScheduled",
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "organizer": {"@type": "Organization", "@id": f"{BASE_URL}/#organizer", "name": "Jazz & Bar DOLPHIN", "url": f"{BASE_URL}/"},
         "location": {
             "@type": "MusicVenue",
+            "@id": f"{BASE_URL}/#dolphin",
             "name": "Jazz & Bar DOLPHIN",
             "address": {
                 "@type": "PostalAddress",
@@ -66,6 +67,21 @@ def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
             }
         }
     }
+    # A date-only end on the start day is misleading when there is an exact start time.
+    # Do not invent an ending time; preserve explicit multi-day boundaries.
+    if event.get("end_date") and end.isoformat() != event["date"]:
+        payload["endDate"] = end.isoformat()
+    if not event_is_past(event):
+        payload["eventStatus"] = "https://schema.org/EventScheduled"
+        # Only expose an unambiguous published admission amount. Do not infer the
+        # total with a drink minimum, pay-what-you-wish or a mixed-price condition.
+        charge = re.fullmatch(r"(?:Charge|Music Charge|MC|チャージ)\s*:?\s*¥\s*([0-9]+(?:,[0-9]{3})*)", str(event.get("charge") or "").strip(), re.I)
+        if charge:
+            payload["offers"] = {
+                "@type": "Offer", "name": "Published admission charge",
+                "price": int(charge.group(1).replace(",", "")), "priceCurrency": "JPY",
+                "url": f"{BASE_URL}{event_url(event)}"
+            }
     if event.get("description"):
         payload["description"] = event["description"]
     flyer = event_flyer_path(event)
