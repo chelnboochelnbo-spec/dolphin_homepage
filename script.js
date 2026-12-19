@@ -181,6 +181,18 @@ function firstUpcomingDate(items, today) {
         .map(item => item.date).sort()[0] || '9999-12-31';
 }
 
+const eventMonthPattern = /^\d{4}-(?:0[1-9]|1[0-2])$/;
+const eventMonthTabs = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
+
+function carryCalendarMonth(link, source, month) {
+    const url = new URL(link.href, window.location.href);
+    if (url.origin !== window.location.origin || !/^\/events\/[^/]+\/(?:index\.html)?$/.test(url.pathname) ||
+        !eventMonthPattern.test(month)) return;
+    url.searchParams.set('fromCalendar', source);
+    url.searchParams.set('calendarMonth', month);
+    link.href = url.href;
+}
+
 function initScheduleFilter() {
     const filterBtns = document.querySelectorAll('.month-link');
     const todayStr = getTokyoDateString();
@@ -200,6 +212,15 @@ function initScheduleFilter() {
             if (date !== '9999-12-31') button.textContent = date.slice(0, 4) + ' ' + group.id.toUpperCase();
         }
     });
+
+    if (window.location.pathname === '/schedule.html') {
+        monthGroups.forEach(group => {
+            group.querySelectorAll('.lineup-item[data-date] a[href]').forEach(link => {
+                const month = link.closest('.lineup-item').dataset.date.slice(0, 7);
+                carryCalendarMonth(link, 'schedule', month);
+            });
+        });
+    }
 
     // --- Tab Switching Logic ---
     function setActiveTab(targetId) {
@@ -228,7 +249,14 @@ function initScheduleFilter() {
         btn.addEventListener('click', () => {
             setActiveTab(btn.dataset.month);
             if (window.location.pathname === '/schedule.html') {
-                window.history.replaceState({ ...window.history.state, dolphinScheduleMonth: btn.dataset.month }, '');
+                const group = monthGroups.find(group => group.id === btn.dataset.month);
+                if (!group) return;
+                const month = firstDate(group).slice(0, 7);
+                if (!eventMonthPattern.test(month)) return;
+                const url = new URL(window.location.href);
+                url.searchParams.set('month', month);
+                url.hash = '';
+                window.history.replaceState({ ...window.history.state, dolphinScheduleMonth: btn.dataset.month }, '', url);
             }
         });
     });
@@ -313,7 +341,15 @@ function initScheduleFilter() {
 
     // The earliest upcoming event determines the initial tab, even across years.
     const savedMonth = window.location.pathname === '/schedule.html' ? window.history.state?.dolphinScheduleMonth : null;
-    if (savedMonth && monthGroups.some(group => group.id === savedMonth && group.querySelector('.lineup-item:not(.past-event)'))) {
+    const requestedMonth = new URLSearchParams(window.location.search).get('month');
+    const requestedGroup = eventMonthPattern.test(requestedMonth) &&
+        monthGroups.find(group => firstDate(group).slice(0, 7) === requestedMonth);
+    if (requestedGroup) {
+        setActiveTab(requestedGroup.id);
+        if (window.location.hash === '#' + requestedGroup.id) {
+            requestAnimationFrame(() => document.querySelector('.month-nav')?.scrollIntoView({ block: 'start' }));
+        }
+    } else if (savedMonth && monthGroups.some(group => group.id === savedMonth && group.querySelector('.lineup-item:not(.past-event)'))) {
         setActiveTab(savedMonth);
     } else if (firstAvailableMonthId) {
         setActiveTab(firstAvailableMonthId);
@@ -328,20 +364,31 @@ function initEventReturn() {
     const detail = document.querySelector('main.event-detail');
     if (!detail || detail.querySelector('.event-return')) return;
 
-    // Use Back only when the event was opened from a schedule on this site.
-    // Otherwise, the link remains a safe, usable route to the schedule.
-    const schedulePaths = new Set(['/', '/index.html', '/schedule.html', '/en/', '/en/index.html', '/zh-hant/', '/zh-hant/index.html']);
-    let previous = null;
-    try {
-        const referrer = new URL(document.referrer);
-        if (referrer.origin === window.location.origin && schedulePaths.has(referrer.pathname)) previous = referrer;
-    } catch (_) { /* No referrer on a direct visit. */ }
+    // Return to a stable URL, not a history entry that may reload without its selected month.
+    const params = new URLSearchParams(window.location.search);
+    const linkedMonth = params.get('calendarMonth');
+    const dateMonth = window.location.pathname.match(/^\/events\/(\d{4}-\d{2})-\d{2}(?=[_/-])/)?.[1];
+    const month = eventMonthPattern.test(linkedMonth) ? linkedMonth :
+        (eventMonthPattern.test(dateMonth) ? dateMonth : null);
+    const source = params.get('fromCalendar');
+    let homePath = null;
+    if (source !== 'schedule') {
+        const homePaths = new Set(['/', '/index.html', '/en/', '/en/index.html', '/zh-hant/', '/zh-hant/index.html']);
+        try {
+            const referrer = new URL(document.referrer);
+            if (referrer.origin === window.location.origin && homePaths.has(referrer.pathname)) homePath = referrer.pathname;
+        } catch (_) { /* Direct visit or suppressed referrer. */ }
+        if (!homePath && source === 'home') homePath = '/';
+    }
+    const tab = month ? eventMonthTabs[Number(month.slice(5)) - 1] : null;
+    const target = homePath ? homePath + (month ? '#calendar-' + month : '#home-calendar') :
+        '/schedule.html' + (tab ? '?month=' + month + '#' + tab : '');
 
     const toolbar = document.createElement('div');
     toolbar.className = 'event-return';
     const link = document.createElement('a');
     link.className = 'event-return-link';
-    link.href = previous ? previous.href : '/schedule.html';
+    link.href = target;
     link.setAttribute('aria-label', '公演詳細を閉じてスケジュールに戻る');
 
     const icon = document.createElement('span');
@@ -350,14 +397,6 @@ function initEventReturn() {
     icon.textContent = '×';
     link.append(icon, document.createTextNode('スケジュールに戻る'));
 
-    link.addEventListener('click', event => {
-        if (!previous || event.defaultPrevented || event.button !== 0 ||
-            event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-        const canGoBack = window.navigation?.canGoBack ?? window.history.length > 1;
-        if (!canGoBack) return;
-        event.preventDefault();
-        window.history.back();
-    });
     toolbar.append(link);
     detail.prepend(toolbar);
 }
