@@ -5555,13 +5555,27 @@
     {
       "id": "2026-12-27_nasu-jinya-live-session",
       "date": "2026-12-27",
-      "title": "那須仁哉企画 Live & Session",
+      "title": "那須仁哉トリオ Live & Session",
       "event_type": "live_session",
       "status": "published",
       "open": "19:00",
       "start": "20:00",
-      "charge": "Charge ¥1,000 + 投げ銭",
-      "performers": [],
+      "charge": "Charge ¥2,000",
+      "performers": [
+        {
+          "instrument": "Pf",
+          "name": "岩村入吹"
+        },
+        {
+          "instrument": "Ba",
+          "name": "那須仁哉"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
+        }
+      ],
       "description": "12月27日（日）夜のライブ＆セッション。",
       "reservation_url": "index.html#reservation",
       "flyer": {
