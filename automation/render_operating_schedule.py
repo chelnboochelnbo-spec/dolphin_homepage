@@ -67,6 +67,16 @@ def validate_operations(operations: dict) -> None:
             raise ValueError(f'{key} dates must use YYYY-MM-DD')
     if set(operations.get('coming_soon', [])) & set(operations.get('pro_coming_soon', [])):
         raise ValueError('Coming Soon categories must not share a date')
+    notices = operations.get('schedule_notices', [])
+    if not isinstance(notices, list):
+        raise ValueError('Schedule notices must be a list')
+    for notice in notices:
+        if not isinstance(notice, dict) or set(notice) != {'start', 'end', 'title', 'note'}:
+            raise ValueError('Schedule notice requires start, end, title and note')
+        if any(not isinstance(value, str) or not value.strip() for value in notice.values()):
+            raise ValueError('Schedule notice values must be nonempty text')
+        if date.fromisoformat(notice['start']) > date.fromisoformat(notice['end']):
+            raise ValueError('Schedule notice end precedes start')
     overrides = operations.get('overrides', {})
     if not isinstance(overrides, dict):
         raise ValueError('Operations overrides must be a date-keyed object')
@@ -140,7 +150,8 @@ def build_days(events: list[dict], operations: dict, today: date,
             visible.append((start, end, event))
     visible.sort(key=lambda item: (item[0], item[2]['title'], item[2]['id']))
     last_day = max([today] + [end for _, end, _ in visible]
-                   + [date.fromisoformat(day) for day in overrides.keys() | previews.keys()])
+                   + [date.fromisoformat(day) for day in overrides.keys() | previews.keys()]
+                   + [date.fromisoformat(n['end']) for n in operations.get('schedule_notices', [])])
     last_day = last_day.replace(day=calendar.monthrange(last_day.year, last_day.month)[1])
     hours = operations['standard_hours']
     close_prefix = '翌' if hours['close'] <= hours['open'] else ''
@@ -186,7 +197,14 @@ def render_schedule(html: str, events: list[dict], operations: dict, today: date
         if not years:
             years = [today.year + (month < today.month)]
         year_label = ' / '.join(map(str, years))
-        body = '\n'.join(row for _, row in entries)
+        dates = [day for day, _ in entries]
+        notices = [
+            '<aside class="operating-schedule-note"><strong>' + escape(n['title'])
+            + '</strong><br>' + escape(n['note']) + '</aside>\n'
+            for n in operations.get('schedule_notices', [])
+            if dates and any(date.fromisoformat(n['start']) <= day <= date.fromisoformat(n['end']) for day in dates)
+        ]
+        body = ''.join(notices) + '\n'.join(row for _, row in entries)
         if not body:
             body = '<p class="operating-schedule-note">この月のスケジュールは順次更新します。</p>'
         section = (
