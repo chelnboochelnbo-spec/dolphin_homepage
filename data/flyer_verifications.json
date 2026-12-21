@@ -10037,6 +10037,55 @@
           "observed_text": "平尾隆トリオ; 2027.01.08 FRI; OPEN 19:00 / START 20:00; CHARGE ¥2,000; Pf 平尾隆 / Ba 中山とも / Dr 永見拓也; JAZZ & BAR DOLPHIN / 石川県金沢市片町2-13-11 ミリオンビル4F"
         }
       }
+    },
+    {
+      "review_id": "visual-20261221-guitar-trio-imura-20261228",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected owner-approved flyer",
+      "reviewed_at": "2026-12-21T08:10:15.571Z",
+      "pixels_inspected": true,
+      "transcription": "Guitar Trio Live&Session feat.居村 猛; 2026.12.28 MON; OPEN 19:00 / START 20:00; CHARGE ¥2,000; Gt 居村 猛 / Ba 中山とも / Dr 永見拓也; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F",
+      "image_path": "assets/flyers/flyer_20261228_guitar-trio-imura.png",
+      "image_sha256": "fdcd98981841e18b7eb991a51113632c539debf374182828bfa4cead29df5b0a",
+      "covered_dates": [
+        "2026-12-28"
+      ],
+      "targets": {
+        "2026-12-28_guitar-trio-live-session": {
+          "facts": {
+            "id": "2026-12-28_guitar-trio-live-session",
+            "date": "2026-12-28",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥2,000",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "居村 猛"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "Guitar Trio Live&Session feat.居村 猛",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "0ce76894b84d09268f478713c80f015608f35c1d80bc283128e9b1e772399816",
+          "observed_text": "Guitar Trio Live&Session feat.居村 猛; 2026.12.28 MON; OPEN 19:00 / START 20:00; CHARGE ¥2,000; Gt 居村 猛 / Ba 中山とも / Dr 永見拓也; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F"
+        }
+      }
     }
   ]
 }
