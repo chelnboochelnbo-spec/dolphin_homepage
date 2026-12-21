@@ -61,9 +61,12 @@ def validate_operations(operations: dict) -> None:
     for key in ('open', 'close'):
         if not re.fullmatch(r'(?:[01]\d|2[0-3]):[0-5]\d', str(hours.get(key, ''))):
             raise ValueError(f'Invalid standard_hours.{key}')
-    previews = operations.get('coming_soon', [])
-    if not isinstance(previews, list) or any(not isinstance(day, str) or date.fromisoformat(day).isoformat() != day for day in previews):
-        raise ValueError('Coming Soon dates must use YYYY-MM-DD')
+    for key in ('coming_soon', 'pro_coming_soon'):
+        dates = operations.get(key, [])
+        if not isinstance(dates, list) or any(not isinstance(day, str) or date.fromisoformat(day).isoformat() != day for day in dates):
+            raise ValueError(f'{key} dates must use YYYY-MM-DD')
+    if set(operations.get('coming_soon', [])) & set(operations.get('pro_coming_soon', [])):
+        raise ValueError('Coming Soon categories must not share a date')
     overrides = operations.get('overrides', {})
     if not isinstance(overrides, dict):
         raise ValueError('Operations overrides must be a date-keyed object')
@@ -72,6 +75,12 @@ def validate_operations(operations: dict) -> None:
             raise ValueError('Override dates must use YYYY-MM-DD')
         if not isinstance(override, dict) or override.get('state') not in {'closed', 'private', 'open', 'bar'}:
             raise ValueError(f'Unknown operating state for {day}')
+
+
+def preview_labels(operations: dict) -> dict[str, str]:
+    """Date-only public labels; never include private booking details."""
+    return ({day: 'Coming Soon' for day in operations.get('coming_soon', [])}
+            | {day: 'プロ企画｜Coming Soon' for day in operations.get('pro_coming_soon', [])})
 
 
 def regular_closure(day: date, operations: dict) -> bool:
@@ -118,7 +127,7 @@ def build_days(events: list[dict], operations: dict, today: date,
     """Fill today through the last published event/override month, never past days."""
     validate_operations(operations)
     overrides = operations.get('overrides', {})
-    previews = set(operations.get('coming_soon', []))
+    previews = preview_labels(operations)
     visible = []
     for event in events:
         if not event_publishable(event, ROOT):
@@ -131,7 +140,7 @@ def build_days(events: list[dict], operations: dict, today: date,
             visible.append((start, end, event))
     visible.sort(key=lambda item: (item[0], item[2]['title'], item[2]['id']))
     last_day = max([today] + [end for _, end, _ in visible]
-                   + [date.fromisoformat(day) for day in overrides.keys() | previews])
+                   + [date.fromisoformat(day) for day in overrides.keys() | previews.keys()])
     last_day = last_day.replace(day=calendar.monthrange(last_day.year, last_day.month)[1])
     hours = operations['standard_hours']
     close_prefix = '翌' if hours['close'] <= hours['open'] else ''
@@ -157,7 +166,7 @@ def build_days(events: list[dict], operations: dict, today: date,
                     rows.append(operating_row(day, 'event', event['title'], '開催日・詳細はイベントページをご確認ください。', event['id']))
             if not rows:
                 if day.isoformat() in previews:
-                    rows = [operating_row(day, 'coming-soon', 'Coming Soon')]
+                    rows = [operating_row(day, 'coming-soon', previews[day.isoformat()])]
                 elif state not in {'open', 'bar'} and regular_closure(day, operations):
                     rows = [operating_row(day, 'closed', '休業')]
                 else:

@@ -14,7 +14,8 @@
     "qr_code"
   ],
   "photography": "allowed",
-  "coming_soon": ["2027-01-29", "2027-01-30", "2027-02-06"],
+  "coming_soon": ["2027-01-29", "2027-01-30"],
+  "pro_coming_soon": ["2027-02-06", "2027-05-14", "2027-10-23"],
   "overrides": {
     "2027-02-07": {
       "state": "closed"
