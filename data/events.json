@@ -5580,9 +5580,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "event_flyer",
+        "github_path": "assets/flyers/flyer_20261227_nasu-jinya-trio.png",
         "canva_design_id": null
       },
       "archive": {
