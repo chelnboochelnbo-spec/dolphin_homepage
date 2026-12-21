@@ -6,6 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'automation'))
 from home_calendar import render_calendar, rebuild_home_calendar, month_shift
+from render_operating_schedule import build_days
 
 ROOT = Path(__file__).resolve().parents[1]
 OPS = {'timezone': 'Asia/Tokyo', 'closed_policy': 'irregular',
@@ -48,6 +49,26 @@ class HomeCalendarTests(unittest.TestCase):
         september = html.split('data-calendar-panel="2028-09"')[1]
         self.assertIn('予定の登録なし', september)
         self.assertNotIn('通常営業', september)
+
+    def test_previews_distinguish_pro_and_keep_confirmed_events_and_closures(self):
+        ops = copy.deepcopy(OPS)
+        ops['coming_soon'] = ['2027-01-29']
+        ops['pro_coming_soon'] = ['2027-02-06', '2027-02-07', '2027-05-14']
+        ops['overrides']['2027-02-07'] = {'state': 'closed'}
+        events = [{'id': 'official', 'date': '2027-05-14', 'title': 'Confirmed', 'status': 'published'}]
+        today = date(2027, 1, 1)
+        html = render_calendar(events, ops, today, ROOT)
+        cell = lambda day: html.split(f'data-calendar-date="{day}"')[1].split('</td>')[0]
+        self.assertIn('>Coming Soon<', cell('2027-01-29'))
+        self.assertIn('>プロ企画｜Coming Soon<', cell('2027-02-06'))
+        self.assertNotIn('Coming Soon', cell('2027-02-07'))
+        self.assertIn('Confirmed', cell('2027-05-14'))
+        self.assertNotIn('Coming Soon', cell('2027-05-14'))
+        days = dict(row for month in build_days(events, ops, today, lambda event: event['title']).values() for row in month)
+        self.assertIn('>Coming Soon<', days[date(2027, 1, 29)])
+        self.assertIn('>プロ企画｜Coming Soon<', days[date(2027, 2, 6)])
+        self.assertIn('休業', days[date(2027, 2, 7)])
+        self.assertEqual(days[date(2027, 5, 14)], 'Confirmed')
 
     def test_idempotent_and_other_content_unchanged(self):
         source = '<head></head><body>BEFORE<!-- Top 3 Upcoming Schedule Items --><div>old</div><div style="text-align: center;">AFTER</div></body>'

@@ -5,7 +5,7 @@ from datetime import date, timedelta
 from html import escape
 
 from publication_guard import event_publishable
-from render_operating_schedule import validate_operations, regular_closure
+from render_operating_schedule import validate_operations, regular_closure, preview_labels
 
 
 def month_shift(day, offset):
@@ -22,9 +22,9 @@ def render_calendar(events, operations, today, root):
     visible = sorted((e for e in events if event_publishable(e, root)),
                      key=lambda e: (e['date'], e.get('start') or '', e['id']))
     overrides = operations.get('overrides', {})
-    previews = set(operations.get('coming_soon', []))
+    previews = preview_labels(operations)
     ends = [date.fromisoformat(e.get('end_date') or e['date']) for e in visible]
-    horizon = max([today] + ends + [date.fromisoformat(d) for d in overrides])
+    horizon = max([today] + ends + [date.fromisoformat(d) for d in overrides.keys() | previews.keys()])
     horizon = horizon.replace(day=calendar.monthrange(horizon.year, horizon.month)[1])
     months = [month_shift(today, offset) for offset in range(HOME_CALENDAR_MONTHS)]
     holiday_rule = operations.get('closure_rule', {}) if operations.get('closed_policy') == 'sunday_holiday_end' else {}
@@ -65,7 +65,7 @@ def render_calendar(events, operations, today, root):
                                       + escape(e['title']) + '</a>' for e in matches)
                 elif day >= today and iso in previews:
                     state = 'coming-soon'
-                    content = '<span class="calendar-state">Coming Soon</span>'
+                    content = '<span class="calendar-state">' + escape(previews[iso]) + '</span>'
                 elif (not closure_known and not state) or day > horizon or day < today:
                     content = '<span class="calendar-empty">予定の登録なし</span>'
                 else:
