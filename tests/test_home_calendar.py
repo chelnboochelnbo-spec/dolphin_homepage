@@ -6,7 +6,7 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / 'automation'))
 from home_calendar import render_calendar, rebuild_home_calendar, month_shift
-from render_operating_schedule import build_days
+from render_operating_schedule import build_days, render_schedule, MONTH_IDS
 
 ROOT = Path(__file__).resolve().parents[1]
 OPS = {'timezone': 'Asia/Tokyo', 'closed_policy': 'irregular',
@@ -69,6 +69,20 @@ class HomeCalendarTests(unittest.TestCase):
         self.assertIn('>プロ企画｜Coming Soon<', days[date(2027, 2, 6)])
         self.assertIn('休業', days[date(2027, 2, 7)])
         self.assertEqual(days[date(2027, 5, 14)], 'Confirmed')
+
+    def test_tentative_notice_has_no_reservation_and_keeps_a_published_event(self):
+        ops = copy.deepcopy(OPS)
+        ops['schedule_notices'] = [{'start': '2027-09-17', 'end': '2027-09-20',
+                                    'title': 'Jazz Street Jam Session｜Coming Soon',
+                                    'note': '開催日調整中。20:00 / ¥3,000（予定）'}]
+        ev = [{'id': 'regular', 'date': '2027-09-18', 'title': 'Saturday Jam Session 2', 'status': 'published'}]
+        source = '<head></head><!-- Month Navigation -->' + ''.join(
+            f'<section id="{m}" class="lineup-month-group"></section>' for m in MONTH_IDS)
+        page = render_schedule(source, ev, ops, date(2027, 9, 1), lambda event: event['title'])
+        self.assertEqual(page.count('Jazz Street Jam Session｜Coming Soon'), 1)
+        self.assertIn('Saturday Jam Session 2', page)
+        self.assertIn('<aside class="operating-schedule-note"><strong>Jazz Street Jam Session', page)
+        self.assertNotIn('reservation', page)
 
     def test_idempotent_and_other_content_unchanged(self):
         source = '<head></head><body>BEFORE<!-- Top 3 Upcoming Schedule Items --><div>old</div><div style="text-align: center;">AFTER</div></body>'
