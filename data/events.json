@@ -7614,7 +7614,7 @@
         },
         {
           "instrument": "Ba",
-          "name": "吉村葵"
+          "name": "那須仁哉"
         },
         {
           "instrument": "Dr",
@@ -7626,9 +7626,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "ready",
-        "source": "owner_approved_flyer",
-        "github_path": "assets/flyers/flyer_20270109_saturday-jam-session.png",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
         "canva_design_id": null
       },
       "archive": {
