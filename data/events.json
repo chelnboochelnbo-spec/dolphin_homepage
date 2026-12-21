@@ -7388,7 +7388,7 @@
     {
       "id": "2026-12-28_guitar-trio-live-session",
       "date": "2026-12-28",
-      "title": "Guitar Trio Live & Session",
+      "title": "Guitar Trio Live&Session feat.居村 猛",
       "event_type": "live_session",
       "status": "published",
       "open": "19:00",
@@ -7414,9 +7414,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "event_flyer",
+        "github_path": "assets/flyers/flyer_20261228_guitar-trio-imura.png",
         "canva_design_id": null
       },
       "archive": {
