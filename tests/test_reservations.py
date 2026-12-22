@@ -26,7 +26,7 @@ class Reservations(unittest.TestCase):
         events = [{'date': '2027-01-02', 'status': 'published'}]
         with patch('event_utils.current_jst_date', return_value=date(2026, 10, 5)):
             rendered = render_events.sync_month_years(html, events)
-            self.assertIn('JANUARY 2027', rendered)
+            self.assertIn('January 2027', rendered)
             self.assertEqual(rendered, render_events.sync_month_years(rendered, events))
 
     def test_options_and_regeneration(self):

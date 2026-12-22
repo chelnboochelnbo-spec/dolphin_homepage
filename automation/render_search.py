@@ -68,7 +68,7 @@ def schema_business(language, operations, events, today):
     }
     payload = {
         "@context": "https://schema.org", "@type": ["BarOrPub", "MusicVenue"],
-        "@id": BASE + "/#dolphin", "name": "Jazz & Bar DOLPHIN", "url": BASE + "/",
+        "@id": BASE + "/#dolphin", "name": "Jazz & Bar Dolphin", "url": BASE + "/",
         "description": DESCRIPTIONS[language], "telephone": "+81-80-3895-0821",
         "address": address, "priceRange": "¥¥",
         "logo": BASE + "/logo_new.png",

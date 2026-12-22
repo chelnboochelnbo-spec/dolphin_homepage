@@ -194,15 +194,15 @@ def render_artist_card(artist: dict, appearance_count: int) -> str:
 
 def render_artists_index(artists: list[dict], events: list[dict]) -> str:
     available = {artist["instrument"] for artist in artists}
-    filter_buttons = ['<button class="artist-filter active" type="button" data-artist-filter="ALL">ALL</button>']
+    filter_buttons = ['<button class="artist-filter active" type="button" data-artist-filter="ALL">All</button>']
     for instrument in INSTRUMENT_ORDER:
         if instrument in available:
             filter_buttons.append(
                 f'<button class="artist-filter" type="button" data-artist-filter="{escape(instrument.upper(), quote=True)}">{escape(instrument.upper())}</button>'
             )
     cards = "\n".join(render_artist_card(artist, len(merged_appearances(artist, events))) for artist in artists)
-    title = "ARTISTS | Jazz & Bar DOLPHIN 金沢"
-    description = "Jazz & Bar DOLPHIN（金沢）に出演してきたミュージシャンのアーカイブ。出演履歴とともに、DOLPHINに積み重なってきた音楽の時間を記録します。"
+    title = "Artists | Jazz & Bar Dolphin 金沢"
+    description = "Jazz & Bar Dolphin（金沢）に出演してきたミュージシャンのアーカイブ。出演履歴とともに、Dolphinに積み重なってきた音楽の時間を記録します。"
     canonical = f"{BASE_URL}/artists/"
     return f'''<!-- GENERATED: DOLPHIN ARTISTS INDEX -->
 {shell_head(title, description, canonical, f'{BASE_URL}/logo_new.png')}
@@ -210,9 +210,9 @@ def render_artists_index(artists: list[dict], events: list[dict]) -> str:
 {nav_block('artists')}
 <header class="artists-hero">
     <div class="artists-hero-inner">
-        <p class="artists-kicker">DOLPHIN MUSIC ARCHIVE</p>
-        <h1 class="artists-title">ARTISTS</h1>
-        <p class="artists-lead">DOLPHINで音を重ねてきたミュージシャンたち。公演の記憶を、出演履歴とともに残していきます。</p>
+        <p class="artists-kicker">Dolphin Music Archive</p>
+        <h1 class="artists-title">Artists</h1>
+        <p class="artists-lead">Dolphinで音を重ねてきたミュージシャンたち。公演の記憶を、出演履歴とともに残していきます。</p>
     </div>
 </header>
 <main class="artists-main">
@@ -251,11 +251,11 @@ def artist_json_ld(artist: dict, canonical: str) -> str:
 def render_artist_detail(artist: dict, events: list[dict]) -> str:
     appearances = merged_appearances(artist, events)
     canonical = f"{BASE_URL}/artists/{artist['id']}/"
-    title = f"{artist['artist_name']} | ARTISTS | Jazz & Bar DOLPHIN 金沢"
+    title = f"{artist['artist_name']} | Artists | Jazz & Bar Dolphin 金沢"
     description_parts = [artist["artist_name"]]
     if artist.get("instrument"):
         description_parts.append(artist["instrument"])
-    description = " / ".join(description_parts) + "。Jazz & Bar DOLPHIN（金沢）での出演履歴を掲載しています。"
+    description = " / ".join(description_parts) + "。Jazz & Bar Dolphin（金沢）での出演履歴を掲載しています。"
     og_image = f"{BASE_URL}{root_asset(artist.get('photo') or 'logo_new.png')}"
 
     if artist.get("photo"):
@@ -295,7 +295,7 @@ def render_artist_detail(artist: dict, events: list[dict]) -> str:
     <div class="artist-detail-inner artist-detail-grid">
         <div class="artist-detail-photo">{photo_html}</div>
         <div>
-            <p class="artist-eyebrow">DOLPHIN ARTISTS ARCHIVE</p>
+            <p class="artist-eyebrow">Dolphin Artists Archive</p>
             <h1 class="artist-detail-name">{escape(artist['artist_name'])}</h1>
             <p class="artist-detail-name-en">{escape(artist.get('artist_name_en') or '')}</p>
             <p class="artist-detail-instrument">{escape(artist['instrument'])}</p>
@@ -304,16 +304,16 @@ def render_artist_detail(artist: dict, events: list[dict]) -> str:
 </header>
 <main class="artist-detail-content">
     <section>
-        <h2 class="artist-section-title">PROFILE</h2>
+        <h2 class="artist-section-title">Profile</h2>
         <p class="{profile_class}">{profile_html}</p>
         <div style="margin-top:2.5rem;">
-            <h2 class="artist-section-title">LINKS</h2>
+            <h2 class="artist-section-title">Links</h2>
             <div class="artist-links">{links_html}</div>
         </div>
         <a class="artist-back" href="/artists/">← VIEW ALL ARTISTS</a>
     </section>
     <section>
-        <h2 class="artist-section-title">APPEARANCES AT DOLPHIN</h2>
+        <h2 class="artist-section-title">Appearances at Dolphin</h2>
         <ul class="appearance-list">{''.join(appearance_html)}</ul>
     </section>
 </main>

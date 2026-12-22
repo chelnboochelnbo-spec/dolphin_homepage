@@ -1,7 +1,7 @@
 (function (root) {
     'use strict';
     const months = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
-    const typeLabels = { live: 'LIVE', session: 'JAM', live_session: 'LIVE & JAM' };
+    const typeLabels = { live: 'Live', session: 'Jam', live_session: 'Live & Jam' };
     const discoverySources = new Set(['Google Maps', 'Hotel', 'SNS', 'Friend', 'Other']);
     function todayJST(now = new Date()) {
         const parts = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(now).map(p => [p.type, p.value]));
@@ -173,7 +173,7 @@
             fill(id); syncWebForm(); say('');
         }
         function appendEvent(card, event, showDate) {
-            card.append(node('p', typeLabels[event.event_type] || 'EVENT', 'night-type'));
+            card.append(node('p', typeLabels[event.event_type] || 'Event', 'night-type'));
             card.append(node('h3', event.title + (event.display?.subtitle ? ` — ${event.display.subtitle}` : '')));
             if (showDate) card.append(node('p', `${dateEN(event.date)}${event.end_date && event.end_date !== event.date ? ` – ${dateEN(event.end_date)}` : ''}`, 'small'));
             card.append(node('p', `${event.open ? `Doors ${event.open}` : 'Doors to be confirmed'} / ${event.start ? `Starts ${event.start}` : 'Start time to be confirmed'} (JST)`, 'small'));
@@ -209,7 +209,7 @@
                         appendEvent(details, event, false); card.append(details);
                     }
                 } else {
-                    const labels = { closed: 'CLOSED', private: 'PRIVATE', bar: 'BAR NIGHT', 'coming-soon': 'Coming Soon', unknown: 'PLEASE CHECK' };
+                    const labels = { closed: 'Closed', private: 'Private', bar: 'Bar Night', 'coming-soon': 'Coming Soon', unknown: 'Please Check' };
                     card.append(node('p', labels[day.state], 'night-type'));
                     if (day.state === 'bar') {
                         card.append(node('p', day.hours + ' (JST)', 'small'));

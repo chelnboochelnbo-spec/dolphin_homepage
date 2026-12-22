@@ -125,7 +125,7 @@ async function initTonight() {
         if (override?.state === 'closed' || override?.state === 'private') {
             const isClosed = override.state === 'closed';
             card.dataset.state = override.state;
-            typeEl.textContent = isClosed ? 'CLOSED' : 'PRIVATE';
+            typeEl.textContent = isClosed ? 'Closed' : 'Private';
             titleEl.textContent = isClosed ? '本日は休業します' : '本日は貸切営業です';
             noteEl.textContent = override.note || '次回の営業情報はScheduleでご確認ください。';
             openEl.textContent = '—';
@@ -137,18 +137,18 @@ async function initTonight() {
         }
 
         if (event) {
-            const typeLabels = { live: 'LIVE', session: 'JAM', live_session: 'LIVE & JAM' };
+            const typeLabels = { live: 'Live', session: 'Jam', live_session: 'Live & Jam' };
             const open = event.open || operations.standard_hours.open;
             const timeLabel = event.start ? `Open ${open} / Start ${event.start}` : `Open ${open}`;
             card.dataset.state = 'event';
-            typeEl.textContent = typeLabels[event.event_type] || 'EVENT';
+            typeEl.textContent = typeLabels[event.event_type] || 'Event';
             titleEl.textContent = event.title;
             noteEl.textContent = timeLabel;
             openEl.textContent = open;
             priceEl.textContent = event.charge || `イベント料金 ${operations.event_price_from}〜`;
             linkEl.href = `/events/${event.id}/`;
             linkEl.textContent = 'イベント詳細';
-            if (ticker) ticker.textContent = `TONIGHT: ${typeEl.textContent} · ${event.title} · ${timeLabel}`;
+            if (ticker) ticker.textContent = `Tonight: ${typeEl.textContent} · ${event.title} · ${timeLabel}`;
             return;
         }
 
@@ -166,17 +166,17 @@ async function initTonight() {
         }
 
         card.dataset.state = 'bar';
-        typeEl.textContent = 'BAR NIGHT';
+        typeEl.textContent = 'Bar Night';
         titleEl.textContent = '音楽と一杯を、片町の4階で。';
         noteEl.textContent = `通常営業 ${operations.standard_hours.open}–${operations.standard_hours.close}`;
         openEl.textContent = operations.standard_hours.open;
         priceEl.textContent = `通常チャージ ${operations.bar_charge}`;
         linkEl.href = '#access';
         linkEl.textContent = 'アクセスを見る';
-        if (ticker) ticker.textContent = `TONIGHT: BAR NIGHT · ${operations.standard_hours.open}–${operations.standard_hours.close} · 通常チャージ ${operations.bar_charge}`;
+        if (ticker) ticker.textContent = `Tonight: Bar Night · ${operations.standard_hours.open}–${operations.standard_hours.close} · 通常チャージ ${operations.bar_charge}`;
     } catch (error) {
         card.dataset.state = 'unknown';
-        typeEl.textContent = 'CHECK BEFORE VISITING';
+        typeEl.textContent = 'Check Before Visiting';
         titleEl.textContent = '本日の営業情報は確認中です';
         noteEl.textContent = 'ご来店前に電話またはメールでお問い合わせください。';
         openEl.textContent = '—';
