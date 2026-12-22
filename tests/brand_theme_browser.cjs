@@ -23,7 +23,7 @@ async function checkContrast(locator, label) {
   const server=spawn('python',['-m','http.server','8765','--bind','127.0.0.1'],{stdio:'ignore'});
   let browser; const checks=[];
   try {
-    for(let i=0;i<50;i++){try{if((await fetch(origin)).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
+    for(let i=0;i<50;i++){try{if((await fetch(origin,{method:'HEAD'})).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
     browser=await chromium.launch({headless:true});
     for (const width of [1440,390,320]) {
       const context=await browser.newContext({viewport:{width,height:1000},reducedMotion:'reduce'});

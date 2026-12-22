@@ -10,7 +10,7 @@ fs.mkdirSync(out, { recursive: true });
   const server = spawn('python', ['-m','http.server','8768','--bind','127.0.0.1'], {stdio:'ignore'});
   let browser;
   try {
-    for(let i=0;i<50;i++){try{if((await fetch(origin)).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
+    for(let i=0;i<50;i++){try{if((await fetch(origin,{method:'HEAD'})).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
     browser = await chromium.launch({headless:true, ...(process.env.CHROMIUM_PATH ? {executablePath:process.env.CHROMIUM_PATH} : {})});
     for(const width of [1440,390,320]) {
       const context = await browser.newContext({viewport:{width,height:1000}, timezoneId:'America/Los_Angeles', reducedMotion:'reduce'});
