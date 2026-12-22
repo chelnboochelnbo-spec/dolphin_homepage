@@ -1,4 +1,5 @@
 const {chromium}=require('playwright');
+const {titleCase}=require('../site-title-case.js');
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {spawn,execFileSync}=require('node:child_process');
 const http=require('node:http'),https=require('node:https');
@@ -84,7 +85,8 @@ const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-1
     assert.equal(eventUrl.searchParams.get("calendarMonth"),linkFixture[0]);
     await link.scrollIntoViewIfNeeded();await link.focus();await page.keyboard.press('Enter');
     await page.waitForURL(url=>url.pathname===eventUrl.pathname && url.searchParams.get("fromCalendar")==="home" && url.searchParams.get("calendarMonth")===linkFixture[0]);
-    assert.equal(await page.locator('h1').innerText(),linkFixture[2]);
+    await page.locator('html[data-site-title-case]').waitFor({state:'attached'});
+    assert.equal(await page.locator('h1').innerText(),titleCase(linkFixture[2]));
    }
    await context.close();
    }
