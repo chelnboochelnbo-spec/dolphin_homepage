@@ -294,8 +294,8 @@ def sync_month_years(html: str, events: list[dict]) -> str:
                         and not event_is_past(event)})
         if not years:
             continue
-        pattern = re.compile(rf'(<section id="{month_id}" class="lineup-month-group">\s*<h2 class="lineup-month-header">{month}<span>[A-Z]+) [^<]*(</span></h2>)')
-        html, count = pattern.subn(lambda match: match[1] + ' ' + ' / '.join(years) + match[2], html, count=1)
+        pattern = re.compile(rf'(<section id="{month_id}" class="lineup-month-group">\s*<h2 class="lineup-month-header">{month}<span>)([A-Za-z]+) [^<]*(</span></h2>)')
+        html, count = pattern.subn(lambda match: match[1] + match[2].title() + ' ' + ' / '.join(years) + match[3], html, count=1)
         if count != 1:
             raise ValueError(f'Month header missing: {month_id}')
     return html

@@ -209,7 +209,7 @@ def render_schedule(html: str, events: list[dict], operations: dict, today: date
             body = '<p class="operating-schedule-note">この月のスケジュールは順次更新します。</p>'
         section = (
             f'<section id="{month_id}" class="lineup-month-group">\n'
-            f'<h2 class="lineup-month-header">{month}<span>{calendar.month_name[month].upper()} {year_label}</span></h2>\n'
+            f'<h2 class="lineup-month-header">{month}<span>{calendar.month_name[month]} {year_label}</span></h2>\n'
             f'<div class="lineup-list">\n{body}\n</div>\n</section>'
         )
         pattern = rf'<section id="{month_id}" class="lineup-month-group">.*?</section>'

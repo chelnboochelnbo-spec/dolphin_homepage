@@ -52,11 +52,11 @@ def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
         "url": f"{BASE_URL}{event_url(event)}",
         "startDate": start_date,
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
-        "organizer": {"@type": "Organization", "@id": f"{BASE_URL}/#organizer", "name": "Jazz & Bar DOLPHIN", "url": f"{BASE_URL}/"},
+        "organizer": {"@type": "Organization", "@id": f"{BASE_URL}/#organizer", "name": "Jazz & Bar Dolphin", "url": f"{BASE_URL}/"},
         "location": {
             "@type": "MusicVenue",
             "@id": f"{BASE_URL}/#dolphin",
-            "name": "Jazz & Bar DOLPHIN",
+            "name": "Jazz & Bar Dolphin",
             "address": {
                 "@type": "PostalAddress",
                 "addressLocality": "金沢市",
@@ -120,8 +120,8 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
     end = event_end_date(event)
     is_past = event_is_past(event)
     canonical = f"{BASE_URL}{event_url(event)}"
-    title = f"{event['title']} | Jazz & Bar DOLPHIN 金沢"
-    fallback = f"{start.year}年{start.month}月{start.day}日、Jazz & Bar DOLPHIN（金沢）で開催{'した' if is_past else '予定の'}「{event['title']}」。"
+    title = f"{event['title']} | Jazz & Bar Dolphin 金沢"
+    fallback = f"{start.year}年{start.month}月{start.day}日、Jazz & Bar Dolphin（金沢）で開催{'した' if is_past else '予定の'}「{event['title']}」。"
     description = event.get("description") or fallback
     flyer = event_flyer_path(event)
     og_image = f"{BASE_URL}{flyer}" if flyer else ""
@@ -129,7 +129,7 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
     if flyer:
         media = f'<img class="event-flyer" src="{escape(flyer, quote=True)}" alt="{escape(event["title"], quote=True)} Flyer">'
     else:
-        media = '<div class="event-flyer-empty">NO IMAGE</div>'
+        media = '<div class="event-flyer-empty">No Image</div>'
 
     performers = []
     for performer in event.get("performers") or []:
@@ -156,10 +156,10 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
     archive_data = event.get("archive") or {}
     extras = []
     if archive_data.get("comment"):
-        extras.append(f'<section class="event-extra"><h2>NOTE</h2><p>{escape(archive_data["comment"])}</p></section>')
+        extras.append(f'<section class="event-extra"><h2>Note</h2><p>{escape(archive_data["comment"])}</p></section>')
     if archive_data.get("setlist"):
         items = "".join(f"<li>{escape(str(item))}</li>" for item in archive_data["setlist"])
-        extras.append(f'<section class="event-extra"><h2>SETLIST</h2><ol>{items}</ol></section>')
+        extras.append(f'<section class="event-extra"><h2>Setlist</h2><ol>{items}</ol></section>')
     external = []
     for label, url in (("YOUTUBE", archive_data.get("youtube")), ("INSTAGRAM", archive_data.get("instagram"))):
         if url:
@@ -168,9 +168,9 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
         if isinstance(item, dict) and item.get("url"):
             external.append(f'<a href="{escape(item["url"], quote=True)}" target="_blank" rel="noopener noreferrer">{escape(item.get("label") or "LINK")}</a>')
     if external:
-        extras.append(f'<section class="event-extra"><h2>LINKS</h2><div class="event-links">{"".join(external)}</div></section>')
+        extras.append(f'<section class="event-extra"><h2>Links</h2><div class="event-links">{"".join(external)}</div></section>')
 
-    action = '<a class="event-action" href="/archive/">BACK TO LIVE ARCHIVE</a>' if is_past else f'<a class="event-action" href="/?event_id={quote(event["id"])}#reservation">RESERVATION</a> <a class="event-action" href="/en/?event_id={quote(event["id"])}#reservation" lang="en">Reserve in English</a>'
+    action = '<a class="event-action" href="/archive/">Back to Live Archive</a>' if is_past else f'<a class="event-action" href="/?event_id={quote(event["id"])}#reservation">Reservation</a> <a class="event-action" href="/en/?event_id={quote(event["id"])}#reservation" lang="en">Reserve in English</a>'
     status = "PAST EVENT" if is_past else "UPCOMING"
     description_html = f'<p class="event-description">{escape(event.get("description") or "")}</p>' if event.get("description") else ""
     extras_html = "".join(extras)

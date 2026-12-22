@@ -1,4 +1,5 @@
 const {chromium}=require('playwright');
+const {titleCase}=require('../site-title-case.js');
 const assert=require('node:assert/strict'),fs=require('node:fs'),path=require('node:path');
 const {spawn,execFileSync}=require('node:child_process');
 const http=require('node:http'),https=require('node:https');
@@ -61,9 +62,9 @@ const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-1
    for(const [m,tests] of Object.entries({
     '2026-10':[['2026-10-14','休業'],['2026-10-26','休業']],
     '2026-11':[['2026-11-17','休業'],['2026-11-18','休業']],
-    '2026-12':[['2026-12-14','休業'],['2026-12-21','FREE IMPROVISATION SESSION'],['2026-12-28','Guitar Trio Live']],
-    '2027-01':[['2027-01-02','休業'],['2027-01-11','休業'],['2027-01-18','FREE IMPROVISATION SESSION'],['2027-01-25','FREE IMPROVISATION SESSION']],
-    '2027-05':[['2027-05-03','通常営業'],['2027-05-05','FUNK LIVE & SESSION'],['2027-05-09','通常営業']]
+    '2026-12':[['2026-12-14','休業'],['2026-12-21','Free Improvisation Session'],['2026-12-28','Guitar Trio Live']],
+    '2027-01':[['2027-01-02','休業'],['2027-01-11','休業'],['2027-01-18','Free Improvisation Session'],['2027-01-25','Free Improvisation Session']],
+    '2027-05':[['2027-05-03','通常営業'],['2027-05-05','Funk Live & Session'],['2027-05-09','通常営業']]
    })){
     if(!months.includes(m))continue;
     await page.locator(`[data-calendar-month="${m}"]`).click();
@@ -71,7 +72,7 @@ const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-1
     if(m==='2027-01')assert(!(await page.locator('[data-calendar-date="2027-01-02"]').innerText()).includes('Saturday Jam'));
    }
    const linkFixture=months.includes('2026-11')?['2026-11','2026-11-28_balloon-vine-trio','Balloon vine Trio']:
-       months.includes('2026-12')?['2026-12','2026-12-21_free-improvisation-session','FREE IMPROVISATION SESSION']:
+       months.includes('2026-12')?['2026-12','2026-12-21_free-improvisation-session','Free Improvisation Session']:
        months.includes('2027-01')?['2027-01','2027-01-09_saturday-jam-session','Saturday Jam Session']:null;
    if(linkFixture)await page.locator(`[data-calendar-month="${linkFixture[0]}"]`).click();
    assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1));
@@ -84,7 +85,8 @@ const fixtureDates=[...new Set([actualToday,'2026-10-07','2026-10-27','2026-12-1
     assert.equal(eventUrl.searchParams.get("calendarMonth"),linkFixture[0]);
     await link.scrollIntoViewIfNeeded();await link.focus();await page.keyboard.press('Enter');
     await page.waitForURL(url=>url.pathname===eventUrl.pathname && url.searchParams.get("fromCalendar")==="home" && url.searchParams.get("calendarMonth")===linkFixture[0]);
-    assert.equal(await page.locator('h1').innerText(),linkFixture[2]);
+    await page.locator('html[data-site-title-case]').waitFor({state:'attached'});
+    assert.equal(await page.locator('h1').innerText(),titleCase(linkFixture[2]));
    }
    await context.close();
    }

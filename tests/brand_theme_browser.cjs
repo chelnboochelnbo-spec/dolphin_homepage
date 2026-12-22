@@ -23,7 +23,7 @@ async function checkContrast(locator, label) {
   const server=spawn('python',['-m','http.server','8765','--bind','127.0.0.1'],{stdio:'ignore'});
   let browser; const checks=[];
   try {
-    for(let i=0;i<50;i++){try{if((await fetch(origin)).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
+    for(let i=0;i<50;i++){try{if((await fetch(origin,{method:'HEAD'})).ok)break;}catch{}await new Promise(r=>setTimeout(r,100));}
     browser=await chromium.launch({headless:true});
     for (const width of [1440,390,320]) {
       const context=await browser.newContext({viewport:{width,height:1000},reducedMotion:'reduce'});
@@ -35,6 +35,10 @@ async function checkContrast(locator, label) {
       const page=await context.newPage();
       await page.goto(origin,{waitUntil:'networkidle'});
       await page.locator('.brand-hero-logo').waitFor();
+      assert.match(await page.title(), /^Jazz & Bar Dolphin \|/);
+      await page.waitForSelector('html[data-site-title-case]', {state:'attached'});
+      assert.equal(await page.locator('.tonight-eyebrow').innerText(),'Tonight At Dolphin');
+      assert.equal(await page.locator('.hero-kicker').innerText(),'Hidden Jazz Bar · Live Music · Kanazawa Night');
       assert(await page.locator('.brand-nav-logo').first().evaluate(el=>el.complete&&el.naturalWidth>0),'Logo failed to load');
       assert.equal(await page.locator('.hero').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(11, 11, 11)');
       checks.push(await checkContrast(page.locator('.hero .hero-btn-primary'),`home CTA ${width}`));
@@ -57,7 +61,7 @@ async function checkContrast(locator, label) {
       });
       await page.screenshot({path:`${out}/home-${width}.png`});
       await page.goto(`${origin}/schedule.html`,{waitUntil:'networkidle'});
-      assert.equal(await page.locator('h1').textContent(),'SCHEDULE');
+      assert.equal(await page.locator('h1').textContent(),'Schedule');
       const active=page.locator('.month-link.active');
       checks.push(await checkContrast(active,`active month ${width}`));
       const card=page.locator('.lineup-month-group.active .lineup-item:not(.operating-day)').first();
@@ -73,6 +77,8 @@ async function checkContrast(locator, label) {
       await page.screenshot({path:`${out}/schedule-${width}.png`});
       for(const lang of ['en','zh-tw']){
         await page.goto(`${origin}/${lang}/`,{waitUntil:'networkidle'});
+        assert.match(await page.title(), /Jazz & Bar Dolphin/);
+        assert.equal(await page.locator('.eyebrow').first().innerText(),'Live Jazz · Katamachi · Kanazawa');
         assert(await page.locator('.brand-nav-logo').first().evaluate(el=>el.complete&&el.naturalWidth>0));
         checks.push(await checkContrast(page.locator('.inbound-hero .btn.primary'),`${lang} CTA ${width}`));
         const reservationHeading=page.locator('#reservation h2').first();

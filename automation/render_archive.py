@@ -107,7 +107,7 @@ def event_card(event: dict) -> str:
         card_lines.append(performers_html)
     card_lines.extend([
         f'<div class="archive-card-meta">{"".join(meta)}</div>',
-        f'<a class="archive-card-link" href="{event_url(event)}">VIEW EVENT</a>',
+        f'<a class="archive-card-link" href="{event_url(event)}">View Event</a>',
         '</div>',
         '</article>',
     ])
@@ -124,7 +124,7 @@ def render_archive(events: list[dict]) -> str:
 
     year_controls = ""
     if len(years) > 1:
-        buttons = ['<button type="button" class="archive-filter active" data-archive-year="ALL">ALL YEARS</button>']
+        buttons = ['<button type="button" class="archive-filter active" data-archive-year="ALL">All Years</button>']
         buttons.extend(
             f'<button type="button" class="archive-filter" data-archive-year="{year}">{year}</button>'
             for year in years
@@ -133,9 +133,9 @@ def render_archive(events: list[dict]) -> str:
 
     type_controls = (
         '<div class="archive-filter-group" aria-label="イベントタイプで絞り込み">'
-        '<button type="button" class="archive-filter active" data-archive-type="ALL">ALL</button>'
-        '<button type="button" class="archive-filter" data-archive-type="live">LIVE</button>'
-        '<button type="button" class="archive-filter" data-archive-type="session">SESSION</button>'
+        '<button type="button" class="archive-filter active" data-archive-type="ALL">All</button>'
+        '<button type="button" class="archive-filter" data-archive-type="live">Live</button>'
+        '<button type="button" class="archive-filter" data-archive-type="session">Session</button>'
         '<button type="button" class="archive-filter" data-archive-type="live_session">LIVE &amp; SESSION</button>'
         '</div>'
     )
@@ -154,8 +154,8 @@ def render_archive(events: list[dict]) -> str:
     if not sections:
         sections.append('<p class="archive-empty-state">過去のライブはこれからここに蓄積されていきます。</p>')
 
-    title = "LIVE ARCHIVE | Jazz & Bar DOLPHIN 金沢"
-    description = "Jazz & Bar DOLPHIN（金沢）で開催してきたライブとセッションの記録。公演終了後、自動的に蓄積されるDOLPHINのライブアーカイブです。"
+    title = "Live Archive | Jazz & Bar Dolphin 金沢"
+    description = "Jazz & Bar Dolphin（金沢）で開催してきたライブとセッションの記録。公演終了後、自動的に蓄積されるDOLPHINのライブアーカイブです。"
     canonical = f"{BASE_URL}/archive/"
     return f'''<!-- GENERATED: DOLPHIN LIVE ARCHIVE -->
 <!DOCTYPE html>
@@ -196,8 +196,8 @@ def render_archive(events: list[dict]) -> str:
 
 <header class="archive-hero">
     <div class="archive-inner">
-        <p class="archive-kicker">DOLPHIN MUSIC HISTORY</p>
-        <h1>LIVE ARCHIVE</h1>
+        <p class="archive-kicker">Dolphin Music History</p>
+        <h1>Live Archive</h1>
         <p class="archive-lead">ここで鳴った音楽の記録。開催を終えたライブやセッションが、時系列で静かに積み重なっていきます。</p>
     </div>
 </header>
@@ -222,16 +222,16 @@ def ensure_home_archive_link() -> None:
     if not INDEX_FILE.exists():
         return
     html = INDEX_FILE.read_text(encoding="utf-8-sig")
-    marker = '<a href="/archive/" class="lineup-archive-link">LIVE ARCHIVE</a>'
+    marker = '<a href="/archive/" class="lineup-archive-link">Live Archive</a>'
     if marker in html:
         return
     target = re.search(
-        r'(<a href="schedule\.html" class="lineup-reserve-btn">VIEW FULL LINEUP</a>)',
+        r'(<a href="schedule\.html" class="lineup-reserve-btn">View Full Lineup</a>)',
         html,
     )
     if not target:
         return
-    replacement = target.group(1) + '\n                <a href="/archive/" class="lineup-archive-link">LIVE ARCHIVE</a>'
+    replacement = target.group(1) + '\n                <a href="/archive/" class="lineup-archive-link">Live Archive</a>'
     html = html[:target.start()] + replacement + html[target.end():]
     INDEX_FILE.write_text(html, encoding="utf-8")
 
