@@ -28,7 +28,7 @@ fs.mkdirSync(out, { recursive: true });
       assert.match(await page.locator('#englishWeek > article').first().innerText(),/Tonight.*Tue,? 13 Oct 2026/);
       assert.match(await page.locator('#englishWeek [data-date="2026-10-13"]').innerText(),/Live & Jam[\s\S]*Doors 19:30 \/ Starts 20:00[\s\S]*¥4,500/);
       assert.match(await page.locator('#englishWeek [data-date="2026-10-14"]').innerText(),/Closed/);
-      assert.match(await page.locator('#englishWeek [data-date="2026-10-17"]').innerText(),/JAM[\s\S]*¥2,000 \+ 2-drink minimum/);
+      assert.match(await page.locator('#englishWeek [data-date="2026-10-17"]').innerText(),/Jam[\s\S]*¥2,000 \+ 2-drink minimum/);
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`overflow at ${width}`);
       assert(await page.locator('.brand-hero-logo').evaluate(el=>el.complete&&el.naturalWidth>0));
       await page.screenshot({path:`${out}/english-${width}.png`,fullPage:false});
