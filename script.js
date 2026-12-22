@@ -1,3 +1,10 @@
+// Legacy and generated pages share this entry point.
+if (document.head && !document.querySelector('script[src="/site-title-case.js"]')) {
+    const siteTitleCase = document.createElement('script');
+    siteTitleCase.src = '/site-title-case.js';
+    document.head.append(siteTitleCase);
+}
+
 document.addEventListener('DOMContentLoaded', () => {
     initScheduleFilter();
     initEventReturn();

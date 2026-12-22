@@ -36,6 +36,8 @@ async function checkContrast(locator, label) {
       await page.goto(origin,{waitUntil:'networkidle'});
       await page.locator('.brand-hero-logo').waitFor();
       assert.match(await page.title(), /^Jazz & Bar Dolphin \|/);
+      await page.waitForSelector('html[data-site-title-case]', {state:'attached'});
+      assert.equal(await page.locator('.tonight-eyebrow').innerText(),'Tonight At Dolphin');
       assert.equal(await page.locator('.hero-kicker').innerText(),'Hidden Jazz Bar · Live Music · Kanazawa Night');
       assert(await page.locator('.brand-nav-logo').first().evaluate(el=>el.complete&&el.naturalWidth>0),'Logo failed to load');
       assert.equal(await page.locator('.hero').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(11, 11, 11)');
