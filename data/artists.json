@@ -9,7 +9,7 @@
       "photo": "assets/artists/tomo-nakayama.jpg",
       "profile": "金沢出身のベーシスト。エレクトリックベースを織原良次に、ウッドベースを井上陽介に師事。ジャズを軸に、ラテンやフラメンコ、和楽器との共演にも取り組む。DOLPHINでは定例セッションなどに出演。",
       "website": "https://bass-tomonakayama.jp/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/basso_tomo_nakayama/",
       "youtube": "",
       "appearances": [
         {
@@ -62,7 +62,8 @@
           "event_title": "Monthly Voices",
           "event_url": ""
         }
-      ]
+      ],
+      "instagram_source": "https://www.instagram.com/p/DfOaCZbHxdz/"
     },
     {
       "id": "kaoru-kurokawa",
@@ -148,7 +149,7 @@
       "photo": "",
       "profile": "ジャズピアニスト。早稲田大学在学中にモダンジャズ研究会とハイソサエティオーケストラに参加し、ジャズピアノを清水くるみに師事。自身のトリオのほか、JJ Soul、Jubticabaなどで演奏する。",
       "website": "",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/micco762/",
       "youtube": "",
       "appearances": [
         {
@@ -156,7 +157,8 @@
           "event_title": "永武幹子 Special Live & Session",
           "event_url": ""
         }
-      ]
+      ],
+      "instagram_source": "https://www.maicohara.com/au/070"
     },
     {
       "id": "akemi-uogashi",
@@ -166,7 +168,7 @@
       "photo": "",
       "profile": "ジャズピアニスト、作曲家。東京藝術大学音楽学部作曲科を卒業。トリオ作品『はしごを抱きしめる』『照らす』や、井上銘とのデュオ作品を発表。映画『白鍵と黒鍵の間に』の音楽も担当した。",
       "website": "https://amiogaeri.com/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/ami_ogaeri/",
       "youtube": "",
       "appearances": [
         {
@@ -179,7 +181,8 @@
           "event_title": "魚返明未 Solo & Duo",
           "event_url": ""
         }
-      ]
+      ],
+      "instagram_source": "https://www.bluenoteplace.jp/live/ami-ogaeri-240422/"
     },
     {
       "id": "jun-furuya",
@@ -189,7 +192,7 @@
       "photo": "",
       "profile": "ピアニスト、作曲家。高校時代に渡米し、ボストンやニューヨークで演奏活動を始める。山梨県甲府市を拠点に演奏と指導を続け、2020年には全編即興による初のソロピアノ作品を発表。",
       "website": "https://junfuruya.com/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/junfuruyamusic/",
       "youtube": "",
       "appearances": [
         {
@@ -197,7 +200,8 @@
           "event_title": "古谷淳トリオ",
           "event_url": ""
         }
-      ]
+      ],
+      "instagram_source": "https://junfuruya.com/"
     },
     {
       "id": "aaron-choulai",
@@ -341,7 +345,7 @@
       "photo": "",
       "profile": "ギタリスト。ジャズを軸に、ロック、ブルース、R&Bなどの影響も受ける。TOKUや鈴木勲のバンドに参加し、2011年にベーシスト坂本竜太とジャズファンクユニットDos Lunaを結成。",
       "website": "",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/ryoogihara/",
       "youtube": "",
       "appearances": [
         {
@@ -354,7 +358,8 @@
           "event_title": "荻原亮 Guitar & Ensemble Workshop",
           "event_url": ""
         }
-      ]
+      ],
+      "instagram_source": "https://jazz.oleo.tokyo/artists/%E8%8D%BB%E5%8E%9F%E4%BA%AE"
     },
     {
       "id": "takashi-sugawara",
@@ -448,9 +453,10 @@
       "photo": "",
       "profile": "ドラマー。スガダイロートリオのメンバーとして活動し、2014年には同トリオで『題名のない音楽会』に出演。ソロやアンビエント編成でも演奏するほか、ツィンマーマン『ある若き詩人のためのレクイエム』の日本初演に参加するなど、即興演奏から現代音楽まで幅広く活動している。",
       "website": "",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/hattori_covert/",
       "youtube": "",
-      "appearances": []
+      "appearances": [],
+      "instagram_source": "https://www.pixnoy.com/de/profile/hattori_covert/"
     },
     {
       "id": "yuji-sakurai",
@@ -819,7 +825,7 @@
       "photo": "",
       "profile": "ピアニスト、キーボーディスト。自身のトリオMⅢなどで、ジャズの即興と電子音楽を交差させる活動を展開。",
       "website": "",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/masayasu_tzboguchi/",
       "youtube": "",
       "appearances": [
         {
@@ -832,7 +838,8 @@
           "event_title": "Nakayama Tomo Special Birthday Session",
           "event_url": "/events/2026-02-22_legacy-f505c9a1d9/"
         }
-      ]
+      ],
+      "instagram_source": "https://bookandbeer.com/event/20230331_kcm/"
     },
     {
       "id": "artist-41dd192dc6f",
@@ -1204,7 +1211,7 @@
       "photo": "",
       "profile": "ドラマー。DOLPHINの公演「赤斬月」に演奏で参加。",
       "website": "",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/tatsuy_amigo/",
       "youtube": "",
       "appearances": [
         {
@@ -1212,7 +1219,8 @@
           "event_title": "赤斬月",
           "event_url": "/events/2026-05-02_legacy-e04efa6aaf/"
         }
-      ]
+      ],
+      "instagram_source": "https://shinshoga-museum.com/news/240602_live"
     },
     {
       "id": "artist-8c064b18831",
@@ -1381,7 +1389,7 @@
       "photo": "",
       "profile": "ボーカリスト。ゴスペルクワイア「K-Wish」のメンバーで、ディレクションにも携わる。ダンスや美術を交えた展示・公演の音楽も担当。DOLPHINでは「Odd Pulse Lab」に出演。",
       "website": "",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/yukarikawada/",
       "youtube": "",
       "appearances": [
         {
@@ -1389,7 +1397,8 @@
           "event_title": "Odd Pulse Lab",
           "event_url": "/events/2026-06-25_legacy-789be84bef/"
         }
-      ]
+      ],
+      "instagram_source": "https://www.aubade.or.jp/static/workshop/community_arts2026/"
     },
     {
       "id": "artist-f64da6887ad",
@@ -1961,7 +1970,7 @@
       "photo": "",
       "profile": "兵庫県出身のドラマー。ロックやジャズを軸に、ゴスペルのドラム奏法も取り入れる。2014年にリーダー作『BRILLIANT JAZZ MACHINE』を発表し、2020年にはDJ Pennyとレーベル「Brilliant Works」を設立。",
       "website": "https://genkidrum.wixsite.com/mysite-1/biography",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/genki_ds/",
       "youtube": "",
       "appearances": [
         {
@@ -1969,7 +1978,8 @@
           "event_title": "Dolphin 1st Anniversary Special Live #4",
           "event_url": "/events/2026-10-13_legacy-25e2d5dd60/"
         }
-      ]
+      ],
+      "instagram_source": "https://www.maicohara.com/au/060"
     },
     {
       "id": "hibiki-komuro",
@@ -1979,7 +1989,7 @@
       "photo": "",
       "profile": "ピアニスト、キーボーディスト。東京・神奈川で演奏活動を始め、ジャズやファンク、R&Bなどで活動。リーダー作に『Résonance』『Singularity』。King Gnu「白日」のミュージックビデオにはオルガニスト役で出演。",
       "website": "https://www.hibikikomuro-piano.com/biography/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/tinkomu/",
       "youtube": "",
       "appearances": [
         {
@@ -1992,7 +2002,8 @@
           "event_title": "Dolphin 1st Anniversary Special Live #4",
           "event_url": "/events/2026-10-13_legacy-25e2d5dd60/"
         }
-      ]
+      ],
+      "instagram_source": "https://www.instagram.com/p/DfOaCZbHxdz/"
     },
     {
       "id": "artist-3100486406b",
@@ -2002,7 +2013,7 @@
       "photo": "",
       "profile": "ボーカリスト。DOLPHINの公演「Stakes Is High」にボーカルで参加。",
       "website": "",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/momomaison/",
       "youtube": "",
       "appearances": [
         {
@@ -2010,7 +2021,8 @@
           "event_title": "Stakes Is High",
           "event_url": "/events/2026-10-15_stakes-is-high/"
         }
-      ]
+      ],
+      "instagram_source": "https://www.instagram.com/p/DfOaCZbHxdz/"
     },
     {
       "id": "artist-1a6878bad50",
@@ -2038,7 +2050,7 @@
       "photo": "",
       "profile": "テナーサックス奏者。洗足学園音楽大学でクラシックとジャズを学ぶ。サックス五重奏「SAX CATS」に参加し、DOLPHINでは「Sounds Demo / After Session」に出演。",
       "website": "",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/takagi_saya_sax/",
       "youtube": "",
       "appearances": [
         {
@@ -2046,7 +2058,8 @@
           "event_title": "Sounds Demo / After Session",
           "event_url": "/events/2026-10-31_sounds-demo-after-session/"
         }
-      ]
+      ],
+      "instagram_source": "https://contrailshibuya.amebaownd.com/posts/19740789/"
     },
     {
       "id": "artist-96887b114e1",
@@ -2128,7 +2141,7 @@
       "photo": "",
       "profile": "ジャズピアニスト。大学のジャズ研究会や都内のジャムセッションを通じて演奏を学び、楠井五月、石若駿とのトリオで作品『Will II』などを発表。",
       "website": "https://matheyoung.wordpress.com/about/",
-      "instagram": "",
+      "instagram": "https://www.instagram.com/wakapaijazz/",
       "youtube": "",
       "appearances": [
         {
@@ -2141,7 +2154,8 @@
           "event_title": "若井優也 Solo",
           "event_url": "/events/2026-11-20_legacy-9a3be933aa/"
         }
-      ]
+      ],
+      "instagram_source": "https://cottonclubjapan.co.jp/jp/sp/artists/yuya-wakai-270129/"
     },
     {
       "id": "artist-26fc58c04c8",

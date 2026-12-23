@@ -314,3 +314,24 @@
     .artist-detail-photo { max-width: 520px; }
     .appearance-item { grid-template-columns: 1fr; gap: .25rem; }
 }
+
+/* Verified artist Instagram profile links (separate from card detail links). */
+.artist-card > .artist-instagram-link,
+.artist-links > .artist-instagram-link {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .5rem;
+    min-height: 44px;
+    padding: .55rem .85rem;
+    border: 1px solid #777;
+    color: #f4f4f4;
+    background: transparent;
+    font-size: .82rem;
+    line-height: 1.4;
+    text-decoration: none;
+}
+.artist-card > .artist-instagram-link { margin-top: .7rem; }
+.artist-card > .artist-instagram-link:hover,
+.artist-links > .artist-instagram-link:hover { background: #f4f4f4; color: #0f0f0f; border-color: #f4f4f4; }
+.artist-instagram-link:focus-visible { outline: 2px solid #fff; outline-offset: 3px; }

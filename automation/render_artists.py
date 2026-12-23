@@ -172,6 +172,14 @@ def nav_block(active: str = "") -> str:
 </nav>'''
 
 
+def instagram_link(artist: dict) -> str:
+    url = (artist.get("instagram") or "").strip()
+    if not re.fullmatch(r"https://www\.instagram\.com/[A-Za-z0-9_.]+/?", url):
+        return ""
+    name = escape(artist["artist_name"], quote=True)
+    return f'<a class="artist-instagram-link" href="{escape(url, quote=True)}" target="_blank" rel="noopener noreferrer" aria-label="{name}のInstagramを開く（新しいタブ）">Instagram <span aria-hidden="true">↗</span></a>'
+
+
 def render_artist_card(artist: dict, appearance_count: int) -> str:
     photo = artist.get("photo") or ""
     if photo:
@@ -189,6 +197,7 @@ def render_artist_card(artist: dict, appearance_count: int) -> str:
             <p class="artist-card-count">{appearance_count} appearance{'s' if appearance_count != 1 else ''}</p>
         </div>
     </a>
+    {instagram_link(artist)}
 </article>'''
 
 
@@ -282,8 +291,12 @@ def render_artist_detail(artist: dict, events: list[dict]) -> str:
         appearance_html.append('<li class="appearance-item"><div class="appearance-title">出演履歴は準備中です。</div></li>')
 
     links = []
-    for label, key in (("WEBSITE", "website"), ("INSTAGRAM", "instagram"), ("YOUTUBE", "youtube")):
-        if artist.get(key):
+    for label, key in (("WEBSITE", "website"), ("Instagram", "instagram"), ("YOUTUBE", "youtube")):
+        if key == "instagram":
+            instagram = instagram_link(artist)
+            if instagram:
+                links.append(instagram)
+        elif artist.get(key):
             links.append(f'<a href="{escape(artist[key], quote=True)}" target="_blank" rel="noopener noreferrer">{label}</a>')
     links_html = "".join(links) if links else '<span style="color:#666;font-size:.82rem;">External links are not registered.</span>'
 
