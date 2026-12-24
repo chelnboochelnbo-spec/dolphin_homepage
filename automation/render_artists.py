@@ -187,6 +187,8 @@ def render_artist_card(artist: dict, appearance_count: int) -> str:
     else:
         media = f'<div class="artist-photo-placeholder" aria-label="Photo pending">{initials(artist)}</div>'
     search_text = " ".join([artist["artist_name"], artist.get("artist_name_en", ""), artist.get("instrument", "")])
+    instagram = instagram_link(artist)
+    instagram_html = f"\n    {instagram}" if instagram else ""
     return f'''<article class="artist-card" data-artist-card data-instrument="{escape(artist['instrument'].upper(), quote=True)}" data-search="{escape(search_text, quote=True)}">
     <a class="artist-card-link" href="/artists/{escape(artist['id'], quote=True)}/">
         <div class="artist-card-media">{media}</div>
@@ -196,8 +198,7 @@ def render_artist_card(artist: dict, appearance_count: int) -> str:
             <p class="artist-card-instrument">{escape(artist['instrument'])}</p>
             <p class="artist-card-count">{appearance_count} appearance{'s' if appearance_count != 1 else ''}</p>
         </div>
-    </a>
-    {instagram_link(artist)}
+    </a>{instagram_html}
 </article>'''
 
 
