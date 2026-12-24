@@ -19,13 +19,22 @@
             .replace(/学生/g, 'Students').replace(/予約/g, 'Advance reservation')
             .replace(/前売り?/g, 'Advance').replace(/当日/g, 'At the door').replace(/参加費/g, 'Admission')
             .replace(/(\d+)\s*Drink\s*Order/gi, '$1-drink minimum')
+            .replace(/\b(\d+)\s*Order\s*Minimum\b/gi, '$1-item minimum (food or drinks)')
+            .replace(/各種おつまみ・年越しそば付き/g, "snacks and New Year's Eve soba included")
             .replace(/\+(\d+)d\b/gi, '+ $1-drink minimum')
             .replace(/^Charge\s*:?\s*(?:MC\s*)?/i, 'Admission: ').replace(/^MC\s*/i, 'Admission: ');
     }
     function drinkConditionsEN(value) {
-        return /\d+\s*Drink\s*Order|\+\d+d\b/i.test(value || '')
+        const text = value || '';
+        const hasDrink = /\d+\s*Drink\s*Order|\+\d+d\b/i.test(text);
+        if (/各種おつまみ・年越しそば付き/.test(text)) return "Snacks and New Year's Eve soba are included in the stated charge.";
+        if (/\b2\s*Order\s*Minimum\b/i.test(text)) {
+            const student = /学生[^/]*1\s*Drink\s*Order/i.test(text);
+            return 'Adults: two items per person (food or drinks), paid separately from admission.' + (student ? ' Students: one drink, paid separately from admission.' : '');
+        }
+        return hasDrink
             ? 'Drinks required by the minimum are ordered and paid for separately. Food is separate.'
-            : 'Drinks and food are separate. A drink minimum is not listed; please confirm when requesting.';
+            : 'Drinks and food are separate. An order or drink minimum is not listed; please confirm when requesting.';
     }
     function dateEN(value) {
         return new Intl.DateTimeFormat('en-GB', { timeZone: 'Asia/Tokyo', weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }).format(new Date(`${value}T12:00:00+09:00`));
@@ -130,7 +139,7 @@
                 else if (select?.value === 'Normal') fees.textContent = operations?.bar_charge
                     ? `Regular bar nights: ${operations.bar_charge} cover. Drinks and food are separate. For event nights, the event's published price applies. Please include your preferred visit date below.`
                     : 'Please confirm the charge and your preferred visit date with Dolphin.';
-                else fees.textContent = 'Choose an event to see its admission and drink conditions.';
+                else fees.textContent = 'Choose an event to see its admission and order conditions.';
             }
         }
         function syncWebForm() {

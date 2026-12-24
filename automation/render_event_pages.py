@@ -216,6 +216,8 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
         f'<p class="event-meta">{escape(" / ".join(meta))}</p>',
         f'<ul class="event-performers">{performer_html}</ul>',
     ]
+    if not is_past and re.search(r"\b2\s*Order\s*Minimum\b", event.get("charge") or "", re.I):
+        lines.append('<p class="event-description">2オーダー制：お一人につきドリンク・フードいずれも対象で2品。ミュージックチャージとは別途精算です。<br><span lang="en">Two items per person: food and drinks both count toward the 2-order minimum; items are charged separately from admission. Any separately listed student drink minimum still applies.</span></p>')
     if description_html:
         lines.append(description_html)
     lines.extend([action, '</div>', '</div>'])
