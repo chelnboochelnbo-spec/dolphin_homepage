@@ -10187,6 +10187,68 @@
           "observed_text": "学ジャム Vol.3; 2027.01.22 FRI; OPEN 19:00 / START 20:00; Dr 榎園大熙（福井大学）／Pf 佐藤仁紀（富山大学）／Gt 倉地淳大（金沢大学）／Ba 柳原としき（金沢大学）; 一般：1,000円＋投げ銭＋2オーダー（フード・ドリンク可）; 学生：1,000円＋1ドリンクオーダー; Jazz & Bar Dolphin; 石川県金沢市片町2-13-11 ミリオンビル4F"
         }
       }
+    },
+    {
+      "review_id": "visual-20261224-nakayama-takumi-special-2days-start2030",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct pixel inspection and exact one-glyph non-generative owner-approved correction",
+      "reviewed_at": "2026-12-24T05:48:47+00:00",
+      "pixels_inspected": true,
+      "transcription": "Dolphin 1st Anniversary Special Live #7 / 中山拓海 Special 2days 12.26 → 12.27; 2026.12.26 sat / YEAR-END SPECIAL JAM SESSION!!! feat. Takumi Nakayama / open 19:30 / start 20:30 / charge ¥4000; 2026.12.27 sun / Special Workshop『たくみの部屋』 / open 12:30 / start 13:00 / charge ¥4000; 中山拓海 (sax). No drink requirement or complete backing lineup printed.",
+      "image_path": "assets/flyers/flyer_20261226-27_nakayama-takumi-special-2days-start2030.png",
+      "image_sha256": "7f1df0275fe7f0f3fa046a9b9a1cf22c9eaaeb0c9072bfecd8d6796ad80cb12d",
+      "covered_dates": [
+        "2026-12-26",
+        "2026-12-27"
+      ],
+      "shared_publication": {
+        "type": "special_two_day",
+        "policy_version": 1,
+        "target_event_ids": [
+          "2026-12-26_nakayama-takumi-2days-live-session",
+          "2026-12-27_nakayama-takumi-2days-workshop"
+        ]
+      },
+      "targets": {
+        "2026-12-26_nakayama-takumi-2days-live-session": {
+          "facts": {
+            "id": "2026-12-26_nakayama-takumi-2days-live-session",
+            "date": "2026-12-26",
+            "end_date": null,
+            "open": "19:30",
+            "start": "20:30",
+            "charge": "Charge ¥4,000",
+            "performers": [],
+            "title": "中山拓海2DAYS Live&Session",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "9616720c50b44445b9e433de7c989cf8f9b07c3a828c08f4adde231e70402cea",
+          "observed_text": "2026.12.26 sat / YEAR-END SPECIAL JAM SESSION!!! feat. Takumi Nakayama / open 19:30 / start 20:30 / charge ¥4000"
+        },
+        "2026-12-27_nakayama-takumi-2days-workshop": {
+          "facts": {
+            "id": "2026-12-27_nakayama-takumi-2days-workshop",
+            "date": "2026-12-27",
+            "end_date": null,
+            "open": "12:30",
+            "start": "13:00",
+            "charge": "Charge ¥4,000",
+            "performers": [],
+            "title": "中山拓海2DAYS WorkShop",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "114db3c9b0a197e8abdd3885969d3fb06f8c3e30178977e71543e794d552aaf7",
+          "observed_text": "2026.12.27 sun / Special Workshop『たくみの部屋』 / open 12:30 / start 13:00 / charge ¥4000"
+        }
+      }
     }
   ]
 }
