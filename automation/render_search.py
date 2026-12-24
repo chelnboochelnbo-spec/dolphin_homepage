@@ -139,6 +139,8 @@ def charge_english(value):
         value = value.replace(a, b)
     value = re.sub(r"前売り?", "Advance", value)
     value = re.sub(r"(\d+)\s*Drink\s*Order", r"\1-drink minimum", value, flags=re.I)
+    value = re.sub(r"\b(\d+)\s*Order\s*Minimum\b", r"\1-item minimum (food or drinks)", value, flags=re.I)
+    value = value.replace("各種おつまみ・年越しそば付き", "snacks and New Year's Eve soba included")
     value = re.sub(r"\+(\d+)d\b", r"+ \1-drink minimum", value, flags=re.I)
     return re.sub(r"^(?:Charge\s*:?\s*(?:MC\s*)?|MC\s*|チャージ\s*)", "Admission: ", value, flags=re.I)
 
@@ -154,7 +156,7 @@ def static_event_list(events, operations, today, root):
         cards.append(f'<article class="card"><h3><a href="{escape(event_route(event), quote=True)}">{escape(event["title"])}</a></h3>'
                      f'<p class="small">{escape(period)}{escape(" · " + times + " JST") if times else ""}</p>'
                      f'<p class="event-charge">{escape(charge_english(event.get("charge")))}</p>'
-                     f'<p class="small">Check the drink and admission conditions for each event.</p>'
+                     f'<p class="small">Check admission and any order or drink minimum for each event.</p>'
                      f'{performers_html}'
                      f'</article>')
     return "\n".join(cards)
