@@ -10134,6 +10134,59 @@
           "observed_text": "那須仁哉トリオ; LIVE & SESSION; 2026.12.27 SUN; OPEN 19:00 / START 20:00; CHARGE ¥2,000; Pf 岩村入吹 / Ba 那須仁哉 / Dr 永見拓也; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F"
         }
       }
+    },
+    {
+      "review_id": "visual-20261224-gakujam-vol3-20270122",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected owner-approved image pixels",
+      "reviewed_at": "2026-12-24T05:02:55+00:00",
+      "pixels_inspected": true,
+      "transcription": "学ジャム Vol.3; 2027.01.22 FRI; OPEN 19:00 / START 20:00; Dr 榎園大熙（福井大学）／Pf 佐藤仁紀（富山大学）／Gt 倉地淳大（金沢大学）／Ba 柳原としき（金沢大学）; 一般：1,000円＋投げ銭＋2オーダー（フード・ドリンク可）; 学生：1,000円＋1ドリンクオーダー; Jazz & Bar Dolphin; 石川県金沢市片町2-13-11 ミリオンビル4F",
+      "image_path": "assets/flyers/flyer_20270122_gakujam-vol3.png",
+      "image_sha256": "cfb85d9d94725af35c5403a8147ee5f0f3834e0b865fd61505ed49caf8d7ded9",
+      "covered_dates": [
+        "2027-01-22"
+      ],
+      "targets": {
+        "2027-01-22_gakujam-vol-3": {
+          "facts": {
+            "id": "2027-01-22_gakujam-vol-3",
+            "date": "2027-01-22",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥1,000 + 投げ銭 + 2 Order Minimum (Food or Drink) / 学生 ¥1,000 + 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Dr",
+                "name": "榎園大熙"
+              },
+              {
+                "instrument": "Pf",
+                "name": "佐藤仁紀"
+              },
+              {
+                "instrument": "Gt",
+                "name": "倉地淳大"
+              },
+              {
+                "instrument": "Ba",
+                "name": "柳原としき"
+              }
+            ],
+            "title": "学ジャム Vol.3",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": {
+              "intro": "福井大学・富山大学・金沢大学の学生ホストによるジャムセッション。"
+            }
+          },
+          "fingerprint": "cf3112d63897bb851dd5bca6a830aa436d4725e18f0fe840fb327fb06d175236",
+          "observed_text": "学ジャム Vol.3; 2027.01.22 FRI; OPEN 19:00 / START 20:00; Dr 榎園大熙（福井大学）／Pf 佐藤仁紀（富山大学）／Gt 倉地淳大（金沢大学）／Ba 柳原としき（金沢大学）; 一般：1,000円＋投げ銭＋2オーダー（フード・ドリンク可）; 学生：1,000円＋1ドリンクオーダー; Jazz & Bar Dolphin; 石川県金沢市片町2-13-11 ミリオンビル4F"
+        }
+      }
     }
   ]
 }

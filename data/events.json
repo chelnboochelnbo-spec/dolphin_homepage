@@ -7740,7 +7740,7 @@
       "status": "published",
       "open": "19:00",
       "start": "20:00",
-      "charge": "Charge ¥1,000 + 投げ銭 + 2Drink Order / 学生 ¥1,000 + 1Drink Order",
+      "charge": "Charge ¥1,000 + 投げ銭 + 2 Order Minimum (Food or Drink) / 学生 ¥1,000 + 1Drink Order",
       "performers": [
         {
           "instrument": "Dr",
@@ -7766,9 +7766,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "owner_approved_vol3_flyer",
+        "github_path": "assets/flyers/flyer_20270122_gakujam-vol3.png",
         "canva_design_id": null
       },
       "archive": {
