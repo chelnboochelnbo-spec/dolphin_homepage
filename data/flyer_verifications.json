@@ -10086,6 +10086,54 @@
           "observed_text": "Guitar Trio Live&Session feat.居村 猛; 2026.12.28 MON; OPEN 19:00 / START 20:00; CHARGE ¥2,000; Gt 居村 猛 / Ba 中山とも / Dr 永見拓也; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F"
         }
       }
+    },
+    {
+      "review_id": "visual-20261224-nasu-jinya-20261227",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected current repository pixels of owner-approved flyer",
+      "reviewed_at": "2026-12-24T02:29:00+00:00",
+      "pixels_inspected": true,
+      "transcription": "那須仁哉トリオ; LIVE & SESSION; 2026.12.27 SUN; OPEN 19:00 / START 20:00; CHARGE ¥2,000; Pf 岩村入吹 / Ba 那須仁哉 / Dr 永見拓也; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F",
+      "image_path": "assets/flyers/flyer_20261227_nasu-jinya-trio.png",
+      "image_sha256": "9b8ece83a10dcbe1d4a7e5d4d78e1bcaf51a0f79d4a9361c219efeea500b1430",
+      "covered_dates": [
+        "2026-12-27"
+      ],
+      "targets": {
+        "2026-12-27_nasu-jinya-live-session": {
+          "facts": {
+            "id": "2026-12-27_nasu-jinya-live-session",
+            "date": "2026-12-27",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥2,000",
+            "performers": [
+              {
+                "instrument": "Pf",
+                "name": "岩村入吹"
+              },
+              {
+                "instrument": "Ba",
+                "name": "那須仁哉"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "那須仁哉トリオ Live & Session",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "d59e780ae43eab5b8ba3620c3756381f2b30d06c017e00ae295bbac403fd2d40",
+          "observed_text": "那須仁哉トリオ; LIVE & SESSION; 2026.12.27 SUN; OPEN 19:00 / START 20:00; CHARGE ¥2,000; Pf 岩村入吹 / Ba 那須仁哉 / Dr 永見拓也; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F"
+        }
+      }
     }
   ]
 }
