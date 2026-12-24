@@ -5509,8 +5509,8 @@
       "flyer": {
         "mode": "human",
         "status": "ready",
-        "github_path": "assets/flyers/flyer_20261226-27_nakayama-takumi-special-2days.jpg",
-        "source": "event_flyer",
+        "github_path": "assets/flyers/flyer_20261226-27_nakayama-takumi-special-2days-start2030.png",
+        "source": "owner_approved_precise_time_correction",
         "canva_design_id": null
       },
       "archive": {
@@ -5538,8 +5538,8 @@
       "flyer": {
         "mode": "human",
         "status": "ready",
-        "github_path": "assets/flyers/flyer_20261226-27_nakayama-takumi-special-2days.jpg",
-        "source": "event_flyer",
+        "github_path": "assets/flyers/flyer_20261226-27_nakayama-takumi-special-2days-start2030.png",
+        "source": "owner_approved_precise_time_correction",
         "canva_design_id": null
       },
       "archive": {
