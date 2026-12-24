@@ -107,6 +107,12 @@
     min-width: 0;
 }
 
+/* Legacy style.css declares .artist-card { display: block }, which overrides
+   the browser's default [hidden] rule. Filtering must remove the grid item. */
+.artists-page .artist-card[hidden] {
+    display: none !important;
+}
+
 .artist-card-link {
     color: inherit;
     text-decoration: none;

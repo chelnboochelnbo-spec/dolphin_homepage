@@ -20,7 +20,7 @@ SCHEDULE_FILE = ROOT / "schedule.html"
 ARCHIVE_FILE = ROOT / "archive.html"
 BASE_URL = "https://www.bardolphin-kanazawa.com"
 
-INSTRUMENT_ORDER = ["Vocal", "Piano", "Guitar", "Bass", "Drums", "Sax", "Trumpet", "Other"]
+INSTRUMENT_ORDER = ["Vocal", "Piano", "Guitar", "Bass", "Drums", "Sax", "Trumpet", "Trombone", "Violin", "Electronics", "Other"]
 EVENT_TYPE_LABELS = {
     "live": "LIVE",
     "session": "SESSION",
@@ -204,11 +204,12 @@ def render_artist_card(artist: dict, appearance_count: int) -> str:
 
 def render_artists_index(artists: list[dict], events: list[dict]) -> str:
     available = {artist["instrument"] for artist in artists}
-    filter_buttons = ['<button class="artist-filter active" type="button" data-artist-filter="ALL">All</button>']
-    for instrument in INSTRUMENT_ORDER:
+    filter_buttons = ['<button class="artist-filter active" type="button" data-artist-filter="ALL" aria-pressed="true">All</button>']
+    ordered_instruments = INSTRUMENT_ORDER + sorted(available.difference(INSTRUMENT_ORDER), key=str.casefold)
+    for instrument in ordered_instruments:
         if instrument in available:
             filter_buttons.append(
-                f'<button class="artist-filter" type="button" data-artist-filter="{escape(instrument.upper(), quote=True)}">{escape(instrument.upper())}</button>'
+                f'<button class="artist-filter" type="button" data-artist-filter="{escape(instrument.upper(), quote=True)}" aria-pressed="false">{escape(instrument.upper())}</button>'
             )
     cards = "\n".join(render_artist_card(artist, len(merged_appearances(artist, events))) for artist in artists)
     title = "Artists | Jazz & Bar Dolphin 金沢"
