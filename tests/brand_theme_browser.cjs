@@ -87,6 +87,52 @@ async function checkContrast(locator, label) {
       }
       await page.goto(`${origin}/artists/`,{waitUntil:'networkidle'});
       checks.push(await checkContrast(page.locator('.artists-kicker'),`artists kicker ${width}`));
+      const cards = page.locator('[data-artist-card]');
+      const search = page.locator('[data-artist-search]');
+      const filters = page.locator('[data-artist-filter]');
+      const empty = page.locator('[data-artists-empty]');
+      const countVisible = () => cards.evaluateAll(items => items.filter(item =>
+        getComputedStyle(item).display !== 'none' && item.getClientRects().length > 0).length);
+      const instruments = await cards.evaluateAll(items => [...new Set(items.map(item => item.dataset.instrument))].sort());
+      const filterValues = await filters.evaluateAll(items => items.map(item => item.dataset.artistFilter));
+      assert.deepEqual(filterValues.filter(value => value !== 'ALL').sort(), instruments, 'every actual instrument has a filter');
+      const allCount = await cards.count();
+      assert.equal(await countVisible(), allCount);
+      for (const instrument of instruments) {
+        const button = page.locator(`[data-artist-filter="${instrument}"]`);
+        await button.click();
+        assert.equal(await button.getAttribute('aria-pressed'), 'true');
+        const expected = await page.locator(`[data-artist-card][data-instrument="${instrument}"]`).count();
+        assert.equal(await countVisible(), expected,`filter ${instrument} hides non-matches at ${width}`);
+        assert.equal(await cards.evaluateAll(items => items.filter(c => !c.hidden && getComputedStyle(c).display !== 'none').every(c => c.dataset.instrument === document.querySelector('.artist-filter.active').dataset.artistFilter)), true);
+      }
+      await page.locator('[data-artist-filter="ALL"]').click();
+      assert.equal(await countVisible(), allCount);
+      for (const query of ['中山 とも','ＴＯＭＯ　ＮＡＫＡＹＡＭＡ','Nakayama Tomo']) {
+        await search.fill(query);
+        assert.equal(await countVisible(), 1,`name search ${query} at ${width}`);
+        assert.equal(await page.locator('[data-artist-card]:visible .artist-card-name').innerText(), '中山とも');
+      }
+      await search.fill('東保光');
+      assert.equal(await countVisible(), 1,'Japanese spacing insensitive');
+      await search.fill('すがだいろー');
+      assert.equal(await countVisible(), 1,'kana width/script insensitive');
+      await search.fill('中山とも');
+      await page.locator('[data-artist-filter="PIANO"]').click();
+      assert.equal(await countVisible(), 0,'search and filter combine');
+      assert.equal(await empty.isVisible(), true);
+      await page.locator('[data-artist-filter="BASS"]').click();
+      assert.equal(await countVisible(), 1);
+      assert.equal(await empty.isVisible(), false);
+      await page.locator('[data-artist-filter="ALL"]').click();
+      assert.equal(await countVisible(), 1,'All resets instrument without clearing search');
+      await search.fill('no-such-artist-987654');
+      assert.equal(await countVisible(), 0);
+      assert.equal(await empty.isVisible(), true);
+      await search.fill('　 ');
+      assert.equal(await countVisible(), allCount,'clearing/resetting search restores every card');
+      assert.equal(await empty.isVisible(), false);
+      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`artists overflow ${width}`);
       await page.goto(`${origin}/archive/`,{waitUntil:'networkidle'});
       checks.push(await checkContrast(page.locator('.archive-kicker'),`archive kicker ${width}`));
       await context.close();
