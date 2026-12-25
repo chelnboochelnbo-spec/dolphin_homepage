@@ -7553,13 +7553,18 @@
     {
       "id": "2027-01-08_takashi-hirao-trio",
       "date": "2027-01-08",
-      "title": "平尾隆トリオ",
+      "title": "平尾隆カルテット",
       "event_type": "live",
       "status": "published",
       "open": "19:00",
       "start": "20:00",
-      "charge": "Charge ¥2,000",
+      "charge": "Charge ¥2,500",
       "performers": [
+        {
+          "instrument": "Sax",
+          "name": "濱西公博",
+          "artist_id": "kimihiro-hamanishi"
+        },
         {
           "instrument": "Pf",
           "name": "平尾隆",
@@ -7581,8 +7586,8 @@
       "flyer": {
         "mode": "human",
         "status": "ready",
-        "source": "owner_approved_flyer",
-        "github_path": "assets/flyers/flyer_20270108_hirao-trio.webp",
+        "source": "owner_approved_revision",
+        "github_path": "assets/flyers/flyer_20270108_hirao-quartet.png",
         "canva_design_id": null
       },
       "archive": {
