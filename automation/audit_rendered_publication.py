@@ -3,7 +3,7 @@ import json
 from html.parser import HTMLParser
 from pathlib import Path
 
-from publication_guard import ROOT, website_decision, event_publishable, read_json
+from publication_guard import ROOT, website_decision, event_publishable, public_cancellation_notice, read_json
 
 
 class Media(HTMLParser):
@@ -15,9 +15,11 @@ class Media(HTMLParser):
         self.card = None
         self.json_ld = []
         self.in_json = False
+        self.hrefs = []
 
     def handle_starttag(self, tag, attrs):
         a = dict(attrs)
+        if tag == "a": self.hrefs.append(a.get("href", ""))
         if tag == "article":
             self.card = a.get("data-event-id")
             if self.card:
@@ -47,7 +49,18 @@ def audit(root: Path = ROOT):
     for event in events:
         page = root / "events" / event["id"] / "index.html"
         if not event_publishable(event, root):
-            if page.exists(): raise ValueError(f"Inactive event page remains: {event['id']}")
+            notice = public_cancellation_notice(event, root)
+            if not notice:
+                if page.exists(): raise ValueError(f"Inactive event page remains: {event['id']}")
+                continue
+            html = page.read_text(encoding="utf-8-sig")
+            parsed = Media(); parsed.feed(html)
+            records = [json.loads(item) for item in parsed.json_ld]
+            if (len(records) != 1 or records[0].get("eventStatus") != "https://schema.org/EventCancelled"
+                    or "offers" in records[0] or "image" in records[0] or parsed.images or parsed.og
+                    or any("#reservation" in href for href in parsed.hrefs)
+                    or "中止 / Cancelled" not in html):
+                raise ValueError(f"Invalid cancellation notice: {event['id']}")
             continue
         parsed = Media(); parsed.feed(page.read_text(encoding="utf-8-sig"))
         result = website_decision(event, root, events=events)

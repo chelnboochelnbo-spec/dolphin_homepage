@@ -47,12 +47,14 @@ class ClosurePolicyTests(unittest.TestCase):
             self.assertIn('通常営業', rows[value])
         for value, title in [('2026-10-11', '鈴木千明'), ('2026-11-22', '荻原亮'),
                              ('2026-12-21', 'FREE IMPROVISATION SESSION'),
-                             ('2026-12-27', '中山拓海'),
+                             ('2026-12-27', '那須仁哉'),
                              ('2026-12-28', 'Guitar Trio Live'),
                              ('2027-01-10', 'マーティーホロベック')]:
             self.assertIn(title, cells[value])
             self.assertIn(title, rows[value])
             self.assertNotIn('休業', cells[value])
+        self.assertNotIn('中山拓海', cells['2026-12-27'])
+        self.assertNotIn('中山拓海', rows['2026-12-27'])
         self.assertEqual(original, (OPS, EVENTS))
 
     def test_home_calendar_fixed_eight_month_window(self):
