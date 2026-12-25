@@ -9,7 +9,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 from event_utils import event_end_date, event_is_past, event_type_label
-from publication_guard import event_publishable, verified_flyer_path
+from publication_guard import event_publishable, public_cancellation_notice, verified_flyer_path
 
 ROOT = Path(__file__).resolve().parents[1]
 EVENTS_FILE = ROOT / "data" / "events.json"
@@ -71,7 +71,9 @@ def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
     # Do not invent an ending time; preserve explicit multi-day boundaries.
     if event.get("end_date") and end.isoformat() != event["date"]:
         payload["endDate"] = end.isoformat()
-    if not event_is_past(event):
+    if event.get("status") == "cancelled":
+        payload["eventStatus"] = "https://schema.org/EventCancelled"
+    elif not event_is_past(event):
         payload["eventStatus"] = "https://schema.org/EventScheduled"
         # Only expose an unambiguous published admission amount. Do not infer the
         # total with a drink minimum, pay-what-you-wish or a mixed-price condition.
@@ -84,7 +86,7 @@ def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
             }
     if event.get("description"):
         payload["description"] = event["description"]
-    flyer = event_flyer_path(event)
+    flyer = event_flyer_path(event) if event.get("status") != "cancelled" else ""
     if flyer:
         payload["image"] = [f"{BASE_URL}{flyer}"]
     performers = []
@@ -113,6 +115,64 @@ def render_artist_profiles(profiles: list[dict]) -> str:
         lines.append('</article>')
     lines.append('</section>')
     return "\n".join(lines)
+
+
+def render_cancelled_notice(event: dict, notice: dict) -> str:
+    """Retain an approved cancellation at its original URL with no booking action or flyer."""
+    canonical = f"{BASE_URL}{event_url(event)}"
+    title = f"【中止 / Cancelled】{event['title']} | Jazz & Bar Dolphin 金沢"
+    description = notice["ja"]
+    cancelled_schema = json_ld(dict(event, description=description), {})
+    return "\n".join([
+        '<!-- GENERATED: DOLPHIN EVENT -->',
+        '<!DOCTYPE html>', '<html lang="ja">', '<head>',
+        '<meta charset="UTF-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1.0">',
+        f'<title>{escape(title)}</title>',
+        f'<meta name="description" content="{escape(description, quote=True)}">',
+        f'<link rel="canonical" href="{escape(canonical, quote=True)}">',
+        '<meta property="og:type" content="website">',
+        f'<meta property="og:title" content="{escape(title, quote=True)}">',
+        f'<meta property="og:description" content="{escape(description, quote=True)}">',
+        f'<meta property="og:url" content="{escape(canonical, quote=True)}">',
+        '<link rel="stylesheet" href="/style.css">',
+        '<link rel="stylesheet" href="/event-page.css">',
+        '<link rel="icon" type="image/png" href="/logo_new.png">',
+        f'<script type="application/ld+json">{cancelled_schema}</script>',
+        '</head>', '<body class="event-page">',
+        '<main class="event-detail">',
+        '<div class="event-copy">',
+        '<p class="event-status">中止 / Cancelled</p>',
+        f'<h1>{escape(event["title"])}</h1>',
+        f'<p class="event-description">{escape(description)}</p>',
+        f'<p class="event-description" lang="en">{escape(notice["en"])}</p>',
+        '<a class="event-action" href="/schedule.html">公演予定 / Schedule</a>',
+        '</div>', '</main>', '</body>', '</html>',
+    ])
+
+
+def related_cancellation_notices(event: dict) -> str:
+    """Only notices paired to this exact active event may appear here."""
+    if not event_publishable(event, ROOT) or not EVENTS_FILE.is_file():
+        return ""
+    notices = []
+    # Query the small tombstone ledger before loading the entire event database.
+    items = load(ROOT / "data/publication_tombstones.json").get("events", []) if (ROOT / "data/publication_tombstones.json").is_file() else []
+    related_ids = {item["event_id"] for item in items if (item.get("public_notice") or {}).get("related_event_id") == event["id"]}
+    if not related_ids:
+        return ""
+    for candidate in load(EVENTS_FILE).get("events", []):
+        if candidate["id"] not in related_ids:
+            continue
+        notice = public_cancellation_notice(candidate, ROOT)
+        if notice and notice.get("related_event_id") == event["id"]:
+            notices.append(
+                '<section class="event-extra" aria-label="公演中止のお知らせ / Cancellation notice">'
+                f'<p>{escape(notice["ja"])}</p><p lang="en">{escape(notice["en"])}</p>'
+                f'<a href="{escape(event_url(candidate), quote=True)}">中止のお知らせ / Cancellation notice</a>'
+                '</section>'
+            )
+    return "".join(notices)
 
 
 def render(event: dict, artists_by_id: dict[str, dict]) -> str:
@@ -220,6 +280,9 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
         lines.append('<p class="event-description">2オーダー制：お一人につきドリンク・フードいずれも対象で2品。ミュージックチャージとは別途精算です。<br><span lang="en">Two items per person: food and drinks both count toward the 2-order minimum; items are charged separately from admission. Any separately listed student drink minimum still applies.</span></p>')
     if description_html:
         lines.append(description_html)
+    notice_html = related_cancellation_notices(event)
+    if notice_html:
+        lines.append(notice_html)
     lines.extend([action, '</div>', '</div>'])
     profiles_html = render_artist_profiles(event.get("artist_profiles") or [])
     if profiles_html:
@@ -231,12 +294,15 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
 
 
 def main() -> None:
-    events = [event for event in load(EVENTS_FILE).get("events", []) if event_publishable(event, ROOT)]
+    all_events = load(EVENTS_FILE).get("events", [])
+    events = [event for event in all_events if event_publishable(event, ROOT)]
+    notices = [(event, notice) for event in all_events
+               if (notice := public_cancellation_notice(event, ROOT)) is not None]
     artists = load(ARTISTS_FILE).get("artists", [])
     artists_by_id = {artist["id"]: artist for artist in artists}
     EVENTS_DIR.mkdir(exist_ok=True)
 
-    valid = {event["id"] for event in events}
+    valid = {event["id"] for event in events} | {event["id"] for event, _ in notices}
     for child in EVENTS_DIR.iterdir():
         if child.is_dir() and child.name not in valid:
             marker = child / "index.html"
@@ -247,6 +313,11 @@ def main() -> None:
         target = EVENTS_DIR / event["id"]
         target.mkdir(exist_ok=True)
         (target / "index.html").write_text(render(event, artists_by_id), encoding="utf-8")
+
+    for event, notice in notices:
+        target = EVENTS_DIR / event["id"]
+        target.mkdir(exist_ok=True)
+        (target / "index.html").write_text(render_cancelled_notice(event, notice), encoding="utf-8")
 
 
 if __name__ == "__main__":

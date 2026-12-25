@@ -42,6 +42,22 @@ def is_tombstoned(event: dict, root: Path = ROOT) -> bool:
     return False
 
 
+def public_cancellation_notice(event: dict, root: Path = ROOT) -> dict | None:
+    """A tombstone may explicitly authorize a notice-only page, never an event."""
+    if event.get("status") != "cancelled":
+        return None
+    for item in read_json(root / "data/publication_tombstones.json", {"events": []})["events"]:
+        if (event.get("id"), event.get("date"), event.get("title")) != (
+                item.get("event_id"), item.get("date"), item.get("title")):
+            continue
+        notice = item.get("public_notice")
+        if (isinstance(notice, dict)
+                and all(isinstance(notice.get(lang), str) and notice[lang].strip()
+                        for lang in ("ja", "en"))):
+            return notice
+    return None
+
+
 def event_publishable(event: dict, root: Path = ROOT) -> bool:
     return (event.get("status") in PUBLIC_STATUSES and not event.get("cancelled")
             and not event.get("cancellation") and not is_tombstoned(event, root))

@@ -2,7 +2,11 @@
 
 Public event facts, image bytes and visual-review scope are checked by one guard
 for schedule, home, archive, event pages, OG/JSON-LD and social preparation.
-Inactive events and cancellation tombstones are excluded everywhere.
+Inactive events and cancellation tombstones remain excluded from active listings,
+reservations, archive, and social preparation. An exact cancelled event's tombstone
+may explicitly include a bilingual `public_notice`; its permanent URL may then
+render only a cancellation notice with EventCancelled structured data, no offers,
+flyer, or reservation link. Other inactive event detail pages remain excluded.
 
 ## Public website evidence
 

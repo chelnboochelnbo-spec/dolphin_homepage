@@ -12,6 +12,17 @@
       "date": "2026-11-06",
       "title": "現代ジャズを聴く会",
       "reason": "Owner cancellation on 2026-10-27; retain cancelled record and prevent stale import or schedule regeneration from reviving it."
+    },
+    {
+      "event_id": "2026-12-27_nakayama-takumi-2days-workshop",
+      "date": "2026-12-27",
+      "title": "中山拓海2DAYS WorkShop",
+      "reason": "Owner cancellation on 2026-12-25; retain original event details and prevent any stale booking or publication.",
+      "public_notice": {
+        "ja": "12月27日（日）13:00より予定しておりました中山拓海さんのワークショップ「たくみの部屋」は、都合により中止となりました。楽しみにしてくださっていた皆さまには申し訳ございません。なお、12月26日（土）20:30のライブ＆セッションは予定通り開催いたします。",
+        "en": "Takumi Nakayama’s workshop “Takumi no Heya”, scheduled for Sunday, December 27 at 13:00, has been cancelled due to circumstances. We sincerely apologize to everyone who was looking forward to it. The live performance and session on Saturday, December 26 at 20:30 will go ahead as scheduled.",
+        "related_event_id": "2026-12-26_nakayama-takumi-2days-live-session"
+      }
     }
   ]
 }
