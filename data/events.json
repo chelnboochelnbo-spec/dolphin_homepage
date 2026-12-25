@@ -12712,6 +12712,59 @@
         "instagram": "",
         "external_links": []
       }
+    },
+    {
+      "id": "2027-01-30_marusugi-quintet",
+      "date": "2027-01-30",
+      "title": "丸杉俊彦クインテット",
+      "event_type": "live",
+      "status": "published",
+      "open": "19:00",
+      "start": "20:00",
+      "charge": "Charge ¥2,500",
+      "performers": [
+        {
+          "instrument": "Tp",
+          "name": "丸杉俊彦",
+          "artist_id": "artist-402bd272224"
+        },
+        {
+          "instrument": "Sax",
+          "name": "黒田忍",
+          "artist_id": "artist-2cf0f374e38"
+        },
+        {
+          "instrument": "Pf",
+          "name": "Bert"
+        },
+        {
+          "instrument": "Ba",
+          "name": "岡本勝之",
+          "artist_id": "artist-7c90e4eff72"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
+        }
+      ],
+      "description": "",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
     }
   ]
 }
