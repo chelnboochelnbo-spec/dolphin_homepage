@@ -16846,6 +16846,54 @@
           "observed_text": "THURSDAY JAZZ VOCAL SESSION; 2027.12.30 THU; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 ORDER MINIMUM; STUDENT ¥1,000 + 1 DRINK ORDER; HOST DR 永見拓也"
         }
       }
+    },
+    {
+      "review_id": "visual-20261226-2027-01-09-saturday-jam-session-revised",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected revised artwork and exact WebP pixels against current event record; previously approved website layout only",
+      "reviewed_at": "2026-12-26T00:21:31.176833+00:00",
+      "pixels_inspected": true,
+      "transcription": "SATURDAY JAM SESSION; 2027.01.09 SAT; OPEN 19:00 / START 20:00; Pf 中口航志; Ba 那須仁哉; Dr 永見拓也; 一般 ¥2,000 + 2オーダー（フード・ドリンク可）; 学生 ¥1,000 + 1ドリンク; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F; 080-3895-0821",
+      "image_path": "assets/flyers/flyer_20270109_saturday-jam-session-revised.webp",
+      "image_sha256": "6daa6c19dcd8cc0579d664f7fa465838c6065542b98877dc7ecd2869b07bba09",
+      "covered_dates": [
+        "2027-01-09"
+      ],
+      "targets": {
+        "2027-01-09_saturday-jam-session": {
+          "facts": {
+            "id": "2027-01-09_saturday-jam-session",
+            "date": "2027-01-09",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥2,000 + 2 Order Minimum / 学生 ¥1,000 + 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Pf",
+                "name": "中口航志"
+              },
+              {
+                "instrument": "Ba",
+                "name": "那須仁哉"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "Saturday Jam Session",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "cfede74b8bc8aeb4b23e91b6b7b5bf84b700ed6dd90326dd32361ccb5477fbee",
+          "observed_text": "SATURDAY JAM SESSION; 2027.01.09 SAT; OPEN 19:00 / START 20:00; Pf 中口航志; Ba 那須仁哉; Dr 永見拓也; 一般 ¥2,000 + 2オーダー（フード・ドリンク可）; 学生 ¥1,000 + 1ドリンク; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F; 080-3895-0821"
+        }
+      }
     }
   ]
 }
