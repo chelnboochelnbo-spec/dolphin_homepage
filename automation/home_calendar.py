@@ -79,7 +79,7 @@ def render_calendar(events, operations, today, root):
                       + ''.join(f'<th scope="col">{d}</th>' for d in ['日', '月', '火', '水', '木', '金', '土'])
                       + '</tr></thead><tbody>' + ''.join(weeks) + '</tbody></table></div></section>')
     return ('<div id="home-calendar" class="home-calendar">'
-            '<p class="calendar-note">当月を含む8か月の予定を表示しています。日付は営業開始日です。イベント名から詳細をご覧いただけます。</p>'
+            '<p class="calendar-note">日付は営業開始日です。</p>'
             '<div class="calendar-controls" hidden><button type="button" data-calendar-step="-1" aria-label="前の月">← 前月</button>'
             '<button type="button" data-calendar-today>今月</button><button type="button" data-calendar-step="1" aria-label="次の月">次月 →</button></div>'
             '<nav class="calendar-months" aria-label="表示する月">' + ''.join(tabs) + '</nav>'

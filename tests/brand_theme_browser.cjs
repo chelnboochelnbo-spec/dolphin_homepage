@@ -34,15 +34,15 @@ async function checkContrast(locator, label) {
       });
       const page=await context.newPage();
       await page.goto(origin,{waitUntil:'networkidle'});
-      await page.locator('.brand-hero-logo').waitFor();
+      await page.locator('#tonight-card:not([data-state=loading])').waitFor();
       assert.match(await page.title(), /^Jazz & Bar Dolphin \|/);
       await page.waitForSelector('html[data-site-title-case]', {state:'attached'});
-      assert.equal(await page.locator('.tonight-eyebrow').innerText(),'Tonight At Dolphin');
-      assert.equal(await page.locator('.hero-kicker').innerText(),'Hidden Jazz Bar · Live Music · Kanazawa Night');
+      assert.equal(await page.locator('img[src="/assets/brand/dolphin-white.svg"]').count(),1);
+      assert.match(await page.locator('#tonight-date').getAttribute('datetime'),/^\d{4}-\d{2}-\d{2}$/);
       assert(await page.locator('.brand-nav-logo').first().evaluate(el=>el.complete&&el.naturalWidth>0),'Logo failed to load');
       assert.equal(await page.locator('.hero').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(11, 11, 11)');
-      checks.push(await checkContrast(page.locator('.hero .hero-btn-primary'),`home CTA ${width}`));
-      checks.push(await checkContrast(page.locator('.hero .hero-lead'),`home lead ${width}`));
+      checks.push(await checkContrast(page.locator('#tonight-link'),`home CTA ${width}`));
+      checks.push(await checkContrast(page.locator('.hero-lead a'),`home lead ${width}`));
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`homepage overflow ${width}`);
       if(width<1100){
         await page.locator('.menu-toggle').click();

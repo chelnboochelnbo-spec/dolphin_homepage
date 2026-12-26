@@ -20,6 +20,16 @@ document.addEventListener('DOMContentLoaded', () => {
         menuToggle.addEventListener('click', () => {
             menuToggle.classList.toggle('active');
             navLinks.classList.toggle('active');
+            menuToggle.setAttribute('aria-expanded', String(navLinks.classList.contains('active')));
+        });
+    }
+
+    if (menuToggle?.hasAttribute('aria-controls')) {
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape' && navLinks.classList.contains('active')) {
+                menuToggle.click();
+                menuToggle.focus();
+            }
         });
     }
 
@@ -27,6 +37,7 @@ document.addEventListener('DOMContentLoaded', () => {
         link.addEventListener('click', () => {
             menuToggle.classList.remove('active');
             navLinks.classList.remove('active');
+            menuToggle.setAttribute('aria-expanded', 'false');
         });
     });
 
@@ -96,101 +107,90 @@ async function initTonight() {
     if (!card) return;
 
     const dateEl = document.getElementById('tonight-date');
-    const typeEl = document.getElementById('tonight-type');
     const titleEl = document.getElementById('tonight-title');
     const noteEl = document.getElementById('tonight-note');
     const openEl = document.getElementById('tonight-open');
     const priceEl = document.getElementById('tonight-price');
     const linkEl = document.getElementById('tonight-link');
-    const ticker = document.querySelector('.ticker-content');
+    const startEl = document.getElementById('tonight-start');
     const today = getTokyoDateString();
+    function part(tag, text) {
+        const el = document.createElement(tag);
+        el.textContent = text;
+        return el;
+    }
+    dateEl.dateTime = today;
+    dateEl.setAttribute('aria-label', formatTonightDate(today));
+    dateEl.textContent = formatTonightDate(today).replace(/^\d+年/, '');
 
-    dateEl.textContent = formatTonightDate(today);
-
+    function show(state, title, note, href, action) {
+        card.dataset.state = state;
+        titleEl.textContent = title;
+        noteEl.textContent = note;
+        linkEl.href = href;
+        linkEl.textContent = action;
+    }
+    function detail(event) {
+        return '/events/' + encodeURIComponent(event.id) + '/';
+    }
+    function price(event) {
+        return event.charge?.replace(/^Charge\s+(?=¥)/i, '') || '料金は詳細へ';
+    }
+    function row(event) {
+        const link = document.createElement('a');
+        link.href = detail(event);
+        const date = part('time', event.date.slice(5).replace('-', '.'));
+        date.dateTime = event.date;
+        link.append(date, part('strong', event.title), part('span', event.start || '詳細へ'), part('span', price(event)));
+        return link;
+    }
     try {
-        const [operationsResponse, eventsResponse, tombstoneResponse] = await Promise.all([
-            fetch('data/operations.json', { cache: 'no-store' }),
-            fetch('data/events.json', { cache: 'no-store' }),
-            fetch('data/publication_tombstones.json', { cache: 'no-store' })
-        ]);
-        if (!operationsResponse.ok || !eventsResponse.ok || !tombstoneResponse.ok) throw new Error('Today data unavailable');
-
-        const operations = await operationsResponse.json();
-        const eventData = await eventsResponse.json();
-        const tombstones = (await tombstoneResponse.json()).events;
-        if (!Array.isArray(tombstones)) throw new Error('Cancellation guard unavailable');
-        let override = operations.overrides?.[today] || null;
-        const event = (eventData.events || []).find(item => {
-            const end = item.end_date || item.date;
-            const tombstoned = tombstones.some(t => t.event_id === item.id || (t.date === item.date && t.title.trim().toLowerCase() === item.title.trim().toLowerCase()));
-            return ['ready', 'published'].includes(item.status) && !item.cancelled && !item.cancellation && !tombstoned && item.date <= today && end >= today;
-        });
-        if (!override && !event && !operations.coming_soon?.includes(today) && isRegularClosure(today, operations)) {
-            override = { state: 'closed' };
+        const [operations, data, guard] = await Promise.all(['operations', 'events', 'publication_tombstones'].map(async name => {
+            const response = await fetch('data/' + name + '.json', { cache: 'no-store' });
+            if (!response.ok) throw new Error('Today data unavailable');
+            return response.json();
+        }));
+        if (!Array.isArray(guard.events) || !Array.isArray(data.events)) throw new Error('Invalid data');
+        const { upcoming, operatingDay } = window.DolphinReservations;
+        const events = upcoming(data.events, today, guard.events).filter(e => e.status !== 'archived');
+        const current = operatingDay(today, events, operations);
+        if (current.state === 'unknown') throw new Error('Invalid operations');
+        if (current.state === 'event') {
+            const [event, ...others] = current.events;
+            show('event', event.title, '', detail(event),
+                event.reservation_url ? '公演詳細・予約' : '公演詳細');
+            const days = event.title.match(/\d+DAYS/);
+            if (days) {
+                const suffix = part('span', days[0]);
+                suffix.className = 'days';
+                titleEl.replaceChildren(event.title.slice(0, days.index), suffix, event.title.slice(days.index + days[0].length));
+            }
+            const open = event.open || operations.standard_hours?.open;
+            openEl.textContent = open ? '開場 ' + open : '';
+            startEl.textContent = event.start ? '開演 ' + event.start : '';
+            priceEl.textContent = price(event);
+            if (others.length) {
+                const extra = part('div', '');
+                extra.className = 'other-shows';
+                extra.append(part('h3', '本日のその他の公演'), ...others.map(row));
+                card.after(extra);
+            }
+        } else if (current.state === 'bar' && current.charge) {
+            show('bar', '通常営業', '飲食代は別途いただきます。', '#menu', 'メニューを見る');
+            openEl.textContent = current.hours.replace(' (next day)', '（翌日）');
+            priceEl.textContent = '通常チャージ ' + current.charge;
+        } else if (current.state === 'coming-soon') {
+            show(current.state, '本日の予定は未定です', '', 'schedule.html', '日程を確認');
+        } else if (['closed', 'private'].includes(current.state)) {
+            const closed = current.state === 'closed';
+            show(current.state, closed ? '本日は休業です' : '本日は貸切です',
+                current.note || '', 'schedule.html', '今後の予定を見る');
+        } else {
+            throw new Error('Missing operating information');
         }
-
-        if (override?.state === 'closed' || override?.state === 'private') {
-            const isClosed = override.state === 'closed';
-            card.dataset.state = override.state;
-            typeEl.textContent = isClosed ? 'Closed' : 'Private';
-            titleEl.textContent = isClosed ? '本日は休業します' : '本日は貸切営業です';
-            noteEl.textContent = override.note || '次回の営業情報はScheduleでご確認ください。';
-            openEl.textContent = '—';
-            priceEl.textContent = '—';
-            linkEl.href = 'schedule.html';
-            linkEl.textContent = '今後の予定を見る';
-            if (ticker) ticker.textContent = `${typeEl.textContent} | ${titleEl.textContent}`;
-            return;
-        }
-
-        if (event) {
-            const typeLabels = { live: 'Live', session: 'Jam', live_session: 'Live & Jam' };
-            const open = event.open || operations.standard_hours.open;
-            const timeLabel = event.start ? `Open ${open} / Start ${event.start}` : `Open ${open}`;
-            card.dataset.state = 'event';
-            typeEl.textContent = typeLabels[event.event_type] || 'Event';
-            titleEl.textContent = event.title;
-            noteEl.textContent = timeLabel;
-            openEl.textContent = open;
-            priceEl.textContent = event.charge || `イベント料金 ${operations.event_price_from}〜`;
-            linkEl.href = `/events/${event.id}/`;
-            linkEl.textContent = 'イベント詳細';
-            if (ticker) ticker.textContent = `Tonight: ${typeEl.textContent} · ${event.title} · ${timeLabel}`;
-            return;
-        }
-
-        if (operations.coming_soon?.includes(today)) {
-            card.dataset.state = 'coming-soon';
-            typeEl.textContent = 'Coming Soon';
-            titleEl.textContent = 'Coming Soon';
-            noteEl.textContent = '';
-            openEl.textContent = '—';
-            priceEl.textContent = '—';
-            linkEl.href = 'schedule.html';
-            linkEl.textContent = '今後の予定を見る';
-            if (ticker) ticker.textContent = 'Coming Soon';
-            return;
-        }
-
-        card.dataset.state = 'bar';
-        typeEl.textContent = 'Bar Night';
-        titleEl.textContent = '音楽と一杯を、片町の4階で。';
-        noteEl.textContent = `通常営業 ${operations.standard_hours.open}–${operations.standard_hours.close}`;
-        openEl.textContent = operations.standard_hours.open;
-        priceEl.textContent = `通常チャージ ${operations.bar_charge}`;
-        linkEl.href = '#access';
-        linkEl.textContent = 'アクセスを見る';
-        if (ticker) ticker.textContent = `Tonight: Bar Night · ${operations.standard_hours.open}–${operations.standard_hours.close} · 通常チャージ ${operations.bar_charge}`;
-    } catch (error) {
-        card.dataset.state = 'unknown';
-        typeEl.textContent = 'Check Before Visiting';
-        titleEl.textContent = '本日の営業情報は確認中です';
-        noteEl.textContent = 'ご来店前に電話またはメールでお問い合わせください。';
-        openEl.textContent = '—';
-        priceEl.textContent = '—';
-        linkEl.href = '#reservation';
-        linkEl.textContent = '問い合わせる';
-        if (ticker) ticker.textContent = '本日の営業情報は確認中です。ご来店前にお問い合わせください。';
+    } catch {
+        show('unknown', '営業情報を取得できませんでした',
+            'ご来店前に営業予定をご確認ください。', 'schedule.html', '日程を確認');
     }
 }
 
