@@ -7627,9 +7627,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
-        "source": null,
-        "github_path": "",
+        "status": "ready",
+        "source": "revised_previously_approved_website_layout",
+        "github_path": "assets/flyers/flyer_20270109_saturday-jam-session-revised.webp",
         "canva_design_id": null
       },
       "archive": {
