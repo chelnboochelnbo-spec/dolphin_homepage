@@ -16894,6 +16894,61 @@
           "observed_text": "SATURDAY JAM SESSION; 2027.01.09 SAT; OPEN 19:00 / START 20:00; Pf 中口航志; Ba 那須仁哉; Dr 永見拓也; 一般 ¥2,000 + 2オーダー（フード・ドリンク可）; 学生 ¥1,000 + 1ドリンク; JAZZ & BAR DOLPHIN; 金沢市片町2-13-11 ミリオンビル4F; 080-3895-0821"
         }
       }
+    },
+    {
+      "review_id": "visual-20261226-restore-hirao-quartet-20270108",
+      "kind": "visual_review",
+      "reviewer": "ARIA: visually inspected exact owner-approved quartet PNG bytes against current event record",
+      "reviewed_at": "2026-12-26T13:25:30.085Z",
+      "pixels_inspected": true,
+      "transcription": "平尾隆カルテット; 2027.01.08 FRI; OPEN 19:00 / START 20:00; CHARGE ¥2,500; Sax 濱西公博 / Pf 平尾隆 / Ba 中山とも / Dr 永見拓也; JAZZ & BAR DOLPHIN; 石川県金沢市片町2-13-11 ミリオンビル4F",
+      "image_path": "assets/flyers/flyer_20270108_hirao-quartet.png",
+      "image_sha256": "a66030a4257d268e99891b8afa44a4a3e2504831edf97b6072466c1adeb4ec12",
+      "covered_dates": [
+        "2027-01-08"
+      ],
+      "targets": {
+        "2027-01-08_takashi-hirao-trio": {
+          "facts": {
+            "id": "2027-01-08_takashi-hirao-trio",
+            "date": "2027-01-08",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥2,500",
+            "performers": [
+              {
+                "instrument": "Sax",
+                "name": "濱西公博",
+                "artist_id": "kimihiro-hamanishi"
+              },
+              {
+                "instrument": "Pf",
+                "name": "平尾隆",
+                "artist_id": "artist-17626d0c015"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "平尾隆カルテット",
+            "event_type": "live",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "28b955400d3ed38f964a37ba9461655bad3f87f58ad6314988008c2c6f916d3c",
+          "observed_text": "平尾隆カルテット; 2027.01.08 FRI; OPEN 19:00 / START 20:00; CHARGE ¥2,500; Sax 濱西公博 / Pf 平尾隆 / Ba 中山とも / Dr 永見拓也; JAZZ & BAR DOLPHIN; 石川県金沢市片町2-13-11 ミリオンビル4F"
+        }
+      }
     }
   ]
 }
