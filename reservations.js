@@ -248,6 +248,7 @@
         async function refresh(initial = false) {
             if (loading) return;
             loading = true;
+            if (week) week.setAttribute('aria-busy', 'true');
             const results = await Promise.allSettled([
                 readJSON('/data/events.json'),
                 english ? readJSON('/data/operations.json') : Promise.resolve(null),
