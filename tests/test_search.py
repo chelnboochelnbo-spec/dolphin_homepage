@@ -9,7 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "automation"))
 from render_search import (public_events, relevant_events, schema_business,
-                           static_event_list, render_sitemap, SITEMAP_NS)
+                           static_event_list, render_sitemap, static_week, static_tonight,
+                           operating_snapshot, event_lastmods, SITEMAP_NS)
 
 class SearchDiscoveryTests(unittest.TestCase):
     def test_metadata_uses_calendar_and_filters_unpublished_events(self):
@@ -52,6 +53,48 @@ class SearchDiscoveryTests(unittest.TestCase):
             self.assertEqual(len(urls), len(set(urls)))
             self.assertEqual(len([url for url in urls if "/events/" in url]), 1)
             self.assertIn("/events/2026-12-21_fixture/", "\n".join(urls))
+
+    def test_snapshots_and_lastmod(self):
+        ops = json.loads((ROOT / "data/operations.json").read_text(encoding="utf-8"))
+        today = date(2026, 12, 27)
+        event = {"id": "2026-12-27_fixture", "date": today.isoformat(),
+                 "status": "published", "title": "Jazz & <Session>",
+                 "open": "19:00", "start": "20:00", "charge": "Charge ¥2,000 2 Order Minimum"}
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "data").mkdir()
+            (root / "data/search_sitemap_state.json").write_text('{"version":1,"initialized":false,"events":{}}')
+            page = root / "events" / event["id"] / "index.html"
+            page.parent.mkdir(parents=True)
+            page.touch()
+            pub = public_events([event, dict(event, id="draft", status="draft", title="Never show draft"),
+                                 dict(event, id="cancelled", cancelled=True, title="Never show cancelled")], root)
+            en = static_week(pub, ops, today, root, True)
+            self.assertEqual(en.count('class="card night-card"'), 7)
+            self.assertIn("Jazz &amp; &lt;Session&gt;", en)
+            self.assertIn("Doors 19:00 / Starts 20:00", en)
+            self.assertIn("2-item minimum", en)
+            self.assertIn('data-date="2027-01-01" data-state="closed"', en)
+            self.assertNotIn("Never show", en)
+            self.assertIn("2026-12-27", static_week(pub, ops, today, root))
+            self.assertEqual(operating_snapshot(date(2027, 2, 6), [], ops, root), ("coming-soon", []))
+            self.assertEqual(operating_snapshot(date(2027, 1, 1), [], ops, root), ("closed", []))
+            html = (ROOT / "index.html").read_text(encoding="utf-8")
+            html = static_tonight(html, pub, ops, today, root)
+            self.assertIn('data-snapshot-date="2026-12-27"', html)
+            self.assertIn('Jazz &amp; &lt;Session&gt;</h2>', html)
+            self.assertIn("¥2,000", html)
+            self.assertEqual(html, static_tonight(html, pub, ops, today, root))
+            self.assertEqual(event_lastmods(pub, ops, today, root), {})
+            route = "/events/" + event["id"] + "/"
+            changed = [dict(event, charge="Charge ¥2,500")]
+            mods = event_lastmods(changed, ops, today, root)
+            self.assertEqual(mods, {route: today.isoformat()})
+            self.assertEqual(event_lastmods(changed, ops, today, root), mods)
+            xml = ET.fromstring(render_sitemap(changed, ops, today, root, mods))
+            self.assertEqual([n.text for n in xml.findall(f".//{{{SITEMAP_NS}}}lastmod")], [today.isoformat()])
+            self.assertEqual(event_lastmods([], ops, date(2026, 12, 28), root), {})
+
 
 if __name__ == "__main__":
     unittest.main()

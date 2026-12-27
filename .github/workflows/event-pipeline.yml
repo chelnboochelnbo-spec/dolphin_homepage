@@ -56,6 +56,7 @@ on:
       - 'automation/render_event_pages.py'
       - 'automation/render_search.py'
       - 'sitemap.xml'
+      - 'data/search_sitemap_state.json'
       - 'index.html'
       - 'schedule.html'
       - 'automation/render_archive.py'
@@ -118,6 +119,7 @@ on:
       - 'automation/render_event_pages.py'
       - 'automation/render_search.py'
       - 'sitemap.xml'
+      - 'data/search_sitemap_state.json'
       - 'index.html'
       - 'schedule.html'
       - 'automation/render_archive.py'
@@ -218,13 +220,13 @@ jobs:
       - name: Commit generated views
         if: github.event_name != 'pull_request'
         run: |
-          if git diff --quiet -- '*.html' sitemap.xml; then
+          if git diff --quiet -- '*.html' sitemap.xml data/search_sitemap_state.json; then
             echo "No generated view changes."
             exit 0
           fi
           git config user.name "dolphin-content-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add -- '*.html' sitemap.xml
+          git add -- '*.html' sitemap.xml data/search_sitemap_state.json
           git commit -m "chore: render DOLPHIN schedule and live archive"
           git push
 
