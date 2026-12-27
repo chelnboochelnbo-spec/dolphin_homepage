@@ -76,7 +76,7 @@ class HomeCalendarTests(unittest.TestCase):
                                     'title': 'Jazz Street Jam Session｜Coming Soon',
                                     'note': '開催日調整中。20:00 / ¥3,000（予定）'}]
         ev = [{'id': 'regular', 'date': '2027-09-18', 'title': 'Saturday Jam Session 2', 'status': 'published'}]
-        source = '<head></head><!-- Month Navigation -->' + ''.join(
+        source = '<head></head><!-- Month Navigation --><nav class="month-nav"></nav>' + ''.join(
             f'<section id="{m}" class="lineup-month-group"></section>' for m in MONTH_IDS)
         page = render_schedule(source, ev, ops, date(2027, 9, 1), lambda event: event['title'])
         self.assertEqual(page.count('Jazz Street Jam Session｜Coming Soon'), 1)

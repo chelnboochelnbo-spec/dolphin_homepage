@@ -94,11 +94,11 @@ class ClosurePolicyTests(unittest.TestCase):
         for state, label in [('open', '通常営業'), ('bar', '通常営業'), ('private', '貸切営業'), ('closed', '休業')]:
             ops = copy.deepcopy(OPS)
             ops['overrides']['2026-11-01'] = {'state': state}
-            rows = dict(build_days([], ops, date(2026, 11, 1), lambda event: '')[11])
+            rows = dict(build_days([], ops, date(2026, 11, 1), lambda event: '')['2026-11'])
             self.assertIn(label, rows[date(2026, 11, 1)])
         ops = copy.deepcopy(OPS)
         ops['overrides']['2026-12-27'] = {'state': 'closed'}
-        row = dict(build_days(EVENTS, ops, date(2026, 12, 27), lambda event: event['title'])[12])[date(2026, 12, 27)]
+        row = dict(build_days(EVENTS, ops, date(2026, 12, 27), lambda event: event['title'])['2026-12'])[date(2026, 12, 27)]
         self.assertIn('休業', row)
         self.assertNotIn('中山拓海', row)
 

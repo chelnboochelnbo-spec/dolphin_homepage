@@ -133,7 +133,7 @@ def operating_row(day: date, state: str, title: str, note: str = '', event_id: s
 
 
 def build_days(events: list[dict], operations: dict, today: date,
-               render_event: Callable[[dict], str]) -> dict[int, list[tuple[date, str]]]:
+               render_event: Callable[[dict], str]) -> dict[str, list[tuple[date, str]]]:
     """Fill today through the last published event/override month, never past days."""
     validate_operations(operations)
     overrides = operations.get('overrides', {})
@@ -182,7 +182,7 @@ def build_days(events: list[dict], operations: dict, today: date,
                     rows = [operating_row(day, 'closed', '休業')]
                 else:
                     rows = [operating_row(day, 'bar', '通常営業', normal_hours)]
-        months[day.month].append((day, '\n'.join(rows)))
+        months[day.strftime("%Y-%m")].append((day, '\n'.join(rows)))
         day += timedelta(days=1)
     return dict(months)
 
@@ -191,31 +191,41 @@ def render_schedule(html: str, events: list[dict], operations: dict, today: date
                     render_event: Callable[[dict], str]) -> str:
     months = build_days(events, operations, today, render_event)
     html = rename_schedule(html)
-    for month, month_id in enumerate(MONTH_IDS, 1):
-        entries = months.get(month, [])
-        years = sorted({day.year for day, _ in entries})
-        if not years:
-            years = [today.year + (month < today.month)]
-        year_label = ' / '.join(map(str, years))
+    # A calendar month is the year AND month, not the month number.
+    # Rebuild the navigation and its sections together on every render.
+    # Accept the old Jan-Dec scaffold once and the new ISO-keyed output
+    # thereafter, so nightly regeneration is idempotent.
+    tabs, sections = [], []
+    for i, (month_id, entries) in enumerate(sorted(months.items())):
+        year, month = map(int, month_id.split('-'))
         dates = [day for day, _ in entries]
         notices = [
             '<aside class="operating-schedule-note"><strong>' + escape(n['title'])
             + '</strong><br>' + escape(n['note']) + '</aside>\n'
             for n in operations.get('schedule_notices', [])
-            if dates and any(date.fromisoformat(n['start']) <= day <= date.fromisoformat(n['end']) for day in dates)
+            if any(date.fromisoformat(n['start']) <= day <= date.fromisoformat(n['end']) for day in dates)
         ]
         body = ''.join(notices) + '\n'.join(row for _, row in entries)
-        if not body:
-            body = '<p class="operating-schedule-note">この月のスケジュールは順次更新します。</p>'
-        section = (
-            f'<section id="{month_id}" class="lineup-month-group">\n'
-            f'<h2 class="lineup-month-header">{month}<span>{calendar.month_name[month]} {year_label}</span></h2>\n'
+        active = ' active' if i == 0 else ''
+        current = ' aria-current="date"' if i == 0 else ''
+        tabs.append(f'<a href="?month={month_id}#{month_id}" data-month="{month_id}" class="month-link{active}"{current}>{year} {calendar.month_abbr[month]}</a>')
+        sections.append(
+            f'<section id="{month_id}" class="lineup-month-group{active}">\n'
+            f'<h2 class="lineup-month-header">{month}<span>{calendar.month_name[month]} {year}</span></h2>\n'
             f'<div class="lineup-list">\n{body}\n</div>\n</section>'
         )
-        pattern = rf'<section id="{month_id}" class="lineup-month-group">.*?</section>'
-        html, count = re.subn(pattern, lambda _: section, html, count=1, flags=re.S)
-        if count != 1:
-            raise ValueError(f'Schedule month section missing: {month_id}')
+    section_pattern = re.compile(r'<section id="(?:[a-z]{3}|[0-9]{4}-[0-9]{2})" class="lineup-month-group(?: active)?">.*?</section>', re.S)
+    existing = list(section_pattern.finditer(html))
+    if not existing:
+        raise ValueError('Schedule month sections are missing')
+    for left, right in zip(existing, existing[1:]):
+        if re.sub(r'<!--.*?-->', '', html[left.end():right.start()], flags=re.S).strip():
+            raise ValueError('Unexpected content between schedule month sections')
+    html = html[:existing[0].start()] + '\n'.join(sections) + html[existing[-1].end():]
+    nav = '<nav class="month-nav" aria-label="年月を選択">\n' + '\n'.join(tabs) + '\n</nav>'
+    html, count = re.subn(r'<nav class="month-nav"[^>]*>.*?</nav>', lambda _: nav, html, count=1, flags=re.S)
+    if count != 1:
+        raise ValueError('Schedule month navigation is missing')
     html = re.sub(r'<style id="operating-schedule-styles">.*?</style>\s*', '', html, flags=re.S)
     if '</head>' not in html:
         raise ValueError('Schedule head is missing')

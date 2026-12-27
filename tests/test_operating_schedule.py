@@ -24,7 +24,7 @@ def card(item):
 
 def fixture():
     return ('<html><head><title>Live Schedule</title></head><body><h1>LIVE SCHEDULE</h1>'
-            '<!-- Month Navigation -->' + ''.join(
+            '<!-- Month Navigation --><nav class="month-nav"></nav>' + ''.join(
                 f'<section id="{key}" class="lineup-month-group"><div class="lineup-list"></div></section>'
                 for key in MONTH_IDS) + '</body></html>')
 
@@ -32,15 +32,15 @@ def fixture():
 class OperatingScheduleTests(unittest.TestCase):
     def test_regular_day_and_hours(self):
         months = build_days([], OPS, date(2026, 10, 5), card)
-        self.assertEqual(len(months[10]), 27)
-        self.assertIn('通常営業', months[10][0][1])
-        self.assertIn('19:00–翌01:00', months[10][0][1])
-        self.assertNotIn('休業', months[10][0][1])
+        self.assertEqual(len(months['2026-10']), 27)
+        self.assertIn('通常営業', months['2026-10'][0][1])
+        self.assertIn('19:00–翌01:00', months['2026-10'][0][1])
+        self.assertNotIn('休業', months['2026-10'][0][1])
 
     def test_closure_takes_priority_over_event(self):
         ops = copy.deepcopy(OPS)
         ops['overrides']['2026-10-05'] = {'state': 'closed', 'note': '臨時休業'}
-        row = build_days([event('2026-10-05')], ops, date(2026, 10, 5), card)[10][0][1]
+        row = build_days([event('2026-10-05')], ops, date(2026, 10, 5), card)['2026-10'][0][1]
         self.assertIn('休業', row)
         self.assertNotIn('Test Live', row)
         self.assertNotIn('通常営業', row)
@@ -49,13 +49,13 @@ class OperatingScheduleTests(unittest.TestCase):
     def test_private_is_not_regular(self):
         ops = copy.deepcopy(OPS)
         ops['overrides']['2026-10-05'] = {'state': 'private'}
-        row = build_days([], ops, date(2026, 10, 5), card)[10][0][1]
+        row = build_days([], ops, date(2026, 10, 5), card)['2026-10'][0][1]
         self.assertIn('貸切営業', row)
         self.assertNotIn('通常営業', row)
 
     def test_multiday_and_cancelled_events(self):
         events = [event('2026-10-05', '2026-10-06'), event('2026-10-07', status='cancelled')]
-        days = dict(build_days(events, OPS, date(2026, 10, 5), card)[10])
+        days = dict(build_days(events, OPS, date(2026, 10, 5), card)['2026-10'])
         self.assertIn('Test Live', days[date(2026, 10, 5)])
         self.assertIn('Test Live', days[date(2026, 10, 6)])
         self.assertNotIn('通常営業', days[date(2026, 10, 6)])
@@ -63,16 +63,41 @@ class OperatingScheduleTests(unittest.TestCase):
 
     def test_year_boundary_and_no_recreated_january_jam(self):
         months = build_days([event('2027-01-07')], OPS, date(2026, 12, 31), card)
-        january = dict(months[1])
+        january = dict(months['2027-01'])
         self.assertIn('2027 1.02', january[date(2027, 1, 2)])
         self.assertIn('通常営業', january[date(2027, 1, 2)])
         self.assertNotIn('Test Live', january[date(2027, 1, 2)])
+
+    def test_separate_same_month_different_years(self):
+        events = [event('2026-12-28'), event('2027-12-28')]
+        ops = copy.deepcopy(OPS)
+        ops['schedule_notices'] = [{'start':'2027-12-01', 'end':'2027-12-31',
+                                   'title':'2027-only notice', 'note':'Next year'}]
+        today = date(2026, 12, 27)
+        months = build_days(events, ops, today, card)
+        self.assertEqual(list(months), ['2026-12'] + [f'2027-{m:02d}' for m in range(1, 13)])
+        self.assertEqual(len(months['2026-12']), 5)
+        self.assertEqual(len(months['2027-12']), 31)
+        first = render_schedule(fixture(), events, ops, today, card)
+        self.assertIn('id="2026-12" class="lineup-month-group active"', first)
+        self.assertIn('id="2027-12" class="lineup-month-group"', first)
+        current = first.split('id="2026-12"')[1].split('</section>')[0]
+        future = first.split('id="2027-12"')[1].split('</section>')[0]
+        self.assertIn('2026-12-28_test', current)
+        self.assertNotIn('2027-12-28_test', current)
+        self.assertNotIn('2027-only notice', current)
+        self.assertIn('2027-12-28_test', future)
+        self.assertNotIn('2026-12-28_test', future)
+        self.assertIn('2027-only notice', future)
+        self.assertEqual(first, render_schedule(first, events, ops, today, card))
+        self.assertEqual(first.count('data-month="2026-12"'), 1)
+        self.assertEqual(first.count('data-month="2027-12"'), 1)
 
     def test_future_closure_extends_visible_window(self):
         ops = copy.deepcopy(OPS)
         ops['overrides']['2027-01-04'] = {'state': 'closed'}
         months = build_days([], ops, date(2026, 12, 30), card)
-        self.assertIn('休業', dict(months[1])[date(2027, 1, 4)])
+        self.assertIn('休業', dict(months['2027-01'])[date(2027, 1, 4)])
 
     def test_idempotent_and_renamed(self):
         events = [event('2026-10-08')]
@@ -89,7 +114,7 @@ class OperatingScheduleTests(unittest.TestCase):
     def test_escaped_note_and_invalid_override(self):
         ops = copy.deepcopy(OPS)
         ops['overrides']['2026-10-05'] = {'state': 'closed', 'note': '<script>alert(1)</script>'}
-        row = build_days([], ops, date(2026, 10, 5), card)[10][0][1]
+        row = build_days([], ops, date(2026, 10, 5), card)['2026-10'][0][1]
         self.assertNotIn('<script>', row)
         self.assertIn('&lt;script&gt;', row)
         ops['overrides']['2026-10-05']['state'] = 'unconfirmed'
@@ -100,7 +125,7 @@ class OperatingScheduleTests(unittest.TestCase):
         events = [event('2026-10-01', '2026-10-06')]
         original_events, original_ops = copy.deepcopy(events), copy.deepcopy(OPS)
         months = build_days(events, OPS, date(2026, 10, 5), card)
-        self.assertEqual(months[10][0][0], date(2026, 10, 5))
+        self.assertEqual(months['2026-10'][0][0], date(2026, 10, 5))
         self.assertEqual(events, original_events)
         self.assertEqual(OPS, original_ops)
 

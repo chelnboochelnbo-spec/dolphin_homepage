@@ -75,6 +75,29 @@ async function checkContrast(locator, label) {
       }
       assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`schedule overflow ${width}`);
       await page.screenshot({path:`${out}/schedule-${width}.png`});
+      const months = await page.locator('.month-link:visible').evaluateAll(items => items.map(el => el.dataset.month));
+      assert(months.every(m => /^\d{4}-\d{2}$/.test(m)));
+      assert.deepEqual(months, [...new Set(months)].sort());
+      // Verify the owner's reported duplicate month when the schedule spans a year.
+      const repeated = months.filter(m => months.some(n => n !== m && n.slice(5) === m.slice(5)));
+      for(const month of repeated){
+        await page.locator(`.month-link[data-month="${month}"]`).click();
+        assert.equal(await page.locator('.lineup-month-group.active').getAttribute('id'),month);
+        assert.equal(new URL(page.url()).searchParams.get('month'),month);
+        assert(await page.locator('.lineup-month-group.active .lineup-item:visible').evaluateAll((items,target) =>
+          items.every(el => target >= el.dataset.date.slice(0,7) &&
+            target <= (el.dataset.endDate || el.dataset.date).slice(0,7)),month));
+        const detailLink=page.locator('.lineup-month-group.active .lineup-artist a[href*="/events/"]').first();
+        if(await detailLink.count()){
+          const href=new URL(await detailLink.getAttribute('href'),page.url());
+          assert.equal(href.searchParams.get('calendarMonth'),month);
+          await detailLink.click();
+          await page.waitForURL(url=>url.pathname===href.pathname);
+          await page.locator('.event-return-link').click();
+          await page.waitForURL(url=>url.pathname==='/schedule.html' && url.searchParams.get('month')===month);
+          assert.equal(await page.locator('.lineup-month-group.active').getAttribute('id'),month);
+        }
+      }
       for(const lang of ['en','zh-tw']){
         await page.goto(`${origin}/${lang}/`,{waitUntil:'networkidle'});
         assert.match(await page.title(), /Jazz & Bar Dolphin/);
