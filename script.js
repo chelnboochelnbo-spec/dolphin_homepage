@@ -229,7 +229,10 @@ function initScheduleFilter() {
     const todayStr = getTokyoDateString();
     const monthGroups = Array.from(document.querySelectorAll('.lineup-month-group'));
     const firstDate = group => firstUpcomingDate(Array.from(group.querySelectorAll('.lineup-item[data-date]'), item => item.dataset), todayStr);
-    monthGroups.sort((a, b) => firstDate(a).localeCompare(firstDate(b)));
+    // ISO year-month keys keep same-named months distinct, including return links.
+    // Support the old month ids during deployment of the regenerated HTML.
+    const monthForGroup = group => eventMonthPattern.test(group.id) ? group.id : firstDate(group).slice(0, 7);
+    monthGroups.sort((a, b) => monthForGroup(a).localeCompare(monthForGroup(b)));
     monthGroups.forEach(group => {
         // Move the existing nodes: preserve their links, content and listeners.
         group.parentElement.appendChild(group);
@@ -240,14 +243,14 @@ function initScheduleFilter() {
         if (button) {
             button.parentElement.appendChild(button);
             const date = firstDate(group);
-            if (date !== '9999-12-31') button.textContent = date.slice(0, 4) + ' ' + group.id.toUpperCase();
+            if (!eventMonthPattern.test(group.id) && date !== '9999-12-31') button.textContent = date.slice(0, 4) + ' ' + group.id.toUpperCase();
         }
     });
 
     if (window.location.pathname === '/schedule.html') {
         monthGroups.forEach(group => {
             group.querySelectorAll('.lineup-item[data-date] a[href]').forEach(link => {
-                const month = link.closest('.lineup-item').dataset.date.slice(0, 7);
+                const month = monthForGroup(group);
                 carryCalendarMonth(link, 'schedule', month);
             });
         });
@@ -277,12 +280,13 @@ function initScheduleFilter() {
     }
 
     filterBtns.forEach(btn => {
-        btn.addEventListener('click', () => {
+        btn.addEventListener('click', event => {
+            event.preventDefault();
             setActiveTab(btn.dataset.month);
             if (window.location.pathname === '/schedule.html') {
                 const group = monthGroups.find(group => group.id === btn.dataset.month);
                 if (!group) return;
-                const month = firstDate(group).slice(0, 7);
+                const month = monthForGroup(group);
                 if (!eventMonthPattern.test(month)) return;
                 const url = new URL(window.location.href);
                 url.searchParams.set('month', month);
@@ -374,10 +378,10 @@ function initScheduleFilter() {
     const savedMonth = window.location.pathname === '/schedule.html' ? window.history.state?.dolphinScheduleMonth : null;
     const requestedMonth = new URLSearchParams(window.location.search).get('month');
     const requestedGroup = eventMonthPattern.test(requestedMonth) &&
-        monthGroups.find(group => firstDate(group).slice(0, 7) === requestedMonth);
+        monthGroups.find(group => monthForGroup(group) === requestedMonth);
     if (requestedGroup) {
         setActiveTab(requestedGroup.id);
-        if (window.location.hash === '#' + requestedGroup.id) {
+        if (window.location.hash === '#' + requestedGroup.id || window.location.hash === '#' + eventMonthTabs[Number(requestedMonth.slice(5)) - 1]) {
             requestAnimationFrame(() => document.querySelector('.month-nav')?.scrollIntoView({ block: 'start' }));
         }
     } else if (savedMonth && monthGroups.some(group => group.id === savedMonth && group.querySelector('.lineup-item:not(.past-event)'))) {
@@ -411,7 +415,7 @@ function initEventReturn() {
         } catch (_) { /* Direct visit or suppressed referrer. */ }
         if (!homePath && source === 'home') homePath = '/';
     }
-    const tab = month ? eventMonthTabs[Number(month.slice(5)) - 1] : null;
+    const tab = month;
     const target = homePath ? homePath + (month ? '#calendar-' + month : '#home-calendar') :
         '/schedule.html' + (tab ? '?month=' + month + '#' + tab : '');
 
