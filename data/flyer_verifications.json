@@ -17005,6 +17005,244 @@
           "observed_text": "2026→2027 COUNTDOWN SESSION; 12.31 THU; START 20:00; CHARGE ¥2,500; 各種おつまみ・年越しそば付き; Pf 岩村入吹; Ba 中山とも; Dr 永見拓也; JAZZ & BAR DOLPHIN; 4F MILLION BLDG., 2-13-11 KATAMACHI, KANAZAWA; 080-3895-0821. No opening time printed."
         }
       }
+    },
+    {
+      "review_id": "visual-d78-20261227-2027-01-12_j-pop-live-session",
+      "kind": "visual_review",
+      "reviewer": "ARIA: owner-approved D78 order-phrase correction; SHA-matched original, non-generative local text replacement, full pixel comparison outside correction region and visual inspection of every corrected crop",
+      "reviewed_at": "2026-12-27T06:54:01.828Z",
+      "pixels_inspected": true,
+      "transcription": "POP SONG LIVE & SESSION / J-POP / CITY POP / WORLD POP / 2027.01.12 TUE / START 20:00 / CHARGE ¥2,500 + 2 ORDER MINIMUM / STUDENT ¥1,000 + 1 DRINK ORDER / Gt 櫻井祐二 / Ba 中山とも / Dr 永見拓也 / Vo ARISA",
+      "image_path": "assets/flyers/flyer_20270112_j-pop-live-session-2order.webp",
+      "image_sha256": "6a3ac79aadbc7d949793b68a66cd72052bb6e5c9e5b7970d588cd9e609caf183",
+      "covered_dates": [
+        "2027-01-12"
+      ],
+      "targets": {
+        "2027-01-12_j-pop-live-session": {
+          "facts": {
+            "id": "2027-01-12_j-pop-live-session",
+            "date": "2027-01-12",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,500 2 Order Minimum / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "櫻井祐二"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              },
+              {
+                "instrument": "Vo",
+                "name": "ARISA"
+              }
+            ],
+            "title": "POP SONG LIVE & SESSION",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "b09de8415151b30f02bce9e2ea2c092bd722745c7abe192b50a62229e122feb8",
+          "observed_text": "POP SONG LIVE & SESSION / J-POP / CITY POP / WORLD POP / 2027.01.12 TUE / START 20:00 / CHARGE ¥2,500 + 2 ORDER MINIMUM / STUDENT ¥1,000 + 1 DRINK ORDER / Gt 櫻井祐二 / Ba 中山とも / Dr 永見拓也 / Vo ARISA"
+        }
+      }
+    },
+    {
+      "review_id": "visual-d78-20261227-2027-01-16_saturday-jam-session-2",
+      "kind": "visual_review",
+      "reviewer": "ARIA: owner-approved D78 order-phrase correction; SHA-matched original, non-generative local text replacement, full pixel comparison outside correction region and visual inspection of every corrected crop",
+      "reviewed_at": "2026-12-27T06:54:01.828Z",
+      "pixels_inspected": true,
+      "transcription": "SATURDAY JAM SESSION 2; SESSION HOSTS 櫻井祐二 Gt / 中山とも Ba; DATE 2027.01.16 SAT; START 20:00; 一般 ¥2,000 + 2 ORDER MINIMUM; 学生 ¥1,000 + 1 DRINK ORDER. No OPEN time printed.",
+      "image_path": "assets/flyers/flyer_20270116_saturday-jam-session-2-2order.webp",
+      "image_sha256": "d801b35b00ec5c6fae8be78b90b42775d549959f257e597ab5d6cee9af237429",
+      "covered_dates": [
+        "2027-01-16"
+      ],
+      "targets": {
+        "2027-01-16_saturday-jam-session-2": {
+          "facts": {
+            "id": "2027-01-16_saturday-jam-session-2",
+            "date": "2027-01-16",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,000 + 2 Order Minimum / 学生 ¥1,000 + 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "櫻井祐二"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              }
+            ],
+            "title": "Saturday Jam Session 2",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "88ce876bfa81cfe67a4fcda931949d418d96305dac15567734646a26a04493d3",
+          "observed_text": "SATURDAY JAM SESSION 2; SESSION HOSTS 櫻井祐二 Gt / 中山とも Ba; DATE 2027.01.16 SAT; START 20:00; 一般 ¥2,000 + 2 ORDER MINIMUM; 学生 ¥1,000 + 1 DRINK ORDER. No OPEN time printed."
+        }
+      }
+    },
+    {
+      "review_id": "visual-d78-20261227-2027-01-26_j-pop-live-session",
+      "kind": "visual_review",
+      "reviewer": "ARIA: owner-approved D78 order-phrase correction; SHA-matched original, non-generative local text replacement, full pixel comparison outside correction region and visual inspection of every corrected crop",
+      "reviewed_at": "2026-12-27T06:54:01.828Z",
+      "pixels_inspected": true,
+      "transcription": "POP SONG LIVE & SESSION / J-POP / CITY POP / WORLD POP / 2027.01.26 TUE / START 20:00 / CHARGE ¥2,500 + 2 ORDER MINIMUM / STUDENT ¥1,000 + 1 DRINK ORDER / Gt 櫻井祐二 / Ba 中山とも / Dr 永見拓也 / Vo ARISA",
+      "image_path": "assets/flyers/flyer_20270126_j-pop-live-session-2order.webp",
+      "image_sha256": "e741c3b8eb038c178e939d50db3c7321f3a48e2d9bab4ffb4e23ad028aa40947",
+      "covered_dates": [
+        "2027-01-26"
+      ],
+      "targets": {
+        "2027-01-26_j-pop-live-session": {
+          "facts": {
+            "id": "2027-01-26_j-pop-live-session",
+            "date": "2027-01-26",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,500 2 Order Minimum / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "櫻井祐二"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              },
+              {
+                "instrument": "Vo",
+                "name": "ARISA"
+              }
+            ],
+            "title": "POP SONG LIVE & SESSION",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "ded85a936c1ca599a42b56eccfc6571fc1144a1022ba9b63a12f662862bd0fbd",
+          "observed_text": "POP SONG LIVE & SESSION / J-POP / CITY POP / WORLD POP / 2027.01.26 TUE / START 20:00 / CHARGE ¥2,500 + 2 ORDER MINIMUM / STUDENT ¥1,000 + 1 DRINK ORDER / Gt 櫻井祐二 / Ba 中山とも / Dr 永見拓也 / Vo ARISA"
+        }
+      }
+    },
+    {
+      "review_id": "visual-d78-20261227-2027-02-20_saturday-jam-session-2",
+      "kind": "visual_review",
+      "reviewer": "ARIA: owner-approved D78 order-phrase correction; SHA-matched original, non-generative local text replacement, full pixel comparison outside correction region and visual inspection of every corrected crop",
+      "reviewed_at": "2026-12-27T06:54:01.828Z",
+      "pixels_inspected": true,
+      "transcription": "SATURDAY JAM SESSION 2; SESSION HOSTS 櫻井祐二 Gt / 中山とも Ba; DATE 2027.02.20 SAT; START 20:00; 一般 ¥2,000 + 2 ORDER MINIMUM; 学生 ¥1,000 + 1 DRINK ORDER. No OPEN time printed.",
+      "image_path": "assets/flyers/flyer_20270220_saturday-jam-session-2-2order.webp",
+      "image_sha256": "96df7f04372e43e4198ab28c5cf265bfa9a5e17c531a528074ecdd8ae0af2521",
+      "covered_dates": [
+        "2027-02-20"
+      ],
+      "targets": {
+        "2027-02-20_saturday-jam-session-2": {
+          "facts": {
+            "id": "2027-02-20_saturday-jam-session-2",
+            "date": "2027-02-20",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,000 + 2 Order Minimum / 学生 ¥1,000 + 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "櫻井祐二"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              }
+            ],
+            "title": "Saturday Jam Session 2",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "8b1797785e3d62458054812d5584165535ba5dc8a50112484bff60a47c630da7",
+          "observed_text": "SATURDAY JAM SESSION 2; SESSION HOSTS 櫻井祐二 Gt / 中山とも Ba; DATE 2027.02.20 SAT; START 20:00; 一般 ¥2,000 + 2 ORDER MINIMUM; 学生 ¥1,000 + 1 DRINK ORDER. No OPEN time printed."
+        }
+      }
+    },
+    {
+      "review_id": "visual-d78-20261227-2027-03-20_saturday-jam-session-2",
+      "kind": "visual_review",
+      "reviewer": "ARIA: owner-approved D78 order-phrase correction; SHA-matched original, non-generative local text replacement, full pixel comparison outside correction region and visual inspection of every corrected crop",
+      "reviewed_at": "2026-12-27T06:54:01.828Z",
+      "pixels_inspected": true,
+      "transcription": "SATURDAY JAM SESSION 2; SESSION HOSTS 櫻井祐二 Gt / 中山とも Ba; DATE 2027.03.20 SAT; START 20:00; 一般 ¥2,000 + 2 ORDER MINIMUM; 学生 ¥1,000 + 1 DRINK ORDER. No OPEN time printed.",
+      "image_path": "assets/flyers/flyer_20270320_saturday-jam-session-2-2order.webp",
+      "image_sha256": "55d55c15081c2cf0fb23b901168055e912918ead64035156a6d50a965d4f4ca5",
+      "covered_dates": [
+        "2027-03-20"
+      ],
+      "targets": {
+        "2027-03-20_saturday-jam-session-2": {
+          "facts": {
+            "id": "2027-03-20_saturday-jam-session-2",
+            "date": "2027-03-20",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,000 + 2 Order Minimum / 学生 ¥1,000 + 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "櫻井祐二"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              }
+            ],
+            "title": "Saturday Jam Session 2",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "17040cd7c5b40299e7a6346ef93433588b0acfb73e4113fff9a249f69e7cc2ac",
+          "observed_text": "SATURDAY JAM SESSION 2; SESSION HOSTS 櫻井祐二 Gt / 中山とも Ba; DATE 2027.03.20 SAT; START 20:00; 一般 ¥2,000 + 2 ORDER MINIMUM; 学生 ¥1,000 + 1 DRINK ORDER. No OPEN time printed."
+        }
+      }
     }
   ]
 }
