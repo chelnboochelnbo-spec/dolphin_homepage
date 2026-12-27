@@ -12716,7 +12716,7 @@
     {
       "id": "2027-01-29_neo-soul-jazz-night",
       "date": "2027-01-29",
-      "title": "Neo Soul Jazz Night feat. 西田楓 Band",
+      "title": "Between Jazz & Soul",
       "event_type": "live",
       "status": "published",
       "open": "19:00",
@@ -12747,7 +12747,11 @@
           "artist_id": "artist-ee6e305e982"
         }
       ],
-      "description": "ロバート・グラスパーやエリカ・バドゥに通じる、現代ジャズとR&B、ネオソウルのエッセンスを取り入れたライブ。西田楓バンドの5人でお届けします。",
+      "description": "Neo Soul / R&B / Jazz｜西田楓 Band。ロバート・グラスパーやエリカ・バドゥに通じる、現代ジャズとR&B、ネオソウルのエッセンスを取り入れたライブ。5人でお届けします。",
+      "display": {
+        "subtitle": "Neo Soul / R&B / Jazz",
+        "intro": "西田楓 Band"
+      },
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
