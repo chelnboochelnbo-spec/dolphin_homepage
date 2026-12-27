@@ -119,6 +119,12 @@ async function initTonight() {
         el.textContent = text;
         return el;
     }
+    // Never present a cached snapshot as current after a date change or data error.
+    for (const el of [openEl, startEl, priceEl, noteEl]) el.textContent = '';
+    titleEl.textContent = '今夜の予定を確認しています';
+    card.dataset.state = 'loading';
+    linkEl.href = 'schedule.html';
+    linkEl.textContent = '日程を確認';
     dateEl.dateTime = today;
     dateEl.setAttribute('aria-label', formatTonightDate(today));
     dateEl.textContent = formatTonightDate(today).replace(/^\d+年/, '');
@@ -189,6 +195,7 @@ async function initTonight() {
             throw new Error('Missing operating information');
         }
     } catch {
+        for (const el of [openEl, startEl, priceEl]) el.textContent = '';
         show('unknown', '営業情報を取得できませんでした',
             'ご来店前に営業予定をご確認ください。', 'schedule.html', '日程を確認');
     }

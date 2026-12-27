@@ -71,7 +71,7 @@
             if (state === 'closed' || state === 'private') return { date: day, state, events: [], note: override.note || '' };
             const matches = upcoming(events, day).filter(e => e.date <= day);
             if (matches.length) return { date: day, state: 'event', events: matches };
-            if (operations.coming_soon?.includes(day)) return { date: day, state: 'coming-soon', events: [] };
+            if (operations.coming_soon?.includes(day) || operations.pro_coming_soon?.includes(day)) return { date: day, state: 'coming-soon', events: [] };
             if (!['open', 'bar'].includes(state) && isRegularClosure(day, operations)) return { date: day, state: 'closed', events: [] };
             const hours = operations.standard_hours;
             if (!hours || ![hours.open, hours.close].every(t => /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(t))) return unknown;
@@ -248,6 +248,7 @@
         async function refresh(initial = false) {
             if (loading) return;
             loading = true;
+            if (week) week.setAttribute('aria-busy', 'true');
             const results = await Promise.allSettled([
                 readJSON('/data/events.json'),
                 english ? readJSON('/data/operations.json') : Promise.resolve(null),

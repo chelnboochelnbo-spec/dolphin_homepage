@@ -111,6 +111,7 @@ test('public preview without a published event stays Coming Soon, not a bar nigh
   const ops = structuredClone(operations);
   const day = '2027-01-29';
   ops.coming_soon = [day];
+  assert.equal(operatingDay('2027-02-06', [], ops).state, 'coming-soon');
   assert.equal(operatingDay(day, [], ops).state, 'coming-soon');
   assert.equal(operatingDay(day, [fixture({date:day})], ops).state, 'event');
   ops.overrides[day] = {state:'closed'};

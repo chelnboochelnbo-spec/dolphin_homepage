@@ -5,6 +5,7 @@ The generated snapshot supplements, not replaces, the live booking UI.
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import xml.etree.ElementTree as ET
@@ -15,7 +16,7 @@ from urllib.parse import quote
 
 from event_utils import current_jst_date, event_end_date
 from publication_guard import event_publishable
-from render_operating_schedule import regular_closure, validate_operations
+from render_operating_schedule import preview_labels, regular_closure, validate_operations
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = "https://www.bardolphin-kanazawa.com"
@@ -91,7 +92,7 @@ def schema_business(language, operations, events, today):
             actual_open = False
         elif matches or override in {"open", "bar"}:
             actual_open = True
-        elif iso in operations.get("coming_soon", []):
+        elif iso in preview_labels(operations):
             continue
         else:
             try:
@@ -162,7 +163,152 @@ def static_event_list(events, operations, today, root):
     return "\n".join(cards)
 
 
-def render_sitemap(events, operations, today, root):
+def operating_snapshot(day, events, operations, root):
+    """Resolve only published events and authoritative operating rules."""
+    override = operations.get("overrides", {}).get(day.isoformat(), {}).get("state")
+    if override in {"closed", "private"}:
+        return override, []
+    matches = sorted((e for e in day_events(events, day) if e.get("status") != "archived"),
+                     key=lambda e: (e["date"], e.get("start") or "", e["title"], e["id"]))
+    if matches:
+        return "event", matches
+    if day.isoformat() in preview_labels(operations):
+        return "coming-soon", []
+    try:
+        if override not in {"open", "bar"} and regular_closure(day, operations):
+            return "closed", []
+        return "bar", []
+    except ValueError:
+        return "unknown", []
+
+
+def bar_hours(operations):
+    hours = operations["standard_hours"]
+    return f'{hours["open"]}–{hours["close"]}' + (" (next day)" if hours["close"] <= hours["open"] else "")
+
+
+def details_link(event, root):
+    return event_route(event) if event_page_exists(event, root) else "/schedule.html"
+
+
+def event_snapshot(event, root, english=False):
+    title = escape(event["title"])
+    if (event.get("display") or {}).get("subtitle"):
+        title += " — " + escape(event["display"]["subtitle"])
+    url = escape(details_link(event, root), quote=True)
+    if english:
+        times = " / ".join((f'Doors {event["open"]}' if event.get("open") else "Doors to be confirmed",
+                            f'Starts {event["start"]}' if event.get("start") else "Start time to be confirmed"))
+        charge = charge_english(event.get("charge"))
+    else:
+        times = " / ".join((f'開場 {event["open"]}' if event.get("open") else "開場時間未定",
+                            f'開演 {event["start"]}' if event.get("start") else "開演時間未定"))
+        charge = event.get("charge") or "料金は詳細をご確認ください"
+    return title, url, escape(times), escape(charge)
+
+
+def static_week(events, operations, today, root, english=False):
+    labels = ({"bar": "Bar Night (records; no confirmed live event)", "closed": "Closed", "private": "Private — not open to the public",
+               "coming-soon": "Coming Soon — programme not confirmed", "unknown": "Opening information not confirmed"}
+              if english else {"bar": "通常営業（生演奏の確定公演なし）", "closed": "休業", "private": "貸切",
+                               "coming-soon": "公演未確定", "unknown": "営業情報未確認"})
+    rows = []
+    for offset in range(7):
+        day = today + timedelta(days=offset)
+        iso = day.isoformat()
+        state, matches = operating_snapshot(day, events, operations, root)
+        date_label = iso
+        if english:
+            parts = [f'<article class="card night-card" data-date="{iso}" data-state="{state}"><h3 class="night-date"><time datetime="{iso}">{date_label}</time></h3>']
+        else:
+            parts = [f'<li><time datetime="{iso}">{iso}</time>：']
+        if state == "event":
+            for e in matches:
+                title, link, times, charge = event_snapshot(e, root, english)
+                if english:
+                    parts.append(f'<div class="night-event"><h3><a href="{link}">{title}</a></h3><p class="small">{times} (JST)</p><p class="event-charge">{charge}</p><p class="small">Check admission and order minimum before visiting.</p></div>')
+                else:
+                    parts.append(f'<div><a href="{link}">{title}</a> {times} / {charge}</div>')
+        else:
+            parts.append(f'<p class="night-type">{labels[state]}</p>' if english else labels[state])
+            if state == "bar":
+                hours = escape(bar_hours(operations))
+                charge = escape(operations.get("bar_charge") or ("to be confirmed" if english else "要確認"))
+                if english:
+                    parts.append(f'<p class="small">{hours} (JST)</p><p class="event-charge">Bar charge {charge}</p><p class="small">Food and drinks are separate.</p>')
+                else:
+                    parts.append(f' {hours.replace(" (next day)", "（翌日）")} / 通常チャージ {charge}（飲食代別）')
+        parts.append("</article>" if english else "</li>")
+        rows.append("".join(parts))
+    date_note = (f'Published as of {today.isoformat()} (JST). Check for changes before visiting.'
+                 if english else f'{today.isoformat()}（日本時間）掲載時点。来店前に最新の予定をご確認ください。')
+    note = f'<p class="small">{date_note} <a href="/schedule.html">{"Full schedule" if english else "最新スケジュール"}</a></p>'
+    return note + "\n" + "\n".join(rows) if english else note + "<ul>" + "\n".join(rows) + "</ul>"
+
+
+def static_tonight(html, events, operations, today, root):
+    state, matches = operating_snapshot(today, events, operations, root)
+    title, opens, starts, charge, href, action = "", "", "", "", "schedule.html", "日程を確認"
+    note = f"{today.isoformat()}（日本時間）掲載時点。来店前に最新の予定をご確認ください。"
+    if state == "event":
+        event = matches[0]
+        title = event["title"]
+        opens = "開場 " + event["open"] if event.get("open") else "開場時間未定"
+        starts = "開演 " + event["start"] if event.get("start") else "開演時間未定"
+        charge = event.get("charge") or "料金は詳細へ"
+        href, action = details_link(event, root), "公演詳細"
+        for other in matches[1:]:
+            note += " 本日のその他の公演：" + other["title"] + " / " + (other.get("start") or "開演時間未定") + " / " + (other.get("charge") or "料金要確認")
+    elif state == "bar":
+        title = "通常営業（生演奏の確定公演なし）"
+        opens = bar_hours(operations).replace(" (next day)", "（翌日）")
+        charge = "通常チャージ " + (operations.get("bar_charge") or "料金要確認")
+        note += " 飲食代は別途いただきます。"
+        href, action = "#menu", "メニューを見る"
+    else:
+        title = {"closed": "休業", "private": "貸切",
+                 "coming-soon": "予定未確定", "unknown": "営業情報未確認"}[state]
+    html = replace_one(html, r'<div id="tonight-card"[^>]*>', f'<div id="tonight-card" data-state="{state}" data-snapshot-date="{today.isoformat()}">')
+    html = replace_one(html, r'<time id="tonight-date"[^>]*>.*?</time>', f'<time id="tonight-date" datetime="{today.isoformat()}">{today.isoformat()}</time>')
+    for tag, id_, value in (("h2", "tonight-title", title), ("span", "tonight-open", opens),
+                            ("span", "tonight-start", starts), ("strong", "tonight-price", charge), ("p", "tonight-note", note)):
+        html = replace_one(html, rf'<{tag} id="{id_}">.*?</{tag}>', f'<{tag} id="{id_}">{escape(value)}</{tag}>')
+    return replace_one(html, r'<a id="tonight-link"[^>]*>.*?</a>',
+                       f'<a id="tonight-link" class="tonight-link" href="{escape(href, quote=True)}">{escape(action)}</a>')
+
+
+SITEMAP_STATE = "data/search_sitemap_state.json"
+LASTMOD_FIELDS = ("date", "end_date", "title", "event_type", "open", "start", "charge",
+                  "performers", "description", "display", "reservation_url")
+
+
+def event_lastmods(events, operations, today, root):
+    """Date of publication of changes to event facts; never invent historic dates."""
+    path = root / SITEMAP_STATE
+    old = read_json(path) if path.exists() else {"version": 1, "initialized": False, "events": {}}
+    if old.get("version") != 1 or not isinstance(old.get("events"), dict):
+        raise ValueError("Invalid sitemap state")
+    current = {}
+    for e in relevant_events(events, operations, today, root):
+        route = event_route(e)
+        facts = {k: e.get(k) for k in LASTMOD_FIELDS}
+        facts["image"] = (e.get("flyer") or {}).get("github_path")
+        fingerprint = hashlib.sha256(json.dumps(facts, ensure_ascii=False, sort_keys=True, separators=(",", ":")).encode()).hexdigest()
+        previous = old["events"].get(route, {})
+        if previous.get("fingerprint") == fingerprint:
+            changed = previous.get("lastmod")
+        elif old.get("initialized"):
+            changed = today.isoformat()
+        else:
+            changed = None
+        if changed and date.fromisoformat(changed) > today:
+            raise ValueError("Sitemap lastmod cannot be in the future")
+        current[route] = {"fingerprint": fingerprint, "lastmod": changed}
+    path.write_text(json.dumps({"version": 1, "initialized": True, "events": current}, ensure_ascii=False, sort_keys=True, indent=2) + "\n", encoding="utf-8")
+    return {route: item["lastmod"] for route, item in current.items() if item["lastmod"]}
+
+
+def render_sitemap(events, operations, today, root, lastmods=None):
     tag = lambda value: f"{{{SITEMAP_NS}}}{value}"
     doc = ET.Element(tag("urlset"))
     routes = ["/", "/en/", "/zh-tw/", "/schedule.html", "/weekly-sessions/",
@@ -175,6 +321,8 @@ def render_sitemap(events, operations, today, root):
             continue
         entry = ET.SubElement(doc, tag("url"))
         ET.SubElement(entry, tag("loc")).text = BASE + route
+        if lastmods and route in lastmods:
+            ET.SubElement(entry, tag("lastmod")).text = lastmods[route]
         if route in LANGUAGES.values():
             for lang, href in LANGUAGES.items():
                 ET.SubElement(entry, f"{{{XHTML_NS}}}link", {"rel": "alternate", "hreflang": lang, "href": BASE + href})
@@ -199,11 +347,20 @@ def render(root=ROOT, today=None):
         payload = json.dumps(schema_business(language, operations, events, today), ensure_ascii=False).replace("</", "<\\/")
         html = replace_one(html, r'<script id="dolphin-business-data" type="application/ld\+json">.*?</script>',
                            '<script id="dolphin-business-data" type="application/ld+json">' + payload + '</script>')
+        if language == "ja":
+            html = static_tonight(html, events, operations, today, root)
+            fallback = '<!-- SEARCH-WEEK:START --><noscript>' + static_week(events, operations, today, root) + '</noscript><!-- SEARCH-WEEK:END -->'
+            if '<!-- SEARCH-WEEK:START -->' in html:
+                html = replace_one(html, r'<!-- SEARCH-WEEK:START -->.*?<!-- SEARCH-WEEK:END -->', fallback)
+            else:
+                html = replace_one(html, r'(<section id="about")', fallback + '\n    <section id="about"')
         if language == "en":
+            week = '<div id="englishWeek" class="event-grid" aria-live="polite" aria-busy="false" data-snapshot-date="' + today.isoformat() + '">' + static_week(events, operations, today, root, True) + '</div>'
+            html = replace_one(html, r'<div id="englishWeek"[^>]*>.*?</div>(?=\s*<noscript>)', week)
             html = replace_one(html, r'<!-- SEARCH-EVENTS:START -->.*?<!-- SEARCH-EVENTS:END -->',
                                '<!-- SEARCH-EVENTS:START -->\n' + static_event_list(events, operations, today, root) + '\n<!-- SEARCH-EVENTS:END -->')
         path.write_text(html, encoding="utf-8")
-    (root / "sitemap.xml").write_text(render_sitemap(events, operations, today, root), encoding="utf-8")
+    (root / "sitemap.xml").write_text(render_sitemap(events, operations, today, root, event_lastmods(events, operations, today, root)), encoding="utf-8")
 
 
 if __name__ == "__main__":
