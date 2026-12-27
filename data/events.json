@@ -12714,6 +12714,58 @@
       }
     },
     {
+      "id": "2027-01-29_neo-soul-jazz-night",
+      "date": "2027-01-29",
+      "title": "Neo Soul Jazz Night feat. 西田楓 Band",
+      "event_type": "live",
+      "status": "published",
+      "open": "19:00",
+      "start": "20:00",
+      "charge": "MC ¥2,500",
+      "performers": [
+        {
+          "instrument": "Pf",
+          "name": "西田楓",
+          "artist_id": "artist-635027df27a"
+        },
+        {
+          "instrument": "Ba",
+          "name": "中谷大和"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
+        },
+        {
+          "instrument": "Sax",
+          "name": "上野太摂"
+        },
+        {
+          "instrument": "Vo",
+          "name": "Yukari Kawada",
+          "artist_id": "artist-ee6e305e982"
+        }
+      ],
+      "description": "ロバート・グラスパーやエリカ・バドゥに通じる、現代ジャズとR&B、ネオソウルのエッセンスを取り入れたライブ。西田楓バンドの5人でお届けします。",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
+    },
+    {
       "id": "2027-01-30_marusugi-quintet",
       "date": "2027-01-30",
       "title": "丸杉俊彦クインテット",
