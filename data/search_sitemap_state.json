@@ -1,1 +1,786 @@
-{"version": 1, "initialized": false, "events": {}}
+{
+  "events": {
+    "/events/2026-12-27_nasu-jinya-live-session/": {
+      "fingerprint": "c5839a0d811b97e649831e5bbaf53299c3379f18316018debd73f0c0d3f2798e",
+      "lastmod": null
+    },
+    "/events/2026-12-28_guitar-trio-live-session/": {
+      "fingerprint": "82abdd8a56f55009c2345bb18ad08a4558b56ef265a1454d9bd3c4cf878e672c",
+      "lastmod": null
+    },
+    "/events/2026-12-29_yuka-konishi-chordless-trio/": {
+      "fingerprint": "3aad512cdf484d786e592ec56f1caac0536ee8c39dc3e9a5fc30b62110dafba8",
+      "lastmod": null
+    },
+    "/events/2026-12-30_futaki-band/": {
+      "fingerprint": "89ca31e104891d9899a7365ede4101db1e4f77249f73459b282ee46031955b84",
+      "lastmod": null
+    },
+    "/events/2026-12-31_countdown-session/": {
+      "fingerprint": "ccba0cf55cbc665ea5ef99a709ade7747b7f767699b734225e8833ffe36ffcb0",
+      "lastmod": null
+    },
+    "/events/2027-01-07_open-groove-night-jam-session/": {
+      "fingerprint": "bb8c2b939291532760f10429836a179bebcdbe87271c6a76eba94d9119bbca2d",
+      "lastmod": null
+    },
+    "/events/2027-01-08_takashi-hirao-trio/": {
+      "fingerprint": "5d1fcc9c3d46877ad630e13fd539af8894948f6194d88f47a28550b8098d249a",
+      "lastmod": null
+    },
+    "/events/2027-01-09_saturday-jam-session/": {
+      "fingerprint": "716134d6339f09bd006e0a72f683e5173de8f7fd26e76e104a448b0bd8799c30",
+      "lastmod": null
+    },
+    "/events/2027-01-10_marty-holoubek-shota-watanabe-47-prefecture-tour/": {
+      "fingerprint": "2ed0e6b9c5bf188339861c61ceb0695f29fa2f55ada1cbb53fe071473807f3aa",
+      "lastmod": null
+    },
+    "/events/2027-01-12_j-pop-live-session/": {
+      "fingerprint": "fda5526fe1511180ab7c2c056fcb464cccbc6559897e22d7f2bb606881e8b458",
+      "lastmod": null
+    },
+    "/events/2027-01-13_funk-live-session/": {
+      "fingerprint": "081959a8005fd08be06e9fd36dc179cb53666ce08af81b42d976bb9e4057cd7f",
+      "lastmod": null
+    },
+    "/events/2027-01-14_kiraku-jam/": {
+      "fingerprint": "d842709de7376cb48ae6154ac4cc3160e8557f3b5f9978a71e39b042a57d68db",
+      "lastmod": null
+    },
+    "/events/2027-01-15_song-in-motion/": {
+      "fingerprint": "5e4c2736055d6d98b6cb351c293131678de86d27951409eb2553ffc1fe73c059",
+      "lastmod": null
+    },
+    "/events/2027-01-16_saturday-jam-session-2/": {
+      "fingerprint": "d38a70f25590b939763369c270a8f8e99f7e37cf6ecdec0eb262c32ce52e031c",
+      "lastmod": null
+    },
+    "/events/2027-01-18_free-improvisation-session/": {
+      "fingerprint": "775e34352406a1f36eea1c7c689ab13a318d4757da79e429ecb8990ce2a8db64",
+      "lastmod": null
+    },
+    "/events/2027-01-19_j-pop-live-session/": {
+      "fingerprint": "56c968de995039eea1aab03636a546a81c433ca96b6d8355463ebfa9dad5c130",
+      "lastmod": null
+    },
+    "/events/2027-01-20_funk-live-session/": {
+      "fingerprint": "bd8a7681a268ed0ba7c5c639049af1c5af6263a4388252cf64a698b9ae355559",
+      "lastmod": null
+    },
+    "/events/2027-01-21_monthly-voices-vocal-session/": {
+      "fingerprint": "9ed0fd8d6c8726bcaa38cf0ee3e0e0c92df0e94768cbafc61826f61b6b72d661",
+      "lastmod": null
+    },
+    "/events/2027-01-22_gakujam-vol-3/": {
+      "fingerprint": "fafecbbdc6986ff1ab86b56fbeb65ae4e6c44d40986550a26361cc7d7fb7c93b",
+      "lastmod": null
+    },
+    "/events/2027-01-23_groovy-live-session/": {
+      "fingerprint": "298e2082257231463c52b807cfcadf002d89d57ff45459daa2ec96cdfda026f4",
+      "lastmod": null
+    },
+    "/events/2027-01-25_free-improvisation-session/": {
+      "fingerprint": "3393011761fc506fcb05ca7cfb083106f46ca3686054b172b1f7399dbd8a9760",
+      "lastmod": null
+    },
+    "/events/2027-01-26_j-pop-live-session/": {
+      "fingerprint": "b0a81ea2869b1cfbc0327af29255ecdbfe721e9a51277e213bc57a6c6081760b",
+      "lastmod": null
+    },
+    "/events/2027-01-27_funk-live-session/": {
+      "fingerprint": "3fe56ca4a0b4927a7af811fe4e5eac14c17458e05174d129b822545160643541",
+      "lastmod": null
+    },
+    "/events/2027-01-28_kiraku-jam/": {
+      "fingerprint": "a2029e7aed55369ed1985556ffdd0e823aa80af011ebb5792d17b40046106436",
+      "lastmod": null
+    },
+    "/events/2027-01-30_marusugi-quintet/": {
+      "fingerprint": "9f7ed8e64ba5cc364f18f9b2e20d4cca94209937ba76d1f7c0cf058b10f21b28",
+      "lastmod": null
+    },
+    "/events/2027-02-01_free-improvisation-session/": {
+      "fingerprint": "62fa021685d1e187c7b55b2f68581bfd9d4defb97b816aff92f17a1621a19727",
+      "lastmod": null
+    },
+    "/events/2027-02-02_j-pop-live-session/": {
+      "fingerprint": "c566d7b3b002b63487dc79641dd1b4f7406689954571c83cd06606f63e0be69d",
+      "lastmod": null
+    },
+    "/events/2027-02-03_funk-live-session/": {
+      "fingerprint": "306b09c8d78cf1512d83b29a08f0ca9bf5b27a08f112a6b1c19ab7b2cc77cadb",
+      "lastmod": null
+    },
+    "/events/2027-02-04_open-groove-night-jam-session/": {
+      "fingerprint": "3d60d3cd7c2cb0e04433bcda5d5a792e14e631f014fe5ca9cd9f79381e6c5634",
+      "lastmod": null
+    },
+    "/events/2027-02-05_the-jazz-heads-my-funniest-valentine/": {
+      "fingerprint": "1a86fd8f979fd8d40ee42d5ebae2d7d2645d7d495c29b53aea199041b9ec5ed3",
+      "lastmod": null
+    },
+    "/events/2027-02-06_saturday-jam-session-1/": {
+      "fingerprint": "a9ca74f722ca0353c8dcd33459e1aa4817594ff4f5c011b715485c61d7da4b97",
+      "lastmod": null
+    },
+    "/events/2027-02-08_free-improvisation-session/": {
+      "fingerprint": "42a4719a40c1dfada2b7894d0cdfdd32a4471e95eff430ce9b19bb2afeaca6f6",
+      "lastmod": null
+    },
+    "/events/2027-02-09_j-pop-live-session/": {
+      "fingerprint": "4058f46155045ff647fc7597899b868577f1daaf0f7b855f6e5cbfa62403fecb",
+      "lastmod": null
+    },
+    "/events/2027-02-10_funk-live-session/": {
+      "fingerprint": "65911bdd96380a3420d06e7c30603b2a83a2cdd069f1ec64d885ee7685ef5956",
+      "lastmod": null
+    },
+    "/events/2027-02-11_kiraku-jam/": {
+      "fingerprint": "e81009e3de0b9d57b215bdbaaf3927e887a7f7a299565657df794faceb4c606f",
+      "lastmod": null
+    },
+    "/events/2027-02-15_free-improvisation-session/": {
+      "fingerprint": "eff922ec96a6e2fec431108ddd4812af99676fd6342ff10b7678030b22e9737c",
+      "lastmod": null
+    },
+    "/events/2027-02-16_j-pop-live-session/": {
+      "fingerprint": "06a048ec32ab2f6d8a8a59f0c80aefa3d0fe306e813b9fc97c22eed2afca56ab",
+      "lastmod": null
+    },
+    "/events/2027-02-17_funk-live-session/": {
+      "fingerprint": "5f445f9543c1c65e17be56e199f16bca5533dc5377bf7d46cbffdf62a4200b18",
+      "lastmod": null
+    },
+    "/events/2027-02-18_monthly-voices-vocal-session/": {
+      "fingerprint": "09d7bdfba43410dbf16335f00a5e132b88e72596b3a69a7ddf6c20bd6655e85b",
+      "lastmod": null
+    },
+    "/events/2027-02-20_saturday-jam-session-2/": {
+      "fingerprint": "c009ffb807aa677262107831e143358e59f2bd0c24db51b3adccfc1f6d8f8215",
+      "lastmod": null
+    },
+    "/events/2027-02-23_j-pop-live-session/": {
+      "fingerprint": "cbe58ba019c9476aee2babce8e7d92f95fc03dceab0589d964c00ce5b953037a",
+      "lastmod": null
+    },
+    "/events/2027-02-24_funk-live-session/": {
+      "fingerprint": "da176d248b34786a2431b39951deafb6f14309cb67f63f34146cacabdd089f93",
+      "lastmod": null
+    },
+    "/events/2027-02-25_kiraku-jam/": {
+      "fingerprint": "fa10da9280ea45ce4e6b90a74b6b320754e3d5aa3d8456cc06f3263b7d558849",
+      "lastmod": null
+    },
+    "/events/2027-03-02_j-pop-live-session/": {
+      "fingerprint": "927c87ad8f9b38db404dcad1becbdcafd945b38f58967b28a978c3a9b15a5059",
+      "lastmod": null
+    },
+    "/events/2027-03-03_funk-live-session/": {
+      "fingerprint": "07043ced39366b3413c0d772ebce31b700b1f3d9375685a10143b2e570c287e6",
+      "lastmod": null
+    },
+    "/events/2027-03-04_open-groove-night-jam-session/": {
+      "fingerprint": "dac58c140bfe79711a1b988cb560955d25cd322e07c112fa7b5e37d4f5b62cf2",
+      "lastmod": null
+    },
+    "/events/2027-03-06_saturday-jam-session-1/": {
+      "fingerprint": "8e4df2e3bc8d2717a0f7ab45c7b3226e1d2d77022eb0955b4beb6da02dbefb23",
+      "lastmod": null
+    },
+    "/events/2027-03-09_j-pop-live-session/": {
+      "fingerprint": "b2d47cb3a0420042a59f4af72810dfe6a18e562da18180e4778cbcc9cf3c173a",
+      "lastmod": null
+    },
+    "/events/2027-03-10_funk-live-session/": {
+      "fingerprint": "1acb06acd03d31822503b1659b63a7a914e9c6032fba0afeb9ab4faf1da4b0fe",
+      "lastmod": null
+    },
+    "/events/2027-03-11_kiraku-jam/": {
+      "fingerprint": "0d9810bc2b1ea3334c6191bd878fa85e5dbfc67724dafd3c8804dfa9d67d5ad6",
+      "lastmod": null
+    },
+    "/events/2027-03-16_j-pop-live-session/": {
+      "fingerprint": "f651b28e87d0e8e020cf1b0dd843031f808e088da014ae08bd8e85de0019bbdc",
+      "lastmod": null
+    },
+    "/events/2027-03-17_funk-live-session/": {
+      "fingerprint": "63729ae5be3c836d72d01b74f954413ab2a97dca57796640463fda14568bc99b",
+      "lastmod": null
+    },
+    "/events/2027-03-18_monthly-voices-vocal-session/": {
+      "fingerprint": "e86e1b57a7550d61be8e7bce0cfd8a3ae0a530a463bd18022ac5f2741e19136c",
+      "lastmod": null
+    },
+    "/events/2027-03-20_saturday-jam-session-2/": {
+      "fingerprint": "da1082c8291eb2b5e1c5c48abc8d636dff8e384cf3987c9fc066c2b5379826b4",
+      "lastmod": null
+    },
+    "/events/2027-03-23_j-pop-live-session/": {
+      "fingerprint": "c5ccfacba6d6e2333740a85bd947026e9cfe66fa4ad7a924847dc2d91c55378c",
+      "lastmod": null
+    },
+    "/events/2027-03-24_funk-live-session/": {
+      "fingerprint": "5e651aa08d6891aeecd1aef19bb5b4012e0a41fe660074dbab5f8892be9603d0",
+      "lastmod": null
+    },
+    "/events/2027-03-25_kiraku-jam/": {
+      "fingerprint": "c46166de936d206af967d63b35f5e2c107c94e698a1ed7068d93468600d9604a",
+      "lastmod": null
+    },
+    "/events/2027-03-30_j-pop-live-session/": {
+      "fingerprint": "e4c8a4d249068bd17fde1fcf6c05ed5fabbcc71909a8f2074c70038ad240ab9a",
+      "lastmod": null
+    },
+    "/events/2027-03-31_funk-live-session/": {
+      "fingerprint": "f6f6ead553549f244bbfdfbc1067805a3a158cca36ded396d909e0152babe9c4",
+      "lastmod": null
+    },
+    "/events/2027-04-01_kiraku-jam/": {
+      "fingerprint": "344b17cf704540991c939bf2c73a64a2370bdeea7db5d86ad89c324ff382458f",
+      "lastmod": null
+    },
+    "/events/2027-04-03_saturday-jam-session-1/": {
+      "fingerprint": "add58500b008a592f7f6d26147066f7441d4bad3e26f7a95c1243186ef3ebdeb",
+      "lastmod": null
+    },
+    "/events/2027-04-06_j-pop-live-session/": {
+      "fingerprint": "70aa430440778b462af172228ca3ee8de6c816305cce23cb107c9a89eb97fc8f",
+      "lastmod": null
+    },
+    "/events/2027-04-07_funk-live-session/": {
+      "fingerprint": "7a045bb8de426a00da0af52218e4cb43af64ec3ea476668dad4727e1fa73c07b",
+      "lastmod": null
+    },
+    "/events/2027-04-08_kiraku-jam/": {
+      "fingerprint": "d0fd197dc3bb46798b2017d34d34a5440d35fd30a27ed702cb3ec7253c2b600a",
+      "lastmod": null
+    },
+    "/events/2027-04-13_j-pop-live-session/": {
+      "fingerprint": "519251f9419743b7e1ff4e21092972648838d01c7dfd56e3941de2fcb93cc737",
+      "lastmod": null
+    },
+    "/events/2027-04-14_funk-live-session/": {
+      "fingerprint": "612b6e94234f9e51d53c272c42fba5cc7e3263c7d300506e1cfe1a853b736b37",
+      "lastmod": null
+    },
+    "/events/2027-04-15_sugadairo/": {
+      "fingerprint": "723ee0cce30e33a90643971b0025f4410616bd313c1c7812a72c0684d1218ce2",
+      "lastmod": null
+    },
+    "/events/2027-04-17_saturday-jam-session-2/": {
+      "fingerprint": "a122d5d1414141851ab7b7b3f2653e34d517f07640f3fe941621c12b93490229",
+      "lastmod": null
+    },
+    "/events/2027-04-20_j-pop-live-session/": {
+      "fingerprint": "3323325234c19a1bd7065ef60e5edf0d41e70f8276cced7fea7e102a98605454",
+      "lastmod": null
+    },
+    "/events/2027-04-21_funk-live-session/": {
+      "fingerprint": "8652edd13383407aff5b45c3c1a1af1d6ffce28f74c0769759977f3c7fe00383",
+      "lastmod": null
+    },
+    "/events/2027-04-22_kiraku-jam/": {
+      "fingerprint": "a5d146443e9b95c5f3942761f2e763949518774a53e44a5a6d28710ed7e025ef",
+      "lastmod": null
+    },
+    "/events/2027-04-27_j-pop-live-session/": {
+      "fingerprint": "76a6fe95a722d1cbeb959bdd0fcf56ad6ccce5444716fd9362cd8952c497a17b",
+      "lastmod": null
+    },
+    "/events/2027-04-28_funk-live-session/": {
+      "fingerprint": "91595204ca302eae190cc004284c7bb5df1cb6f93b2e0f642e28bb6f966542a8",
+      "lastmod": null
+    },
+    "/events/2027-04-29_kiraku-jam/": {
+      "fingerprint": "aa1d5cee0db0754fb56bce1ca9343696e8636bb7d80860bdbe1b4083eb6f205f",
+      "lastmod": null
+    },
+    "/events/2027-05-01_saturday-jam-session-1/": {
+      "fingerprint": "8b974df43f4eeebaebd786925158c62c4821d34d75d15f7579d5a8f836a54030",
+      "lastmod": null
+    },
+    "/events/2027-05-04_j-pop-live-session/": {
+      "fingerprint": "0311ea308c2839c3bc582b5f1848e9d371a0f3a8661e6652e11c78d8fa5a2774",
+      "lastmod": null
+    },
+    "/events/2027-05-05_funk-live-session/": {
+      "fingerprint": "a1fc23dae8352154fe18c6c670187bfdf200c8052fb021ab25fa77d7d4414fb3",
+      "lastmod": null
+    },
+    "/events/2027-05-06_kiraku-jam/": {
+      "fingerprint": "e511d7c273900ef8da9a190f41de04ae695974967331cbb4304b50ee65c17f0b",
+      "lastmod": null
+    },
+    "/events/2027-05-11_j-pop-live-session/": {
+      "fingerprint": "527e6968b5ca737e53f8d2cc66e18370c5d607f7389ce4bf1c7a79951cc2b5fb",
+      "lastmod": null
+    },
+    "/events/2027-05-12_funk-live-session/": {
+      "fingerprint": "58832ca5d711f50df2511ac8c82e7dd52b35d6e3f449fcb5c36c219e2a88f6dc",
+      "lastmod": null
+    },
+    "/events/2027-05-13_kiraku-jam/": {
+      "fingerprint": "adb9327886d121cca2e006acb081d0b81040ac29d668ec8e21062343a7d80355",
+      "lastmod": null
+    },
+    "/events/2027-05-15_saturday-jam-session-2/": {
+      "fingerprint": "30cdc82e3c60749a97604c9c3ef80b3a684178d030cf0125644046ed921df7d6",
+      "lastmod": null
+    },
+    "/events/2027-05-18_j-pop-live-session/": {
+      "fingerprint": "19d369b71cb6afb909ebb25472cd63963f20e0ae068b9d87cb24d480252edaf1",
+      "lastmod": null
+    },
+    "/events/2027-05-19_funk-live-session/": {
+      "fingerprint": "617bc24b2217a94a2b73331b8ff89d19c9aceb8270ea5482ac9972ff59b3e67d",
+      "lastmod": null
+    },
+    "/events/2027-05-20_kiraku-jam/": {
+      "fingerprint": "2b2241b7ef73cbf4ea36dc8a4b86378598b8a338a3ac201b789328821197c89e",
+      "lastmod": null
+    },
+    "/events/2027-05-25_j-pop-live-session/": {
+      "fingerprint": "50a298ca95e0a0aa0f4894681cb09f2bc1b50cea7a420194d03e7570fde8804f",
+      "lastmod": null
+    },
+    "/events/2027-05-26_funk-live-session/": {
+      "fingerprint": "b1393ab076e41e71eaba946fff84961f9dd2ff4d82621eb27d834ad789917c56",
+      "lastmod": null
+    },
+    "/events/2027-05-27_kiraku-jam/": {
+      "fingerprint": "c247417b7f8d883cba3d7a3d200a7ec1d0b916ff0b7e026f7fd47f4825441e6d",
+      "lastmod": null
+    },
+    "/events/2027-06-01_j-pop-live-session/": {
+      "fingerprint": "6fac1e06dafabfdff6cb8a827a0874722746b46606c0a9e2d145efdf7c75f1cb",
+      "lastmod": null
+    },
+    "/events/2027-06-02_funk-live-session/": {
+      "fingerprint": "ed55a5c4dad3a1b4c0028361be26f7d2adccca47249dc19cdaaf6785b72cbc49",
+      "lastmod": null
+    },
+    "/events/2027-06-03_kiraku-jam/": {
+      "fingerprint": "75028a9cc97dfd2e23df063d2e967903517d1345680fba529200535b6f04fa35",
+      "lastmod": null
+    },
+    "/events/2027-06-05_saturday-jam-session-1/": {
+      "fingerprint": "6cb2fb2c1f0bb35858c333b2edaf6d364b653735f34ded8c54262ec7f311503f",
+      "lastmod": null
+    },
+    "/events/2027-06-08_j-pop-live-session/": {
+      "fingerprint": "f6f59ecbca9d3310d5d79927e4c7fe570b93ee354b41e5a73c332532511cfe2c",
+      "lastmod": null
+    },
+    "/events/2027-06-09_funk-live-session/": {
+      "fingerprint": "8d52f1fd4679c48edd3493bebd4e2573234e7e6a3ca415c9046ba029a6933df7",
+      "lastmod": null
+    },
+    "/events/2027-06-10_kiraku-jam/": {
+      "fingerprint": "cd1aa84131657c3c4137555de816ee1d188525767e6b83193cbaa3140cff74cb",
+      "lastmod": null
+    },
+    "/events/2027-06-15_j-pop-live-session/": {
+      "fingerprint": "890e8e2044eb46e007164a2e9da256f145b99442b4ddea470d970f1b9e5b9361",
+      "lastmod": null
+    },
+    "/events/2027-06-16_funk-live-session/": {
+      "fingerprint": "96e65be596e273ac83a1b238f7c0f8dc62b93d7e7629bcadcc7307aadd3d25b4",
+      "lastmod": null
+    },
+    "/events/2027-06-17_kiraku-jam/": {
+      "fingerprint": "1dd8c6d2bfa7e4d87ccc7ee4441dc6723dfde5ceff5b22fcb03ac75a2facfc0c",
+      "lastmod": null
+    },
+    "/events/2027-06-19_saturday-jam-session-2/": {
+      "fingerprint": "f7d7490611e7ad98ed4bbee31a8e2621c3b052b94b2acb4d8952ca6eab0f6ec6",
+      "lastmod": null
+    },
+    "/events/2027-06-22_j-pop-live-session/": {
+      "fingerprint": "4e9bbed7ee1cf34ff027910b0932e65fd3f43dc9d0d74bfc108211b5c30d1af9",
+      "lastmod": null
+    },
+    "/events/2027-06-23_funk-live-session/": {
+      "fingerprint": "0eb9602bda886c9a2f062e8b9e8077453dcdd8f21f9032ade424b112876e70ae",
+      "lastmod": null
+    },
+    "/events/2027-06-24_kiraku-jam/": {
+      "fingerprint": "2d428bf0d681a1c5f479f461c8a5151b5c6cf213bd7b2bde8acffc99de86e5c2",
+      "lastmod": null
+    },
+    "/events/2027-06-29_j-pop-live-session/": {
+      "fingerprint": "081fcd39b816017d68cd063894d5df3fab0567165966b62e7305853649086d54",
+      "lastmod": null
+    },
+    "/events/2027-06-30_funk-live-session/": {
+      "fingerprint": "f1e93001db7860b62dcc0c5387deb200a8e2f077228b6b57a972c5d939b51087",
+      "lastmod": null
+    },
+    "/events/2027-07-01_kiraku-jam/": {
+      "fingerprint": "6c0ae1ab6c37a29847eed116140a14e5e394c07b234ded6e9edab463d3cdadb2",
+      "lastmod": null
+    },
+    "/events/2027-07-03_saturday-jam-session-1/": {
+      "fingerprint": "6690246413e27cfa2c90e55fd60b12ef61a5d87e27174bc67f82f868c212bfeb",
+      "lastmod": null
+    },
+    "/events/2027-07-06_j-pop-live-session/": {
+      "fingerprint": "f387368a8016b791a9c03337579ab4323508302379255c19bf5baf84bad8e9d7",
+      "lastmod": null
+    },
+    "/events/2027-07-07_funk-live-session/": {
+      "fingerprint": "c2a6f0c8a8649b95bc83c501edcf1182d543edb83408b17155ed40b141abcb5c",
+      "lastmod": null
+    },
+    "/events/2027-07-08_kiraku-jam/": {
+      "fingerprint": "b9b504e0d86f39d1507d406bcc532c43101495fede5477c5c55d1637ab805618",
+      "lastmod": null
+    },
+    "/events/2027-07-13_j-pop-live-session/": {
+      "fingerprint": "c02250796590b17dd9ec35321349d5a6eea5ec23f27591429f1deacd1ae6491a",
+      "lastmod": null
+    },
+    "/events/2027-07-14_funk-live-session/": {
+      "fingerprint": "d5325242fd9f3059531042ec40558bb041ca2d5efc90e6adf572f8519128661f",
+      "lastmod": null
+    },
+    "/events/2027-07-15_kiraku-jam/": {
+      "fingerprint": "d7de89d1672ed0fa3f1a90777a236cb8aad8721fccc685e4293d7054e1fb4a05",
+      "lastmod": null
+    },
+    "/events/2027-07-17_saturday-jam-session-2/": {
+      "fingerprint": "1dac9acc1f83d868e473c8b6de4ce8816e8998d211662fe014bfcf2fd68d019f",
+      "lastmod": null
+    },
+    "/events/2027-07-20_j-pop-live-session/": {
+      "fingerprint": "0d008e3dc38f64fe131b4474d375dde0068ce5bee9f2a779759f0be62fcedc95",
+      "lastmod": null
+    },
+    "/events/2027-07-21_funk-live-session/": {
+      "fingerprint": "e5e35875f8b9926d94bf759dca39bb2b681407e49c7c23c4238b911625d98ee3",
+      "lastmod": null
+    },
+    "/events/2027-07-22_kiraku-jam/": {
+      "fingerprint": "f1e5082f7369a1d6696a04b676d77b6e0112bdeff4f2a699551e3f3683ca017f",
+      "lastmod": null
+    },
+    "/events/2027-07-27_j-pop-live-session/": {
+      "fingerprint": "8015a486fe90e2454203a063b2f20dd28c9ffff690df117fc51a04aa0176f32c",
+      "lastmod": null
+    },
+    "/events/2027-07-28_funk-live-session/": {
+      "fingerprint": "615e2b2cf370456943c806d87c6702c371eb66a06ed47dd2b899e6322f313198",
+      "lastmod": null
+    },
+    "/events/2027-07-29_kiraku-jam/": {
+      "fingerprint": "539ed44467da9168e268dd16691d09d7893f0d4fe2883ac04a8108662ccdc1b7",
+      "lastmod": null
+    },
+    "/events/2027-08-03_j-pop-live-session/": {
+      "fingerprint": "a035b22a636904326e66dadede51024542769c11cb7bbc2f3f8c6f9a1d050abd",
+      "lastmod": null
+    },
+    "/events/2027-08-04_funk-live-session/": {
+      "fingerprint": "bc6f27dc7016c3cff275acd31876192abc286bef82a0b928e13c8634ff86c15e",
+      "lastmod": null
+    },
+    "/events/2027-08-05_kiraku-jam/": {
+      "fingerprint": "70677b1763d8b8db0a48445234f10e9e241c8ed370b1abd09bbb84246cb69ac3",
+      "lastmod": null
+    },
+    "/events/2027-08-07_saturday-jam-session-1/": {
+      "fingerprint": "d734eefe4a3ced0da569dfb2eccb5d46a79bb64e8d36f25fd134f25bb70b1591",
+      "lastmod": null
+    },
+    "/events/2027-08-10_j-pop-live-session/": {
+      "fingerprint": "65604b22048841ff115c6eefdaa96ac19c41ac51de7791c98227deff58e277ff",
+      "lastmod": null
+    },
+    "/events/2027-08-11_funk-live-session/": {
+      "fingerprint": "304d4cb9f4f50c531f8a8f7450a9d5849b04b255d7e02fe2ff76c2aec4cc2d15",
+      "lastmod": null
+    },
+    "/events/2027-08-12_kiraku-jam/": {
+      "fingerprint": "7145acb420c1fe1ac586db73a869161f1d93e517745b7f5f127f979f80ed99ba",
+      "lastmod": null
+    },
+    "/events/2027-08-17_j-pop-live-session/": {
+      "fingerprint": "e8911033d99182d3a40bbeb9589d51e65bd2c82fcded9d13a49ad75d9f3609d4",
+      "lastmod": null
+    },
+    "/events/2027-08-18_funk-live-session/": {
+      "fingerprint": "c138c279c7efdcf45590066813ee7223cdb6c673ab4dbc98088f9afaedbc38cb",
+      "lastmod": null
+    },
+    "/events/2027-08-19_kiraku-jam/": {
+      "fingerprint": "4fa66f725214087ac4cb150798d5828e9aa05a5664773f74aad38d1972b145e9",
+      "lastmod": null
+    },
+    "/events/2027-08-21_saturday-jam-session-2/": {
+      "fingerprint": "6d17f8427702d371ca23f0fcdd0bb4bc5928577a6e28c7be9d69dc5293be6b7d",
+      "lastmod": null
+    },
+    "/events/2027-08-24_j-pop-live-session/": {
+      "fingerprint": "fc9da59bce3e1ac44549edd47cf7b925066c924545e5cb16bd81e009445f3aba",
+      "lastmod": null
+    },
+    "/events/2027-08-25_funk-live-session/": {
+      "fingerprint": "996edbda6c88bb5200697e659776d7fd64ee600d70cbd3ed401e120d368f7cbb",
+      "lastmod": null
+    },
+    "/events/2027-08-26_kiraku-jam/": {
+      "fingerprint": "6531ab70bc69aea2cc969e06b17356c15df27a6a2c6a1632887ded2209384f53",
+      "lastmod": null
+    },
+    "/events/2027-08-31_j-pop-live-session/": {
+      "fingerprint": "4d9235c122f202e5cbb9ea1207b71531fe9e49380a8f8c399a678edc01c44c7c",
+      "lastmod": null
+    },
+    "/events/2027-09-01_funk-live-session/": {
+      "fingerprint": "bb7f73b5b121a3c916ffae7b6f3d73123f557ec3c84e07e12da18580bdb4ccdd",
+      "lastmod": null
+    },
+    "/events/2027-09-02_kiraku-jam/": {
+      "fingerprint": "be53bd9ca639cd701bab5f64d936f9a2202b8794cfda0c6bbaf9635b375cc0c5",
+      "lastmod": null
+    },
+    "/events/2027-09-04_saturday-jam-session-1/": {
+      "fingerprint": "e88a09eedbf7e65a2082ba13e911aa642bde0614aa1391df110f556c4c2e785c",
+      "lastmod": null
+    },
+    "/events/2027-09-07_j-pop-live-session/": {
+      "fingerprint": "a9a95c6c8e7e7c2914aee0392870030431bfa4d8ef2c106eb97c2e62d32fab7c",
+      "lastmod": null
+    },
+    "/events/2027-09-08_funk-live-session/": {
+      "fingerprint": "d8e781eab62b7f4f1d48e64821a6592e71559b3197433860d30b274c91bae7a7",
+      "lastmod": null
+    },
+    "/events/2027-09-09_kiraku-jam/": {
+      "fingerprint": "aef7559ee0ad77786685e88126514edeac7d015fc70d298471a42f2fe9525eba",
+      "lastmod": null
+    },
+    "/events/2027-09-14_j-pop-live-session/": {
+      "fingerprint": "24d18688390eaf4e9ad0482bafe44e5ffadc0284efda08af92d7e1529b851742",
+      "lastmod": null
+    },
+    "/events/2027-09-15_funk-live-session/": {
+      "fingerprint": "dd137a49083c807b24d6de9a5e94be4be6f16c35d5cf347c3e294d76fe0122e0",
+      "lastmod": null
+    },
+    "/events/2027-09-16_kiraku-jam/": {
+      "fingerprint": "a3dee34b95e7ac9290b7f8c229e4cac9a8ac36fad848fd5d914515de953656b2",
+      "lastmod": null
+    },
+    "/events/2027-09-18_saturday-jam-session-2/": {
+      "fingerprint": "1d223036e7ab0ff1273b2a13ac443db8b1ba3ee9f8a345d350614dfa678c4888",
+      "lastmod": null
+    },
+    "/events/2027-09-21_j-pop-live-session/": {
+      "fingerprint": "3756fbacd70c65a1ed33bf73131865cc645dae4771af0142f7a6d16ee49cc105",
+      "lastmod": null
+    },
+    "/events/2027-09-22_funk-live-session/": {
+      "fingerprint": "71cafd4b813860679d88f5da48a9e6e08178e51b5aa1e5c9fc7e710f16503991",
+      "lastmod": null
+    },
+    "/events/2027-09-23_kiraku-jam/": {
+      "fingerprint": "1507dac2365e5c6b14d747ce092d194d259bce73372cbb9e795759c0718f4deb",
+      "lastmod": null
+    },
+    "/events/2027-09-28_j-pop-live-session/": {
+      "fingerprint": "0000ea35c2d553f1d581b9bb4389caafbd292f328d3552d8b9359fcbd0367cab",
+      "lastmod": null
+    },
+    "/events/2027-09-29_funk-live-session/": {
+      "fingerprint": "74e815626c5162b8a6f84982a7b91fe6a9a619416989ad941e7725f70da48e63",
+      "lastmod": null
+    },
+    "/events/2027-09-30_kiraku-jam/": {
+      "fingerprint": "30e0355f69243d4554e331b0833687059a3ceaf1cb22c4873bdc09da71676756",
+      "lastmod": null
+    },
+    "/events/2027-10-02_saturday-jam-session-1/": {
+      "fingerprint": "418ef295331e5e96f20f6016c1f519acdd85b1a60b1b260993a5ff50d934796b",
+      "lastmod": null
+    },
+    "/events/2027-10-05_j-pop-live-session/": {
+      "fingerprint": "055ee798963551c19d110d581e01e417b06a269590a97544be3ae543774b7dd2",
+      "lastmod": null
+    },
+    "/events/2027-10-06_funk-live-session/": {
+      "fingerprint": "983c7208fdfa6e967855d88776fc8e284667965b21244bb975666d3e61baa5e0",
+      "lastmod": null
+    },
+    "/events/2027-10-07_kiraku-jam/": {
+      "fingerprint": "d9a4e6d88f3624967e40724fcff903acb91f34b2380fc37016b5d3f7da25c1e4",
+      "lastmod": null
+    },
+    "/events/2027-10-12_j-pop-live-session/": {
+      "fingerprint": "a689c6166828690a1b2912914fdc1068e98d2cf0573bff325594aeda1c0662c3",
+      "lastmod": null
+    },
+    "/events/2027-10-13_funk-live-session/": {
+      "fingerprint": "b92c464d8a8e631d528fac2d61b64d3586ccbcddacd0b72b2c8003ff1ae8c1bf",
+      "lastmod": null
+    },
+    "/events/2027-10-14_kiraku-jam/": {
+      "fingerprint": "f6cdaaa7dabadd1a61fcbcdd264606a58069be0e4baa23c994dbb862ac7855c3",
+      "lastmod": null
+    },
+    "/events/2027-10-16_saturday-jam-session-2/": {
+      "fingerprint": "182fbec12b57f43256bbe7b585a8dcad8311c936bbe86f47496a328bf8b34fa2",
+      "lastmod": null
+    },
+    "/events/2027-10-19_j-pop-live-session/": {
+      "fingerprint": "ec7b8eae20fe05ca9b170e88c8d9d79df55d0285ab99d6c7f1268fd0ad088aa5",
+      "lastmod": null
+    },
+    "/events/2027-10-20_funk-live-session/": {
+      "fingerprint": "d68c990aa52037737978aad69d6a01d93c7fbbe24a300b0e43e828c606f91126",
+      "lastmod": null
+    },
+    "/events/2027-10-21_kiraku-jam/": {
+      "fingerprint": "65e6f04fbbee31b3446d5374a7fd4c68f37a41f9eaa09ce1addfc280921eef2a",
+      "lastmod": null
+    },
+    "/events/2027-10-26_j-pop-live-session/": {
+      "fingerprint": "f8adffe56c35d9054e9a8a86ad143bac55a4d7a804c9bdc2df84ef3b88ec5da6",
+      "lastmod": null
+    },
+    "/events/2027-10-27_funk-live-session/": {
+      "fingerprint": "8fa4e2a8351f056853fd36c784f1c12bf7c055981e64498a501525d3d35130ba",
+      "lastmod": null
+    },
+    "/events/2027-10-28_kiraku-jam/": {
+      "fingerprint": "5e2b677e8eec6c13981efc8221a5173701858191c35862bcc25a494b952bb947",
+      "lastmod": null
+    },
+    "/events/2027-11-02_j-pop-live-session/": {
+      "fingerprint": "fe9b0f362dfdc4d1d722eadcd075faeb49b25415be5d8f6acf8d23ec14e212fd",
+      "lastmod": null
+    },
+    "/events/2027-11-03_funk-live-session/": {
+      "fingerprint": "b1d6ee2b9fbc7abcf33f9fc8b1111ed9bc087ff2ae3fa47dde3cf9c10108b94a",
+      "lastmod": null
+    },
+    "/events/2027-11-04_kiraku-jam/": {
+      "fingerprint": "8220977521325fe483950b2254494e3087e36033e4c2b7030381f816f8ab2ee8",
+      "lastmod": null
+    },
+    "/events/2027-11-06_saturday-jam-session-1/": {
+      "fingerprint": "a0867d9ce9d222ca65ea30c5d72f2875321e640c7ee6ce728fb286ccd5da449e",
+      "lastmod": null
+    },
+    "/events/2027-11-09_j-pop-live-session/": {
+      "fingerprint": "f0877a68ae815da319e925328faad92cdd3618877644c6856104f153219d5243",
+      "lastmod": null
+    },
+    "/events/2027-11-10_funk-live-session/": {
+      "fingerprint": "9958ad39a08c5472a1e7f10701a2121307bd55b0ac666dfcc04e41a391c0f2d9",
+      "lastmod": null
+    },
+    "/events/2027-11-11_kiraku-jam/": {
+      "fingerprint": "3f57f771f698a3abd1562fe95d83167a898eacdd2f4e6fd7f3168dc6f4eff687",
+      "lastmod": null
+    },
+    "/events/2027-11-16_j-pop-live-session/": {
+      "fingerprint": "d69383ca9923bfc93bd3337637ee390def206a8399b7c25bbadb64e0b2b2054f",
+      "lastmod": null
+    },
+    "/events/2027-11-17_funk-live-session/": {
+      "fingerprint": "de8c0039ce273316d160b7842743f621922911187e0dca195e60f8a688ab0ae0",
+      "lastmod": null
+    },
+    "/events/2027-11-18_kiraku-jam/": {
+      "fingerprint": "4e286bff1a90c378c08c94be92207f4469b219832c411af17df49bd724860763",
+      "lastmod": null
+    },
+    "/events/2027-11-20_saturday-jam-session-2/": {
+      "fingerprint": "eeefbdbdadc9c1b2b065d1c2469be42a821e9ea6fdd1af4993a2d8a2ff7c0a12",
+      "lastmod": null
+    },
+    "/events/2027-11-23_j-pop-live-session/": {
+      "fingerprint": "8cc50b2499817f0daaf77f434a08e690682704bbd55efc7f6d3ebb219959f5b2",
+      "lastmod": null
+    },
+    "/events/2027-11-24_funk-live-session/": {
+      "fingerprint": "ca66240b247c88df18b4b894b3727fe6e5c684e17e5cd070a86fa910b6e3d9e4",
+      "lastmod": null
+    },
+    "/events/2027-11-25_kiraku-jam/": {
+      "fingerprint": "08aee5444b25cb7b401d2e8b58527ae6b3bc0aecdf2573aa6049ba06cf411a43",
+      "lastmod": null
+    },
+    "/events/2027-11-30_j-pop-live-session/": {
+      "fingerprint": "8e9f4f5bf75a7706d6f036a791e1c47b1d71068fce20757d13377c9e9a162f4a",
+      "lastmod": null
+    },
+    "/events/2027-12-01_funk-live-session/": {
+      "fingerprint": "341e67ef84ab1ac28ba1b57e7907514ed09c82e67147676cf74488af1cada7d5",
+      "lastmod": null
+    },
+    "/events/2027-12-02_kiraku-jam/": {
+      "fingerprint": "56537dab149e7e3a4ec4dd20b008013fd909662342964615aa7148f017ebbe8e",
+      "lastmod": null
+    },
+    "/events/2027-12-04_saturday-jam-session-1/": {
+      "fingerprint": "fefe79a8b0f9693e7d2bccca6f441131717f5a7051049bcf996ee42375dd8170",
+      "lastmod": null
+    },
+    "/events/2027-12-07_j-pop-live-session/": {
+      "fingerprint": "473c6291d413dd66d2f3ddf0e35ef1a918bae6a61dc33778c8ab2df84950205a",
+      "lastmod": null
+    },
+    "/events/2027-12-08_funk-live-session/": {
+      "fingerprint": "5fcb28d79082f9a06144e16c5a9a6923f88177a54016ab60e41f5ba64801da6f",
+      "lastmod": null
+    },
+    "/events/2027-12-09_kiraku-jam/": {
+      "fingerprint": "4cb2238efe1a37c651c87316bfb3db079bdfe712574e6b4383445b28c682209a",
+      "lastmod": null
+    },
+    "/events/2027-12-14_j-pop-live-session/": {
+      "fingerprint": "03a1ae3485cb482241090b52c17220dcd882b71288cbd0deef181bf8c8c0c59a",
+      "lastmod": null
+    },
+    "/events/2027-12-15_funk-live-session/": {
+      "fingerprint": "3ec65ad82a394238943373e7a792adb3618caaa1a939f392302a1ab584ab4be4",
+      "lastmod": null
+    },
+    "/events/2027-12-16_kiraku-jam/": {
+      "fingerprint": "65082d5dc6be004e49b8b105a0cf509244a8dc9911e09b8aa7180d6ae9eac6e6",
+      "lastmod": null
+    },
+    "/events/2027-12-18_saturday-jam-session-2/": {
+      "fingerprint": "21f3298c8aae7c996f417bb5b5937f32196f43ffc64e685185ac44804a204867",
+      "lastmod": null
+    },
+    "/events/2027-12-21_j-pop-live-session/": {
+      "fingerprint": "9e6e88e391de73d9bf3b3c881528f59d38a01299c9e158bad2d4f191fb30fade",
+      "lastmod": null
+    },
+    "/events/2027-12-22_funk-live-session/": {
+      "fingerprint": "c17dc6730a742d76b9a57cae87e50762b829440be5deb0752879c6a166a90891",
+      "lastmod": null
+    },
+    "/events/2027-12-23_kiraku-jam/": {
+      "fingerprint": "66d827c6a91c25d5209d8a8f63e46db42a285e041f1bf486ebcabbb57abe6561",
+      "lastmod": null
+    },
+    "/events/2027-12-28_j-pop-live-session/": {
+      "fingerprint": "10abe23f29816c4136ec2672e1005e8f7b264be18dc643dee2f3a19ae5e09a93",
+      "lastmod": null
+    },
+    "/events/2027-12-29_funk-live-session/": {
+      "fingerprint": "2e117f5c0f5a95a05593a4d6c1233346e4a755b6d78f95f3fb5acead52f7900f",
+      "lastmod": null
+    },
+    "/events/2027-12-30_kiraku-jam/": {
+      "fingerprint": "93aac413b5328bbbc2c824a68d500e4b045aee0a3b1617ece1cafbe583c06655",
+      "lastmod": null
+    }
+  },
+  "initialized": true,
+  "version": 1
+}
