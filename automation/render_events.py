@@ -305,24 +305,15 @@ def main() -> None:
     events = load_events()
     schedule_html = SCHEDULE_FILE.read_text(encoding="utf-8-sig")
 
-    for event in events:
-        schedule_html = remove_auto_article(schedule_html, event["id"])
-
-    for event in sorted(events, key=lambda item: (item["date"], item["title"])):
-        if not event_publishable(event, ROOT):
-            continue
-        if event_is_past(event):
-            continue
-        schedule_html = upsert_schedule_event(schedule_html, event)
-
-    schedule_html = add_legacy_event_badges(schedule_html)
-    schedule_html = ensure_event_assets(schedule_html)
-    schedule_html = sync_month_years(schedule_html, events)
-
-    index_html = INDEX_FILE.read_text(encoding="utf-8-sig")
+    # Generate the complete schedule from the same year-month keyed
+    # operations renderer; do not upsert into the obsolete Jan-Dec scaffold.
+    from render_operating_schedule import render_schedule
     from home_calendar import rebuild_home_calendar
     operations = json.loads((ROOT / 'data/operations.json').read_text(encoding='utf-8-sig'))
-    index_html = rebuild_home_calendar(index_html, events, operations, current_jst_date(), ROOT)
+    today = current_jst_date()
+    schedule_html = render_schedule(ensure_event_assets(schedule_html), events, operations, today, render_schedule_article)
+    index_html = INDEX_FILE.read_text(encoding="utf-8-sig")
+    index_html = rebuild_home_calendar(index_html, events, operations, today, ROOT)
     index_html = ensure_event_assets(index_html)
     index_html = sync_reservation_options(index_html, events)
 
