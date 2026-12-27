@@ -5364,7 +5364,7 @@
       "event_type": "session",
       "status": "published",
       "open": null,
-      "start": null,
+      "start": "20:00",
       "charge": "Charge ¥2,500（各種おつまみ・年越しそば付き）",
       "performers": [
         {
@@ -5382,7 +5382,7 @@
           "artist_id": "takuya-nagami"
         }
       ],
-      "description": "2026年の締めくくりは、DOLPHINで年越しセッション。演奏に参加する方も、聴いて過ごす方も歓迎です。開始時刻は決まり次第お知らせします。",
+      "description": "2026年の締めくくりは、DOLPHINで年越しセッション。演奏に参加する方も、聴いて過ごす方も歓迎です。",
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
@@ -5403,7 +5403,7 @@
         "detail_lines": [
           {
             "icon": "clock",
-            "text": "開始時刻未定 / Start time to be announced."
+            "text": "Start 20:00"
           }
         ]
       }
