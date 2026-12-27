@@ -1,0 +1,46 @@
+name: DOLPHIN Meta feed publisher
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "dry_run validates only; verify_only reads existing results"
+        type: choice
+        required: true
+        default: dry_run
+        options: [dry_run, verify_only, publish]
+      queue_file:
+        description: "Approved private queue filename (no caption or credentials here)"
+        type: string
+        required: true
+  # Enable only after the owner passes the live pilot and verifies the free-minute allowance.
+  # schedule:
+  #   - cron: '13 * * * *'
+
+permissions: {}
+concurrency:
+  group: dolphin-meta-feed
+  cancel-in-progress: false
+
+jobs:
+  process:
+    if: github.event.repository.private == true && github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Run offline tests
+        run: node --test ops/meta-feed/publisher.test.mjs
+      - name: Process approved private queue
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          META_MODE: ${{ github.event_name == 'schedule' && 'scheduled' || inputs.mode }}
+          META_QUEUE_FILE: ${{ inputs.queue_file }}
+          META_PUBLISH_ENABLED: ${{ vars.META_PUBLISH_ENABLED }}
+          META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION }}
+          META_IG_USER_ID: ${{ vars.META_IG_USER_ID }}
+          META_PAGE_ACCESS_TOKEN: ${{ secrets.META_PAGE_ACCESS_TOKEN }}
+        run: node ops/meta-feed/run.mjs
