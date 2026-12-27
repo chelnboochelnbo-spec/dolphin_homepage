@@ -16949,6 +16949,62 @@
           "observed_text": "平尾隆カルテット; 2027.01.08 FRI; OPEN 19:00 / START 20:00; CHARGE ¥2,500; Sax 濱西公博 / Pf 平尾隆 / Ba 中山とも / Dr 永見拓也; JAZZ & BAR DOLPHIN; 石川県金沢市片町2-13-11 ミリオンビル4F"
         }
       }
+    },
+    {
+      "review_id": "visual-20261227-countdown-session-start2000",
+      "kind": "visual_review",
+      "reviewer": "ARIA direct visual inspection of time-added flyer; CEO explicitly approved revised image",
+      "reviewed_at": "2026-12-27T06:46:11Z",
+      "pixels_inspected": true,
+      "transcription": "2026→2027 COUNTDOWN SESSION; 12.31 THU; START 20:00; CHARGE ¥2,500; 各種おつまみ・年越しそば付き; Pf 岩村入吹; Ba 中山とも; Dr 永見拓也; JAZZ & BAR DOLPHIN; 4F MILLION BLDG., 2-13-11 KATAMACHI, KANAZAWA; 080-3895-0821. No opening time printed.",
+      "image_path": "assets/flyers/flyer_20261231_countdown-session-start2000.png",
+      "image_sha256": "aea74e3bc0cb72addb106d6825d51908ac01c9038cd51cc4a53eba9ec20318da",
+      "covered_dates": [
+        "2026-12-31"
+      ],
+      "targets": {
+        "2026-12-31_countdown-session": {
+          "facts": {
+            "id": "2026-12-31_countdown-session",
+            "date": "2026-12-31",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,500（各種おつまみ・年越しそば付き）",
+            "performers": [
+              {
+                "instrument": "Pf",
+                "name": "岩村入吹"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "2026→2027 COUNTDOWN SESSION",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": {
+              "detail_lines": [
+                {
+                  "icon": "clock",
+                  "text": "Start 20:00"
+                }
+              ]
+            }
+          },
+          "fingerprint": "7f783c853392deaeb9a433067a0e55c31ee3b847af179d9196ac239158d14dda",
+          "observed_text": "2026→2027 COUNTDOWN SESSION; 12.31 THU; START 20:00; CHARGE ¥2,500; 各種おつまみ・年越しそば付き; Pf 岩村入吹; Ba 中山とも; Dr 永見拓也; JAZZ & BAR DOLPHIN; 4F MILLION BLDG., 2-13-11 KATAMACHI, KANAZAWA; 080-3895-0821. No opening time printed."
+        }
+      }
     }
   ]
 }
