@@ -19,6 +19,26 @@ async function checkContrast(locator, label) {
   assert(value>=4.5,`${label}: insufficient contrast ${value.toFixed(2)} ${JSON.stringify(c)}`);
   return {label,ratio:Number(value.toFixed(2))};
 }
+async function checkWhiskyMenu(page, label, width) {
+  const menu=page.locator('#japanese-whisky');
+  assert.equal(await menu.count(),1, `${label} single whisky section`);
+  assert.equal(await menu.locator('.premium-whisky-item').count(),3);
+  assert.deepEqual(await menu.locator('.premium-whisky-price').allTextContents(),['¥3,000','¥3,000','¥2,500']);
+  const names=await menu.locator('.premium-whisky-name').allTextContents();
+  assert.match(names[0],/Ⅶ The Chariot$/);
+  assert.match(names[1],/Ⅷ Strength$/);
+  assert.match(names[2],/Ⅸ The Hermit$/);
+  await menu.scrollIntoViewIfNeeded();
+  const fit=await menu.evaluate(el=>{
+    const rows=[...el.querySelectorAll('.premium-whisky-item')];
+    return {nonoverflow:rows.every(r=>r.scrollWidth<=r.clientWidth+1 && r.getBoundingClientRect().left>=0 && r.getBoundingClientRect().right<=innerWidth+1), rowCount:new Set(rows.map(e=>Math.round(e.getBoundingClientRect().top))).size};
+  });
+  assert.equal(fit.nonoverflow,true,`${label} whisky section overflow ${width}`);
+  assert.equal(fit.rowCount,width<=760?3:1,`${label} whisky grid stacking ${width}`);
+  const contrasts=[await checkContrast(menu.locator('.premium-whisky-name').first(),`${label} whisky name ${width}`), await checkContrast(menu.locator('.premium-whisky-description').first(),`${label} whisky description ${width}`), await checkContrast(menu.locator('.premium-whisky-price').first(),`${label} whisky price ${width}`)];
+  await menu.screenshot({path:`${out}/whisky-${label}-${width}.png`});
+  return contrasts;
+}
 (async()=>{
   const server=spawn('python',['-m','http.server','8765','--bind','127.0.0.1'],{stdio:'ignore'});
   let browser; const checks=[];
@@ -60,6 +80,7 @@ async function checkContrast(locator, label) {
         await Promise.all(document.getAnimations().filter(a=>a.effect.getTiming().iterations!==Infinity).map(a=>a.finished.catch(()=>{})));
       });
       await page.screenshot({path:`${out}/home-${width}.png`});
+      checks.push(...await checkWhiskyMenu(page,'jp',width));
       await page.goto(`${origin}/schedule.html`,{waitUntil:'networkidle'});
       assert.equal(await page.locator('h1').textContent(),'Schedule');
       const active=page.locator('.month-link.active');
@@ -84,6 +105,7 @@ async function checkContrast(locator, label) {
         const reservationHeading=page.locator('#reservation h2').first();
         if(await reservationHeading.count()) checks.push(await checkContrast(reservationHeading,`${lang} reservation heading ${width}`));
         assert(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),`${lang} overflow ${width}`);
+        checks.push(...await checkWhiskyMenu(page,lang,width));
       }
       await page.goto(`${origin}/artists/`,{waitUntil:'networkidle'});
       checks.push(await checkContrast(page.locator('.artists-kicker'),`artists kicker ${width}`));

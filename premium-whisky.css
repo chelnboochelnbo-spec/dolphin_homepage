@@ -1,0 +1,19 @@
+/* Scoped product menu: uses the existing monochrome page palette. */
+.premium-whisky { margin-block: 3rem 0; }
+.premium-whisky-title { font-size: clamp(1.35rem, 2.25vw, 1.75rem); margin: 0 0 .45rem; line-height: 1.3; }
+.premium-whisky-note { font-size: .95rem; margin: 0 0 1.5rem; line-height: 1.6; }
+.premium-whisky-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin: 0; padding: 0; list-style: none; }
+.premium-whisky-item {
+  display: flex; flex-direction: column; gap: .7rem; min-width: 0; padding: 1.25rem;
+  border: 1px solid currentColor;
+  border-color: color-mix(in srgb, currentColor 34%, transparent);
+  border-radius: .2rem; text-align: left;
+}
+.premium-whisky-name { font: inherit; font-size: 1.05rem; font-weight: 700; line-height: 1.35; overflow-wrap: anywhere; margin: 0; }
+.premium-whisky-description { font-size: .91rem; line-height: 1.65; overflow-wrap: anywhere; margin: 0; }
+.premium-whisky-price { font-size: 1.15rem; font-weight: 700; text-align: right; white-space: nowrap; margin: auto 0 0; padding-top: .4rem; }
+@media (max-width: 760px) {
+  .premium-whisky { margin-block-start: 2rem; }
+  .premium-whisky-grid { grid-template-columns: minmax(0, 1fr); }
+  .premium-whisky-item { padding: 1rem; }
+}
