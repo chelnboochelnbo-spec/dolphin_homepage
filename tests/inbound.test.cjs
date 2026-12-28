@@ -111,7 +111,14 @@ test('public preview without a published event stays Coming Soon, not a bar nigh
   const ops = structuredClone(operations);
   const day = '2027-01-29';
   ops.coming_soon = [day];
+  // A synthetic professional hold keeps this test independent of later booking confirmations.
+  ops.pro_coming_soon = ['2027-02-06'];
   assert.equal(operatingDay('2027-02-06', [], ops).state, 'coming-soon');
+  const feb6 = operatingDay('2027-02-06', data.events, operations);
+  assert.equal(feb6.state, 'event');
+  assert.deepEqual(feb6.events.map(({id, start, charge}) => ({id, start, charge})), [
+    {id: '2027-02-06_bessho-hashimoto-special-live-session', start: '20:00', charge: '予約 ¥5,000 / 当日 ¥5,500'},
+  ]);
   assert.equal(operatingDay(day, [], ops).state, 'coming-soon');
   assert.equal(operatingDay(day, [fixture({date:day})], ops).state, 'event');
   ops.overrides[day] = {state:'closed'};
