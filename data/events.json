@@ -12751,9 +12751,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270129_between-jazz-soul.png",
         "canva_design_id": null
       },
       "archive": {
