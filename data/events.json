@@ -12927,6 +12927,48 @@
         "instagram": "",
         "external_links": []
       }
+    },
+    {
+      "id": "2027-02-06_bessho-hashimoto-special-live-session",
+      "date": "2027-02-06",
+      "title": "別所和洋×橋本現輝 Special Live＆Session",
+      "event_type": "live_session",
+      "status": "published",
+      "open": null,
+      "start": "20:00",
+      "charge": "予約 ¥5,000 / 当日 ¥5,500",
+      "performers": [
+        {
+          "instrument": "Pf",
+          "name": "別所和洋"
+        },
+        {
+          "instrument": "Ba",
+          "name": "中山とも",
+          "artist_id": "tomo-nakayama"
+        },
+        {
+          "instrument": "Dr",
+          "name": "橋本現輝"
+        }
+      ],
+      "description": "",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
     }
   ]
 }
