@@ -17243,6 +17243,65 @@
           "observed_text": "SATURDAY JAM SESSION 2; SESSION HOSTS 櫻井祐二 Gt / 中山とも Ba; DATE 2027.03.20 SAT; START 20:00; 一般 ¥2,000 + 2 ORDER MINIMUM; 学生 ¥1,000 + 1 DRINK ORDER. No OPEN time printed."
         }
       }
+    },
+    {
+      "review_id": "visual-aria-20261228-2027-01-30_marusugi-quintet",
+      "kind": "visual_review",
+      "reviewer": "ARIA: visual inspection of CEO-supplied PNG, approved 2026-12-28 and verified exact bytes in repository/deployed asset",
+      "reviewed_at": "2026-12-28T13:50:08+09:00",
+      "pixels_inspected": true,
+      "transcription": "Jazz & Bar Dolphin; 丸杉俊彦 クインテット; 2027.01.30 SAT; Tp 丸杉俊彦 / Sax 黒田忍 / Pf Bert / Ba 岡本勝之 / Dr 永見拓也; OPEN 19:00 / START 20:00; Music Charge ¥2,500; 石川県金沢市片町2-13-11 ミリオンビル4F.",
+      "image_path": "assets/flyers/flyer_20270130_marusugi-quintet.png",
+      "image_sha256": "47b7d1b86d99afc66c15b5c548cb950630c7461a38740d749dd5085403899d23",
+      "covered_dates": [
+        "2027-01-30"
+      ],
+      "targets": {
+        "2027-01-30_marusugi-quintet": {
+          "facts": {
+            "id": "2027-01-30_marusugi-quintet",
+            "date": "2027-01-30",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥2,500",
+            "performers": [
+              {
+                "instrument": "Tp",
+                "name": "丸杉俊彦",
+                "artist_id": "artist-402bd272224"
+              },
+              {
+                "instrument": "Sax",
+                "name": "黒田忍",
+                "artist_id": "artist-2cf0f374e38"
+              },
+              {
+                "instrument": "Pf",
+                "name": "Bert"
+              },
+              {
+                "instrument": "Ba",
+                "name": "岡本勝之",
+                "artist_id": "artist-7c90e4eff72"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "丸杉俊彦クインテット",
+            "event_type": "live",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "7c5be815fb24b53f02b08e22a367eb1d1f6feba0986b1515de9f87b5e8b4c834",
+          "observed_text": "Jazz & Bar Dolphin; 丸杉俊彦 クインテット; 2027.01.30 SAT; Tp 丸杉俊彦 / Sax 黒田忍 / Pf Bert / Ba 岡本勝之 / Dr 永見拓也; OPEN 19:00 / START 20:00; Music Charge ¥2,500; 石川県金沢市片町2-13-11 ミリオンビル4F."
+        }
+      }
     }
   ]
 }
