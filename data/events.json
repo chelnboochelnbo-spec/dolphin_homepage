@@ -8572,6 +8572,41 @@
       }
     },
     {
+      "id": "2027-05-14_nagatake-kanou-duo-live-session",
+      "date": "2027-05-14",
+      "title": "永武幹子 × 加納奈実 デュオ Live&Session",
+      "event_type": "live_session",
+      "status": "published",
+      "open": null,
+      "start": "20:00",
+      "charge": "Charge ¥5,000",
+      "performers": [
+        {
+          "name": "永武幹子"
+        },
+        {
+          "name": "加納奈実"
+        }
+      ],
+      "description": "プロ企画。開場時刻などの詳細は後日お知らせします。",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
+    },
+    {
       "id": "2027-05-15_saturday-jam-session-2",
       "date": "2027-05-15",
       "title": "Saturday Jam Session 2",
