@@ -160,6 +160,10 @@
       "fingerprint": "09d7bdfba43410dbf16335f00a5e132b88e72596b3a69a7ddf6c20bd6655e85b",
       "lastmod": null
     },
+    "/events/2027-02-19_gakujam-vol-4/": {
+      "fingerprint": "243b26953754a0c01847158873e74560826fd1b4a75efecce99e5756f81aee97",
+      "lastmod": "2026-12-28"
+    },
     "/events/2027-02-20_saturday-jam-session-2/": {
       "fingerprint": "aef068f37f008f89230e859d8de5149ad55779a2a82eb646a34fdaa8285b093b",
       "lastmod": "2026-12-27"
@@ -219,6 +223,10 @@
     "/events/2027-03-18_monthly-voices-vocal-session/": {
       "fingerprint": "e86e1b57a7550d61be8e7bce0cfd8a3ae0a530a463bd18022ac5f2741e19136c",
       "lastmod": null
+    },
+    "/events/2027-03-19_gakujam-vol-5/": {
+      "fingerprint": "6b5dca4732c3de899360420e7e71df6211e43f3ad466a6002f212f06a7eb564b",
+      "lastmod": "2026-12-28"
     },
     "/events/2027-03-20_saturday-jam-session-2/": {
       "fingerprint": "db4e8517a07b7fc8d449b04938afc5d02860bdd6866c65e2c29bcc79926590d6",
@@ -284,6 +292,10 @@
       "fingerprint": "723ee0cce30e33a90643971b0025f4410616bd313c1c7812a72c0684d1218ce2",
       "lastmod": null
     },
+    "/events/2027-04-16_gakujam-vol-6/": {
+      "fingerprint": "1fed16f9d51413922d74bba7e8ff3c40db21835f43590e458f8d0811ad224f99",
+      "lastmod": "2026-12-28"
+    },
     "/events/2027-04-17_saturday-jam-session-2/": {
       "fingerprint": "a122d5d1414141851ab7b7b3f2653e34d517f07640f3fe941621c12b93490229",
       "lastmod": null
@@ -327,6 +339,10 @@
     "/events/2027-05-06_kiraku-jam/": {
       "fingerprint": "e511d7c273900ef8da9a190f41de04ae695974967331cbb4304b50ee65c17f0b",
       "lastmod": null
+    },
+    "/events/2027-05-07_gakujam-vol-7/": {
+      "fingerprint": "10f8dff999dbe06dd9486dd5ecc74d1c40a1fd301188e8975b14e84a41db2ed8",
+      "lastmod": "2026-12-28"
     },
     "/events/2027-05-11_j-pop-live-session/": {
       "fingerprint": "527e6968b5ca737e53f8d2cc66e18370c5d607f7389ce4bf1c7a79951cc2b5fb",
@@ -408,6 +424,10 @@
       "fingerprint": "1dd8c6d2bfa7e4d87ccc7ee4441dc6723dfde5ceff5b22fcb03ac75a2facfc0c",
       "lastmod": null
     },
+    "/events/2027-06-18_gakujam-vol-8/": {
+      "fingerprint": "c6828bb5c0b1cda2e40213ebcafac9f613f680483dacb647a1de50826ea21431",
+      "lastmod": "2026-12-28"
+    },
     "/events/2027-06-19_saturday-jam-session-2/": {
       "fingerprint": "f7d7490611e7ad98ed4bbee31a8e2621c3b052b94b2acb4d8952ca6eab0f6ec6",
       "lastmod": null
@@ -463,6 +483,10 @@
     "/events/2027-07-15_kiraku-jam/": {
       "fingerprint": "d7de89d1672ed0fa3f1a90777a236cb8aad8721fccc685e4293d7054e1fb4a05",
       "lastmod": null
+    },
+    "/events/2027-07-16_gakujam-vol-9/": {
+      "fingerprint": "1c32b02ec37e521580a4589cdf5f64da237dc90851d314bc685e94542478f993",
+      "lastmod": "2026-12-28"
     },
     "/events/2027-07-17_saturday-jam-session-2/": {
       "fingerprint": "1dac9acc1f83d868e473c8b6de4ce8816e8998d211662fe014bfcf2fd68d019f",
@@ -531,6 +555,10 @@
     "/events/2027-08-19_kiraku-jam/": {
       "fingerprint": "4fa66f725214087ac4cb150798d5828e9aa05a5664773f74aad38d1972b145e9",
       "lastmod": null
+    },
+    "/events/2027-08-20_gakujam-vol-10/": {
+      "fingerprint": "58cc3f1d26cc4efc651ae96c5ea5ac772546e3483800304f85d3a837f44fe8d6",
+      "lastmod": "2026-12-28"
     },
     "/events/2027-08-21_saturday-jam-session-2/": {
       "fingerprint": "6d17f8427702d371ca23f0fcdd0bb4bc5928577a6e28c7be9d69dc5293be6b7d",
@@ -604,6 +632,10 @@
       "fingerprint": "1507dac2365e5c6b14d747ce092d194d259bce73372cbb9e795759c0718f4deb",
       "lastmod": null
     },
+    "/events/2027-09-24_gakujam-vol-11/": {
+      "fingerprint": "38c4882eba08e192140bcd74f3e44e7746581da8c84a0e60f5d49c6349516a78",
+      "lastmod": "2026-12-28"
+    },
     "/events/2027-09-28_j-pop-live-session/": {
       "fingerprint": "0000ea35c2d553f1d581b9bb4389caafbd292f328d3552d8b9359fcbd0367cab",
       "lastmod": null
@@ -643,6 +675,10 @@
     "/events/2027-10-14_kiraku-jam/": {
       "fingerprint": "f6cdaaa7dabadd1a61fcbcdd264606a58069be0e4baa23c994dbb862ac7855c3",
       "lastmod": null
+    },
+    "/events/2027-10-15_gakujam-vol-12/": {
+      "fingerprint": "0bc958d0f00f1a5641cdb2593b58644fa0e8492197c6d9d2053e043b28e2bf76",
+      "lastmod": "2026-12-28"
     },
     "/events/2027-10-16_saturday-jam-session-2/": {
       "fingerprint": "182fbec12b57f43256bbe7b585a8dcad8311c936bbe86f47496a328bf8b34fa2",
@@ -699,6 +735,10 @@
     "/events/2027-11-11_kiraku-jam/": {
       "fingerprint": "3f57f771f698a3abd1562fe95d83167a898eacdd2f4e6fd7f3168dc6f4eff687",
       "lastmod": null
+    },
+    "/events/2027-11-12_gakujam-vol-13/": {
+      "fingerprint": "6f0ea91eea1b877bf66d21d24fb8fae826ad552330edbe2bc3e94c5572fbf9d9",
+      "lastmod": "2026-12-28"
     },
     "/events/2027-11-16_j-pop-live-session/": {
       "fingerprint": "d69383ca9923bfc93bd3337637ee390def206a8399b7c25bbadb64e0b2b2054f",
@@ -768,6 +808,10 @@
       "fingerprint": "65082d5dc6be004e49b8b105a0cf509244a8dc9911e09b8aa7180d6ae9eac6e6",
       "lastmod": null
     },
+    "/events/2027-12-17_gakujam-vol-14/": {
+      "fingerprint": "e895b3784dab71826b918cb22e6524fead791976646ab9a605537d5b85f20064",
+      "lastmod": "2026-12-28"
+    },
     "/events/2027-12-18_saturday-jam-session-2/": {
       "fingerprint": "21f3298c8aae7c996f417bb5b5937f32196f43ffc64e685185ac44804a204867",
       "lastmod": null
@@ -795,6 +839,18 @@
     "/events/2027-12-30_kiraku-jam/": {
       "fingerprint": "93aac413b5328bbbc2c824a68d500e4b045aee0a3b1617ece1cafbe583c06655",
       "lastmod": null
+    },
+    "/events/2028-01-07_gakujam-vol-15/": {
+      "fingerprint": "81337019c202ee00a478cafa01a3a7c04f5514aeaea1b61dd17383130b6b428c",
+      "lastmod": "2026-12-28"
+    },
+    "/events/2028-02-18_gakujam-vol-16/": {
+      "fingerprint": "daf2c0765fc02162af91d8ebf9263921a85b950583ac2cff60d823e7e3e3985e",
+      "lastmod": "2026-12-28"
+    },
+    "/events/2028-03-17_gakujam-vol-17/": {
+      "fingerprint": "7b820903a89fa16fedba087b75a360c0d0a758e4768ab99855d147323033cec4",
+      "lastmod": "2026-12-28"
     }
   },
   "initialized": true,
