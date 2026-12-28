@@ -12725,7 +12725,7 @@
       "performers": [
         {
           "instrument": "Pf",
-          "name": "西田楓",
+          "name": "Kaede Nishita",
           "artist_id": "artist-635027df27a"
         },
         {
@@ -12743,10 +12743,10 @@
           "artist_id": "artist-ee6e305e982"
         }
       ],
-      "description": "Neo Soul / R&B / Jazz｜西田楓 Band。ロバート・グラスパーやエリカ・バドゥに通じる、現代ジャズとR&B、ネオソウルのエッセンスを取り入れたライブ。4人でお届けします。",
+      "description": "Neo Soul / R&B / Jazz｜Kaede Nishita Band。ロバート・グラスパーやエリカ・バドゥに通じる、現代ジャズとR&B、ネオソウルのエッセンスを取り入れたライブ。4人でお届けします。",
       "display": {
         "subtitle": "Neo Soul / R&B / Jazz",
-        "intro": "西田楓 Band"
+        "intro": "Kaede Nishita Band"
       },
       "reservation_url": "index.html#reservation",
       "flyer": {
@@ -12804,9 +12804,9 @@
       "reservation_url": "index.html#reservation",
       "flyer": {
         "mode": "human",
-        "status": "missing",
+        "status": "ready",
         "source": null,
-        "github_path": "",
+        "github_path": "assets/flyers/flyer_20270130_marusugi-quintet.png",
         "canva_design_id": null
       },
       "archive": {
