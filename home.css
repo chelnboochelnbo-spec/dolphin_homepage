@@ -174,31 +174,3 @@
 
 .home-page #recruit .recruit-lead span { display: block; }
 .home-page #recruit .recruit-dm { text-transform: uppercase !important; }
-
-/* LESSON: independent homepage section, matching the RECRUIT editorial style. */
-.home-page #lesson { background: #fafafa; color: #171717; text-align: left; }
-.home-page #lesson .lesson-container { display: grid; grid-template-columns: minmax(0, 31%) minmax(0, 1fr); gap: 4%; }
-.home-page #lesson .lesson-header { min-width: 0; }
-.home-page #lesson .lesson-kicker { display: block; text-transform: uppercase !important; }
-.home-page #lesson .lesson-title-ja { display: block; font: 500 15px/1.6 var(--font-body); letter-spacing: .04em; margin-top: .45em; }
-.home-page #lesson .lesson-lead { margin: 1.6rem 0 0; font: 400 clamp(20px,2vw,24px)/1.65 var(--serif); letter-spacing: .02em; text-wrap: pretty; }
-.home-page #lesson .lesson-content { min-width: 0; font: 400 16px/1.9 var(--font-body); color: #242424; }
-.home-page #lesson .lesson-content p { margin: 0; }
-.home-page #lesson .lesson-content p + p { margin-top: .85em; }
-.home-page #lesson .lesson-block { border-top: 1px solid #d4d4d4; margin-top: 30px; padding-top: 23px; }
-.home-page #lesson h3 { color: #171717; font: 600 18px/1.6 var(--font-body); margin: 0 0 .8em; }
-.home-page #lesson .lesson-subjects { margin: 0; }
-.home-page #lesson .lesson-subjects > div { display: grid; grid-template-columns: minmax(0, 34%) minmax(0, 1fr); gap: .8rem; padding: 14px 0; border-bottom: 1px solid #ddd; }
-.home-page #lesson .lesson-subjects dt { color: #5c5c5c; font-weight: 500; overflow-wrap: anywhere; }
-.home-page #lesson .lesson-subjects dd { margin: 0; min-width: 0; overflow-wrap: anywhere; font-weight: 600; }
-.home-page #lesson .lesson-action { margin-top: 18px; box-sizing: border-box; min-height: 48px; padding: 10px 19px; display: inline-flex; align-items: center; justify-content: space-between; gap: 1rem; color: #fff; background: #171717; border: 1px solid #171717; text-decoration: none; font-size: 15px; font-weight: 500; max-width: 100%; }
-.home-page #lesson .lesson-action:hover { color: #fff; background: #3d3d3d; border-color: #3d3d3d; }
-@media (max-width: 800px) {
-    .home-page #lesson .lesson-container { display: block; }
-    .home-page #lesson .lesson-header { margin-bottom: 30px; }
-    .home-page #lesson .lesson-lead { margin-top: 1rem; }
-}
-@media (max-width: 480px) {
-    .home-page #lesson .lesson-content { font-size: 15px; }
-    .home-page #lesson .lesson-action { width: 100%; }
-}
