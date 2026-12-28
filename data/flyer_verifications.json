@@ -17302,6 +17302,63 @@
           "observed_text": "Jazz & Bar Dolphin; 丸杉俊彦 クインテット; 2027.01.30 SAT; Tp 丸杉俊彦 / Sax 黒田忍 / Pf Bert / Ba 岡本勝之 / Dr 永見拓也; OPEN 19:00 / START 20:00; Music Charge ¥2,500; 石川県金沢市片町2-13-11 ミリオンビル4F."
         }
       }
+    },
+    {
+      "review_id": "visual-aria-20261228-2027-01-29_neo-soul-jazz-night",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected revised poster; CEO formally approved 2026-12-28 14:05 JST",
+      "reviewed_at": "2026-12-28T14:05:15+09:00",
+      "pixels_inspected": true,
+      "transcription": "Between Jazz & Soul; Neo Soul / R&B / Jazz; Kaede Nishita Band; Pf Kaede Nishita / Ba 中谷大和 / Dr 永見拓也 / Vo Yukari Kawada; 2027.01.29 FRI; OPEN 19:00 / START 20:00; Music Charge ¥2,500; Jazz & Bar Dolphin; 石川県金沢市片町2-13-11 ミリオンビル4F。",
+      "image_path": "assets/flyers/flyer_20270129_between-jazz-soul.png",
+      "image_sha256": "4073cff378bdce663e967d1fda4a53ca40f6f7d7d0389cc1732ef4ad47ebaa79",
+      "covered_dates": [
+        "2027-01-29"
+      ],
+      "targets": {
+        "2027-01-29_neo-soul-jazz-night": {
+          "facts": {
+            "id": "2027-01-29_neo-soul-jazz-night",
+            "date": "2027-01-29",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "MC ¥2,500",
+            "performers": [
+              {
+                "instrument": "Pf",
+                "name": "Kaede Nishita",
+                "artist_id": "artist-635027df27a"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中谷大和"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              },
+              {
+                "instrument": "Vo",
+                "name": "Yukari Kawada",
+                "artist_id": "artist-ee6e305e982"
+              }
+            ],
+            "title": "Between Jazz & Soul",
+            "event_type": "live",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": {
+              "subtitle": "Neo Soul / R&B / Jazz",
+              "intro": "Kaede Nishita Band"
+            }
+          },
+          "fingerprint": "abd82e09fef16b9d4a6bd9b6c564ea301efa138cc467e22129cf7e8d9815cfc0",
+          "observed_text": "Between Jazz & Soul; Neo Soul / R&B / Jazz; Kaede Nishita Band; Pf Kaede Nishita / Ba 中谷大和 / Dr 永見拓也 / Vo Yukari Kawada; 2027.01.29 FRI; OPEN 19:00 / START 20:00; Music Charge ¥2,500; Jazz & Bar Dolphin; 石川県金沢市片町2-13-11 ミリオンビル4F。"
+        }
+      }
     }
   ]
 }
