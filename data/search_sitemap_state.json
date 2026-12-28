@@ -1,9 +1,5 @@
 {
   "events": {
-    "/events/2026-12-28_guitar-trio-live-session/": {
-      "fingerprint": "82abdd8a56f55009c2345bb18ad08a4558b56ef265a1454d9bd3c4cf878e672c",
-      "lastmod": null
-    },
     "/events/2026-12-29_yuka-konishi-chordless-trio/": {
       "fingerprint": "3aad512cdf484d786e592ec56f1caac0536ee8c39dc3e9a5fc30b62110dafba8",
       "lastmod": null
@@ -57,8 +53,8 @@
       "lastmod": null
     },
     "/events/2027-01-19_j-pop-live-session/": {
-      "fingerprint": "5b55d2597f4058e6b4b5e55288f5a4bae7535ead61a5e8fae7580666b8ad0b8e",
-      "lastmod": "2026-12-28"
+      "fingerprint": "13ce463fdae8d8145d4e643a7d3f3f9a16965f5390a1dc2c49d4968756e23e2a",
+      "lastmod": "2026-12-29"
     },
     "/events/2027-01-20_funk-live-session/": {
       "fingerprint": "bd8a7681a268ed0ba7c5c639049af1c5af6263a4388252cf64a698b9ae355559",
