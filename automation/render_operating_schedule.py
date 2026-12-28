@@ -117,6 +117,16 @@ def regular_closure(day: date, operations: dict) -> bool:
     return day == closure
 
 
+def closure_schedule_verified(day: date, operations: dict) -> bool:
+    if operations.get('closed_policy') != 'sunday_holiday_end':
+        return True
+    rule = operations['closure_rule']
+    if day < date.fromisoformat(rule['effective_from']):
+        return True
+    holidays = rule['holiday_calendar']
+    return date.fromisoformat(holidays['valid_from']) <= day <= date.fromisoformat(holidays['valid_through'])
+
+
 def operating_row(day: date, state: str, title: str, note: str = '', event_id: str = '') -> str:
     label = escape(title)
     if event_id:
@@ -178,6 +188,10 @@ def build_days(events: list[dict], operations: dict, today: date,
             if not rows:
                 if day.isoformat() in previews:
                     rows = [operating_row(day, 'coming-soon', previews[day.isoformat()])]
+                elif state not in {'open', 'bar'} and not closure_schedule_verified(day, operations):
+                    # A confirmed event can extend the list into an as-yet unverified holiday year.
+                    # Untitled dates in that year are unknown, not implied open or closed.
+                    rows = [operating_row(day, 'unknown', '営業日程未確定')]
                 elif state not in {'open', 'bar'} and regular_closure(day, operations):
                     rows = [operating_row(day, 'closed', '休業')]
                 else:
