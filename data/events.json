@@ -8582,9 +8582,11 @@
       "charge": "Charge ¥5,000",
       "performers": [
         {
+          "instrument": "Pf",
           "name": "永武幹子"
         },
         {
+          "instrument": "Sax",
           "name": "加納奈実"
         }
       ],
