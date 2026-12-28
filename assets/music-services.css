@@ -1,0 +1,46 @@
+/* Music services — isolated from all live, reservation and recruitment UI. */
+#music-services { text-align: left; }
+.home-page #music-services { background: #fafafa; color: #171717; }
+#music-services .music-services-inner { width: 100%; box-sizing: border-box; min-width: 0; }
+#music-services .music-services-header { margin-bottom: clamp(24px, 4vw, 42px); }
+#music-services .music-kicker { display: block; text-transform: uppercase !important; }
+#music-services .music-title-ja { display:block; font:500 15px/1.6 var(--font-body); letter-spacing:.04em; margin-top:.45em; }
+#music-services .music-services-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap: clamp(22px,4vw,44px); }
+#music-services .music-service { min-width:0; border-top:1px solid #b6b6b6; padding:24px 0; display:flex; flex-direction:column; }
+#music-services .music-service-featured { grid-column:1/-1; }
+#music-services h3 { font-family:inherit; line-height:1.5; font-size:clamp(20px,2vw,26px); font-weight:600; margin:0 0 16px; letter-spacing:normal; overflow-wrap:anywhere; }
+#music-services h4 { font-size:16px; line-height:1.6; font-weight:600; margin:14px 0 10px; }
+#music-services .service-label-ja { display:block; font-size:14px; font-weight:500; margin-top:3px; }
+#music-services p { margin:0 0 12px; line-height:1.8; overflow-wrap:anywhere; }
+#music-services .music-lesson-lead { font-size:clamp(19px,2vw,23px); line-height:1.6; }
+#music-services .music-lesson-grid { display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr); gap:clamp(22px,4vw,48px); align-items:start; }
+#music-services .music-lesson-subjects { margin:0; }
+#music-services .music-lesson-subjects > div { display:grid; grid-template-columns:minmax(0,38%) minmax(0,1fr); gap:12px; padding:12px 0; border-bottom:1px solid #b6b6b6; }
+#music-services .music-lesson-subjects dt, #music-services .music-lesson-subjects dd { margin:0; min-width:0; overflow-wrap:anywhere; }
+#music-services .music-lesson-subjects dd { font-weight:600; }
+#music-services .instructor-ja { display:block; font-size:.85em; font-weight:400; }
+#music-services .music-service-link { align-self:flex-start; display:inline-flex; align-items:center; gap:.7em; min-height:44px; margin-top:auto; padding:8px 0; color:inherit; text-underline-offset:.22em; font-size:14px; font-weight:600; box-sizing:border-box; }
+#music-services .music-enquiry { border-top:1px solid #b6b6b6; margin-top:16px; padding-top:30px; scroll-margin-top:90px; }
+#music-services .music-fields { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:18px; }
+#music-services .music-field { min-width:0; display:flex; flex-direction:column; gap:6px; }
+#music-services .music-field-wide { grid-column:1/-1; }
+#music-services .music-field label { font-size:15px; font-weight:600; }
+#music-services .music-field-tag { font-size:12px; font-weight:400; opacity:.85; margin-left:6px; }
+#music-services .music-field input,#music-services .music-field select,#music-services .music-field textarea { box-sizing:border-box; margin:0; width:100%; min-width:0; min-height:46px; border:1px solid #777; border-radius:0; font:inherit; padding:10px 12px; background:#fff; color:#171717; }
+.inbound-page #music-services .music-field input,.inbound-page #music-services .music-field select,.inbound-page #music-services .music-field textarea { background:#171717;color:#fff;border-color:#aaa; }
+#music-services .music-field textarea { resize:vertical; min-height:120px; }
+#music-services .music-form-note { margin:20px 0 10px; font-size:14px; }
+#music-services .music-enquiry-actions { display:flex; gap:16px; align-items:center; flex-wrap:wrap; }
+#music-services .music-primary { border:1px solid #171717; border-radius:0; background:#171717;color:#fff; font-family:inherit; line-height:1.6; font-size:15px; font-weight:600; min-height:48px;padding:10px 16px; cursor:pointer; max-width:100%; }
+.inbound-page #music-services .music-primary { background:#f2f2f2;color:#171717;border-color:#f2f2f2; }
+#music-services .music-direct-email { color:inherit; overflow-wrap:anywhere; font-size:14px; }
+#music-services .music-form-status { margin-top:10px; }
+#music-services :focus-visible { outline:2px solid currentColor; outline-offset:3px; }
+@media (max-width:760px) {
+ #music-services .music-services-grid,#music-services .music-lesson-grid,#music-services .music-fields { grid-template-columns:minmax(0,1fr); }
+ #music-services .music-field-wide,#music-services .music-service-featured { grid-column:auto; }
+}
+@media (max-width:480px) {
+ #music-services .music-primary { width:100%; }
+ #music-services .music-enquiry-actions { flex-direction:column; align-items:stretch; }
+}
