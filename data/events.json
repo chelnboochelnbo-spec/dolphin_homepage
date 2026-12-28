@@ -12863,6 +12863,70 @@
         "instagram": "",
         "external_links": []
       }
+    },
+    {
+      "id": "2027-03-26_david-bryant-2days",
+      "date": "2027-03-26",
+      "title": "David Bryant 2DAYS",
+      "event_type": "live",
+      "status": "published",
+      "open": null,
+      "start": "20:00",
+      "charge": "Charge ¥5,000",
+      "performers": [
+        {
+          "name": "David Bryant"
+        }
+      ],
+      "description": "David Bryant 2DAYSの初日。プロ企画。共演者・開場時刻などの詳細は後日お知らせします。",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
+    },
+    {
+      "id": "2027-03-27_david-bryant-2days",
+      "date": "2027-03-27",
+      "title": "David Bryant 2DAYS",
+      "event_type": "live",
+      "status": "published",
+      "open": null,
+      "start": "20:00",
+      "charge": "Charge ¥5,000",
+      "performers": [
+        {
+          "name": "David Bryant"
+        }
+      ],
+      "description": "David Bryant 2DAYSの2日目。プロ企画。共演者・開場時刻などの詳細は後日お知らせします。",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
     }
   ]
 }
