@@ -93,6 +93,21 @@ class OperatingScheduleTests(unittest.TestCase):
         self.assertEqual(first.count('data-month="2026-12"'), 1)
         self.assertEqual(first.count('data-month="2027-12"'), 1)
 
+    def test_confirmed_future_event_outside_verified_holidays(self):
+        ops = copy.deepcopy(OPS)
+        ops['closed_policy'] = 'sunday_holiday_end'
+        ops['closure_rule'] = {'effective_from': '2026-10-08',
+                               'holiday_calendar': {'source': 'fixture', 'valid_from': '2026-01-01',
+                                                    'valid_through': '2027-12-31', 'dates': []}}
+        ops['overrides']['2028-01-01'] = {'state': 'closed'}
+        days = dict(build_days([event('2028-01-07')], ops, date(2027, 12, 31), card)['2028-01'])
+        self.assertIn('Test Live', days[date(2028, 1, 7)])
+        self.assertIn('休業', days[date(2028, 1, 1)])
+        self.assertIn('営業日程未確定', days[date(2028, 1, 2)])
+        self.assertIn('data-operating-state="unknown"', days[date(2028, 1, 2)])
+        self.assertNotIn('通常営業', days[date(2028, 1, 2)])
+        self.assertNotIn('休業', days[date(2028, 1, 2)])
+
     def test_future_closure_extends_visible_window(self):
         ops = copy.deepcopy(OPS)
         ops['overrides']['2027-01-04'] = {'state': 'closed'}
