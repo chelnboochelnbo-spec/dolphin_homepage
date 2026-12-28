@@ -111,8 +111,9 @@ test('public preview without a published event stays Coming Soon, not a bar nigh
   const ops = structuredClone(operations);
   const day = '2027-01-29';
   ops.coming_soon = [day];
-  // The Feb 6 professional hold is now a confirmed event; exercise a remaining hold.
-  assert.equal(operatingDay('2027-05-14', [], ops).state, 'coming-soon');
+  // A synthetic professional hold keeps this test independent of later booking confirmations.
+  ops.pro_coming_soon = ['2027-02-06'];
+  assert.equal(operatingDay('2027-02-06', [], ops).state, 'coming-soon');
   const feb6 = operatingDay('2027-02-06', data.events, operations);
   assert.equal(feb6.state, 'event');
   assert.deepEqual(feb6.events.map(({id, start, charge}) => ({id, start, charge})), [
