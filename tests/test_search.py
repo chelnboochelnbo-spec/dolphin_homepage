@@ -77,7 +77,9 @@ class SearchDiscoveryTests(unittest.TestCase):
             self.assertIn('data-date="2027-01-01" data-state="closed"', en)
             self.assertNotIn("Never show", en)
             self.assertIn("2026-12-27", static_week(pub, ops, today, root))
-            self.assertEqual(operating_snapshot(date(2027, 2, 6), [], ops, root), ("coming-soon", []))
+            # A synthetic professional hold keeps this test independent of confirmed show dates.
+            pending_ops = dict(ops, pro_coming_soon=["2027-02-06"])
+            self.assertEqual(operating_snapshot(date(2027, 2, 6), [], pending_ops, root), ("coming-soon", []))
             self.assertEqual(operating_snapshot(date(2027, 1, 1), [], ops, root), ("closed", []))
             html = (ROOT / "index.html").read_text(encoding="utf-8")
             html = static_tonight(html, pub, ops, today, root)
