@@ -17359,6 +17359,55 @@
           "observed_text": "Between Jazz & Soul; Neo Soul / R&B / Jazz; Kaede Nishita Band; Pf Kaede Nishita / Ba 中谷大和 / Dr 永見拓也 / Vo Yukari Kawada; 2027.01.29 FRI; OPEN 19:00 / START 20:00; Music Charge ¥2,500; Jazz & Bar Dolphin; 石川県金沢市片町2-13-11 ミリオンビル4F。"
         }
       }
+    },
+    {
+      "review_id": "visual-aria-20261229-2027-01-19_j-pop-live-session-sugiseno",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected exact approved PNG pixels and verified SHA-256; CEO formal adoption 2026-12-29 01:54 JST",
+      "reviewed_at": "2026-12-29T01:56:00+09:00",
+      "pixels_inspected": true,
+      "transcription": "WEEKLY SESSIONS; TUESDAY POP SONG LIVE & SESSION; J-POP / CITY POP / WORLD POP; Jazz & Bar Dolphin; 2027.01.19 TUE; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 ORDER MINIMUM; STUDENT ¥1,000 + 1 DRINK ORDER; HOST BA 中山とも / DR 永見拓也 / VO すぎせの.",
+      "image_path": "assets/flyers/flyer_20270119_pop-song-live-session-sugiseno.png",
+      "image_sha256": "8d9ac1ddd14e80c3b14f0ac46cc2552b09d80d5a5f54bfa72ad57d9ba9731893",
+      "covered_dates": [
+        "2027-01-19"
+      ],
+      "targets": {
+        "2027-01-19_j-pop-live-session": {
+          "facts": {
+            "id": "2027-01-19_j-pop-live-session",
+            "date": "2027-01-19",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥2,000 2 Order Minimum / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              },
+              {
+                "instrument": "Vo",
+                "name": "すぎせの"
+              }
+            ],
+            "title": "POP SONG LIVE & SESSION",
+            "event_type": "live_session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "bd8a1061c1382071ef373da2ffbf20f7f2474939c6e576de46b892c1bd8e2950",
+          "observed_text": "WEEKLY SESSIONS; TUESDAY POP SONG LIVE & SESSION; J-POP / CITY POP / WORLD POP; Jazz & Bar Dolphin; 2027.01.19 TUE; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 ORDER MINIMUM; STUDENT ¥1,000 + 1 DRINK ORDER; HOST BA 中山とも / DR 永見拓也 / VO すぎせの."
+        }
+      }
     }
   ]
 }
