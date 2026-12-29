@@ -14,7 +14,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
-from event_utils import current_jst_date, event_end_date
+from event_utils import current_jst_date, event_end_date, performer_display_name
 from publication_guard import event_publishable
 from render_operating_schedule import preview_labels, regular_closure, validate_operations
 
@@ -152,7 +152,7 @@ def static_event_list(events, operations, today, root):
         start = event["date"]
         period = start if not event.get("end_date") or event["end_date"] == start else f'{start} – {event["end_date"]}'
         times = " / ".join(x for x in (f'Doors {event["open"]}' if event.get("open") else "", f'Starts {event["start"]}' if event.get("start") else "") if x)
-        names = " / ".join(" ".join(filter(None, (p.get("instrument"), p.get("name")))) for p in event.get("performers") or [])
+        names = " / ".join(" ".join(filter(None, (p.get("instrument"), performer_display_name(p)))) for p in event.get("performers") or [])
         performers_html = '<p class="small">' + escape(names) + '</p>' if names else ""
         cards.append(f'<article class="card"><h3><a href="{escape(event_route(event), quote=True)}">{escape(event["title"])}</a></h3>'
                      f'<p class="small">{escape(period)}{escape(" · " + times + " JST") if times else ""}</p>'

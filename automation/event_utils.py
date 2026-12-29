@@ -1,5 +1,9 @@
 from __future__ import annotations
 
+import json
+import unicodedata
+from functools import lru_cache
+from pathlib import Path
 from datetime import date, datetime
 from zoneinfo import ZoneInfo
 
@@ -59,3 +63,45 @@ def event_is_past(event: dict, today: date | None = None) -> bool:
 
 def event_is_upcoming_or_current(event: dict, today: date | None = None) -> bool:
     return not event_is_past(event, today=today)
+
+
+def _display_key(value: str) -> str:
+    return "".join(unicodedata.normalize("NFKC", value or "").casefold().split())
+
+
+@lru_cache(maxsize=1)
+def _approved_performer_display_names() -> tuple[dict, dict]:
+    # A display-name override is separate from immutable historical event facts.
+    source = Path(__file__).resolve().parents[1] / "data" / "artists.json"
+    by_id, by_name = {}, {}
+    if source.exists():
+        for artist in json.loads(source.read_text(encoding="utf-8-sig")).get("artists", []):
+            display = artist.get("event_display_name")
+            if not display:
+                continue
+            identity = (artist["id"], display)
+            by_id[artist["id"]] = identity
+            for name in [artist["artist_name"], artist.get("artist_name_en", ""), *artist.get("event_name_aliases", [])]:
+                key = _display_key(name)
+                if not key:
+                    continue
+                if key in by_name and by_name[key] != identity:
+                    raise ValueError("Ambiguous approved display name: " + name)
+                by_name[key] = identity
+    return by_id, by_name
+
+
+def _performer_display_identity(performer: dict) -> tuple:
+    by_id, by_name = _approved_performer_display_names()
+    artist_id = performer.get("artist_id")
+    if artist_id:
+        return by_id.get(artist_id, (artist_id, performer.get("name") or ""))
+    return by_name.get(_display_key(performer.get("name") or ""), (None, performer.get("name") or ""))
+
+
+def performer_display_name(performer: dict) -> str:
+    return _performer_display_identity(performer)[1]
+
+
+def performer_public_artist_id(performer: dict) -> str | None:
+    return _performer_display_identity(performer)[0]

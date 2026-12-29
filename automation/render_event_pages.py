@@ -8,7 +8,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
-from event_utils import event_end_date, event_is_past, event_type_label
+from event_utils import event_end_date, event_is_past, event_type_label, performer_display_name, performer_public_artist_id
 from publication_guard import event_publishable, public_cancellation_notice, verified_flyer_path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,7 +39,7 @@ def event_url(event: dict) -> str:
 
 
 def performer_name(performer: dict) -> str:
-    return " ".join(filter(None, [performer.get("instrument"), performer.get("name")])).strip()
+    return " ".join(filter(None, [performer.get("instrument"), performer_display_name(performer)])).strip()
 
 
 def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
@@ -91,8 +91,8 @@ def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
         payload["image"] = [f"{BASE_URL}{flyer}"]
     performers = []
     for performer in event.get("performers") or []:
-        item = {"@type": "Person", "name": performer.get("name") or performer_name(performer)}
-        artist_id = performer.get("artist_id")
+        item = {"@type": "Person", "name": performer_display_name(performer) or performer_name(performer)}
+        artist_id = performer_public_artist_id(performer)
         if artist_id and artist_id in artists_by_id:
             item["url"] = f"{BASE_URL}/artists/{artist_id}/"
         performers.append(item)
@@ -194,7 +194,7 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
     performers = []
     for performer in event.get("performers") or []:
         label = performer_name(performer)
-        artist_id = performer.get("artist_id")
+        artist_id = performer_public_artist_id(performer)
         if artist_id and artist_id in artists_by_id:
             performers.append(f'<li><a href="/artists/{escape(artist_id, quote=True)}/">{escape(label)}</a></li>')
         else:

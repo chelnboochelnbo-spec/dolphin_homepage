@@ -6,7 +6,7 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
-from event_utils import event_is_past, event_type_label, normalize_event_type
+from event_utils import event_is_past, event_type_label, normalize_event_type, performer_display_name
 from publication_guard import event_publishable, verified_flyer_path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -37,7 +37,7 @@ def event_flyer_path(event: dict) -> str:
 def performer_labels(event: dict) -> list[str]:
     labels = []
     for performer in event.get("performers") or []:
-        label = " ".join(filter(None, [performer.get("instrument"), performer.get("name")])).strip()
+        label = " ".join(filter(None, [performer.get("instrument"), performer_display_name(performer)])).strip()
         if label:
             labels.append(label)
     return labels
