@@ -40,6 +40,8 @@ class ArtistDisplayNameTests(unittest.TestCase):
         event = next(e for e in events if e["id"] == "2027-01-10_marty-holoubek-shota-watanabe-47-prefecture-tour")
         # Link through artist display identity without mutating the reviewed event facts.
         self.assertEqual(event["performers"][1], {"name": "渡辺翔太"})
+        from publication_guard import verified_flyer_path
+        self.assertTrue(verified_flyer_path(event, ROOT).endswith("flyer_20270110_watanabe-holoubek-new-year-special.jpg"))
         self.assertEqual([performer_public_artist_id(p) for p in event["performers"]],
                          ["artist-appearance-20270110-27", "artist-appearance-20270110-28"])
         self.assertEqual([performer_display_name(p) for p in event["performers"]],
