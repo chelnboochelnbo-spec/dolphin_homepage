@@ -17408,6 +17408,154 @@
           "observed_text": "WEEKLY SESSIONS; TUESDAY POP SONG LIVE & SESSION; J-POP / CITY POP / WORLD POP; Jazz & Bar Dolphin; 2027.01.19 TUE; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 ORDER MINIMUM; STUDENT ¥1,000 + 1 DRINK ORDER; HOST BA 中山とも / DR 永見拓也 / VO すぎせの."
         }
       }
+    },
+    {
+      "review_id": "visual-aria-20261229-dr-2027-01-07_open-groove-night-jam-session",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected original and corrected image pixels in image editor output; checked date/time/charge/host names against canonical event",
+      "reviewed_at": "2026-12-29T17:03:00+09:00",
+      "pixels_inspected": true,
+      "transcription": "THURSDAY JAZZ VOCAL SESSION; 2027.01.07 THU; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 ORDER MINIMUM; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT masahide haneda / BA tomo nakayama / DR 永見拓也",
+      "image_path": "assets/flyers/flyer_20270107_jazz-vocal-session-dr-20261229.png",
+      "image_sha256": "1bcf1bfb907bb0c5a161fb17116bfa7e6405c27ea2dd1e8ec422a649ae9cee55",
+      "covered_dates": [
+        "2027-01-07"
+      ],
+      "targets": {
+        "2027-01-07_open-groove-night-jam-session": {
+          "facts": {
+            "id": "2027-01-07_open-groove-night-jam-session",
+            "date": "2027-01-07",
+            "end_date": null,
+            "open": "19:00",
+            "start": "20:00",
+            "charge": "Charge ¥2,000 2 Order Minimum / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "gt",
+                "name": "masahide haneda",
+                "artist_id": "masahide-haneda"
+              },
+              {
+                "instrument": "ba",
+                "name": "tomo nakayama",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "JAZZ VOCAL SESSION",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "9555b83d273307ab450e98c38aa74a5ce5110b5b8dd1939bd44a92d345c85993",
+          "observed_text": "THURSDAY JAZZ VOCAL SESSION; 2027.01.07 THU; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 ORDER MINIMUM; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT masahide haneda / BA tomo nakayama / DR 永見拓也"
+        }
+      }
+    },
+    {
+      "review_id": "visual-aria-20261229-dr-2027-01-14_kiraku-jam",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected original and corrected image pixels in image editor output; checked date/time/charge/host names against canonical event",
+      "reviewed_at": "2026-12-29T17:03:00+09:00",
+      "pixels_inspected": true,
+      "transcription": "THURSDAY JAZZ VOCAL SESSION; 2027.01.14 THU; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 ORDER MINIMUM; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT 櫻井祐二 / BA 中山とも / DR 永見拓也",
+      "image_path": "assets/flyers/flyer_20270114_jazz-vocal-session-dr-20261229.png",
+      "image_sha256": "ef41a89132be7bbb7cdecb0cb95eba0465bbe965a8ef5b8093dcebe3bda27f37",
+      "covered_dates": [
+        "2027-01-14"
+      ],
+      "targets": {
+        "2027-01-14_kiraku-jam": {
+          "facts": {
+            "id": "2027-01-14_kiraku-jam",
+            "date": "2027-01-14",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,000 2 Order Minimum / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "櫻井祐二"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "JAZZ VOCAL SESSION",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "247774f924faa6ebaeb87fb315d6980656056be1d942382c5f0238170302c7c7",
+          "observed_text": "THURSDAY JAZZ VOCAL SESSION; 2027.01.14 THU; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 ORDER MINIMUM; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT 櫻井祐二 / BA 中山とも / DR 永見拓也"
+        }
+      }
+    },
+    {
+      "review_id": "visual-aria-20261229-dr-2027-01-28_kiraku-jam",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected original and corrected image pixels in image editor output; checked date/time/charge/host names against canonical event",
+      "reviewed_at": "2026-12-29T17:03:00+09:00",
+      "pixels_inspected": true,
+      "transcription": "THURSDAY JAZZ VOCAL SESSION; 2027.01.28 THU; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 ORDER MINIMUM; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT 櫻井祐二 / BA 中山とも / DR 永見拓也",
+      "image_path": "assets/flyers/flyer_20270128_jazz-vocal-session-dr-20261229.png",
+      "image_sha256": "ba13fae325a58b774f6551d603edce4f42a66a25bf8ffc2150037098e85980e0",
+      "covered_dates": [
+        "2027-01-28"
+      ],
+      "targets": {
+        "2027-01-28_kiraku-jam": {
+          "facts": {
+            "id": "2027-01-28_kiraku-jam",
+            "date": "2027-01-28",
+            "end_date": null,
+            "open": null,
+            "start": "20:00",
+            "charge": "Charge ¥2,000 2 Order Minimum / 学生 ¥1,000 1Drink Order",
+            "performers": [
+              {
+                "instrument": "Gt",
+                "name": "櫻井祐二"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "永見拓也",
+                "artist_id": "takuya-nagami"
+              }
+            ],
+            "title": "JAZZ VOCAL SESSION",
+            "event_type": "session",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "b08bfde0c7fe213ba03b9a7d3844010e5e82ab2d552c5bbd42d3b0bc38360643",
+          "observed_text": "THURSDAY JAZZ VOCAL SESSION; 2027.01.28 THU; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 ORDER MINIMUM; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT 櫻井祐二 / BA 中山とも / DR 永見拓也"
+        }
+      }
     }
   ]
 }
