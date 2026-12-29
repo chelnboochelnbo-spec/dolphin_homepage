@@ -17556,6 +17556,62 @@
           "observed_text": "THURSDAY JAZZ VOCAL SESSION; 2027.01.28 THU; OPEN 19:00 / START 20:00; CHARGE ¥2,000 + 2 ORDER MINIMUM; STUDENT ¥1,000 + 1 DRINK ORDER; HOST GT 櫻井祐二 / BA 中山とも / DR 永見拓也"
         }
       }
+    },
+    {
+      "review_id": "visual-aria-20261229-odd-pulse-2030",
+      "kind": "visual_review",
+      "reviewer": "ARIA: inspected the original and corrected image pixels; verified date, time, charge and musician names against canonical event",
+      "reviewed_at": "2026-12-29T22:03:00+09:00",
+      "pixels_inspected": true,
+      "transcription": "Odd Pulse Lab; The Year-End Odd Meter Bash; 2026.12.30 WED; @Jazz&BarDolphin; open 19:30 start 20:30 / charge ¥3000; Kunihiro Hamanisi (sax), Hiroshi Kaya (gt), Ibuki Iwamura (pf), Tomo Nakayama (ba), Kent Nakajima (dr).",
+      "image_path": "assets/flyers/flyer_20261230_odd-pulse-lab-2030.png",
+      "image_sha256": "d86704fc382db372e38559f357b44373c737a62609f4dfcd16a2380d4290cf95",
+      "covered_dates": [
+        "2026-12-30"
+      ],
+      "targets": {
+        "2026-12-30_futaki-band": {
+          "facts": {
+            "id": "2026-12-30_futaki-band",
+            "date": "2026-12-30",
+            "end_date": null,
+            "open": "19:30",
+            "start": "20:30",
+            "charge": "Charge ¥3,000",
+            "performers": [
+              {
+                "instrument": "Sax",
+                "name": "濱西公博"
+              },
+              {
+                "instrument": "Pf",
+                "name": "岩村入吹"
+              },
+              {
+                "instrument": "Gt",
+                "name": "彼谷宏"
+              },
+              {
+                "instrument": "Ba",
+                "name": "中山とも",
+                "artist_id": "tomo-nakayama"
+              },
+              {
+                "instrument": "Dr",
+                "name": "ナカジマケント"
+              }
+            ],
+            "title": "Odd Pulse Lab",
+            "event_type": "live",
+            "status": "published",
+            "cancelled": null,
+            "cancellation": null,
+            "display": null
+          },
+          "fingerprint": "361d2d2f77f79e5743053e0f104c9d8557bb27602959159282b154793b63b983",
+          "observed_text": "2026.12.30 WED; open 19:30 start 20:30 / charge ¥3000; same 5 performers as original."
+        }
+      }
     }
   ]
 }
