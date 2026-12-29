@@ -7,7 +7,7 @@ from pathlib import Path
 from html import escape
 from urllib.parse import quote
 
-from event_utils import current_jst_date, event_end_date, event_is_past, event_type_label, normalize_event_type
+from event_utils import current_jst_date, event_end_date, event_is_past, event_type_label, normalize_event_type, performer_display_name, performer_public_artist_id
 from publication_guard import event_publishable, verified_flyer_path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -47,12 +47,12 @@ def load_events() -> list[dict]:
 def performer_html(event: dict) -> str:
     parts = []
     for performer in event.get("performers") or []:
-        name = performer.get("name") or ""
+        name = performer_display_name(performer)
         instrument = performer.get("instrument") or ""
         if not name:
             continue
         label = escape(f"{instrument} {name}".strip())
-        artist_id = performer.get("artist_id")
+        artist_id = performer_public_artist_id(performer)
         if artist_id:
             parts.append(f'<a class="performer-link" href="/artists/{escape(artist_id, quote=True)}/">{label}</a>')
         else:

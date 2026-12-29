@@ -1612,8 +1612,8 @@
     },
     {
       "id": "artist-635027df27a",
-      "artist_name": "西田楓",
-      "artist_name_en": "Kaede Nishita",
+      "artist_name": "Kaede Nishita",
+      "artist_name_en": "",
       "instrument": "Piano",
       "photo": "",
       "profile": "ピアニスト。加賀依緑園の演奏会でジャズの楽曲を演奏。DOLPHINではSaturday Jam Session 1に出演。",
@@ -1626,6 +1626,10 @@
           "event_title": "Saturday Jam Session 1",
           "event_url": "/events/2026-08-01_legacy-a13adc2927/"
         }
+      ],
+      "event_display_name": "Kaede Nishita",
+      "event_name_aliases": [
+        "西田楓"
       ]
     },
     {
