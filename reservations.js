@@ -98,7 +98,22 @@
         if (discoverySources.has(fields.discovery)) body += `\n\n${english ? 'How I heard about Dolphin' : 'Dolphinを知ったきっかけ'}: ${fields.discovery}`;
         return `mailto:bardolphinsince2016@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     }
-    const api = { todayJST, upcoming, chargeEN, drinkConditionsEN, dateEN, addDays, isRegularClosure, operatingDay, nextSevenDays, reservationURL, webFormURL, emailURL };
+    function displayKey(value) { return String(value || '').normalize('NFKC').toLowerCase().replace(/\s+/g,''); }
+    function publicPerformerName(performer, artists = []) {
+        const overrides = artists.filter(a => a.event_display_name);
+        const artist = performer.artist_id ? overrides.find(a => a.id === performer.artist_id)
+            : overrides.find(a => [a.artist_name, a.artist_name_en, ...(a.event_name_aliases || [])].filter(Boolean).some(n => displayKey(n) === displayKey(performer.name)));
+        return artist?.event_display_name || performer.name || '';
+    }
+    function publicTitle(event, artists = []) {
+        let title = event.title || '';
+        for (const performer of event.performers || []) {
+            const old = performer.name || '', label = publicPerformerName(performer, artists);
+            if (old && label && old !== label) title = title.split(old).join(label);
+        }
+        return title;
+    }
+    const api = { todayJST, upcoming, chargeEN, drinkConditionsEN, dateEN, addDays, isRegularClosure, operatingDay, nextSevenDays, reservationURL, webFormURL, emailURL, publicPerformerName, publicTitle };
     if (typeof module !== 'undefined') module.exports = api;
     root.DolphinReservations = api;
     if (typeof document === 'undefined') return;
@@ -115,7 +130,7 @@
         const week = document.getElementById('englishWeek');
         const reservationFrame = document.getElementById('reservationFrame');
         const openForm = document.getElementById('openReservationForm');
-        let events = [], operations = null, loadedDay = '', loading = false;
+        let events = [], artistDisplayNames = [], operations = null, loadedDay = '', loading = false;
         const say = message => { if (status) status.textContent = message; };
         function node(tag, text, className = '') {
             const element = document.createElement(tag);
@@ -165,7 +180,7 @@
             for (const e of events) {
                 if (month?.value && months[Number(e.date.slice(5,7))-1] !== month.value) continue;
                 const subtitle = e.display?.subtitle ? ` — ${e.display.subtitle}` : '';
-                const option = new Option(`${english ? dateEN(e.date) : e.date} — ${e.title}${subtitle}`, e.id);
+                const option = new Option(`${english ? dateEN(e.date) : e.date} — ${publicTitle(e, artistDisplayNames)}${subtitle}`, e.id);
                 option.dataset.date = e.date;
                 select.add(option);
             }
@@ -183,12 +198,12 @@
         }
         function appendEvent(card, event, showDate) {
             card.append(node('p', typeLabels[event.event_type] || 'Event', 'night-type'));
-            card.append(node('h3', event.title + (event.display?.subtitle ? ` — ${event.display.subtitle}` : '')));
+            card.append(node('h3', publicTitle(event, artistDisplayNames) + (event.display?.subtitle ? ` — ${event.display.subtitle}` : '')));
             if (showDate) card.append(node('p', `${dateEN(event.date)}${event.end_date && event.end_date !== event.date ? ` – ${dateEN(event.end_date)}` : ''}`, 'small'));
             card.append(node('p', `${event.open ? `Doors ${event.open}` : 'Doors to be confirmed'} / ${event.start ? `Starts ${event.start}` : 'Start time to be confirmed'} (JST)`, 'small'));
             card.append(node('p', chargeEN(event.charge), 'event-charge'));
             card.append(node('p', drinkConditionsEN(event.charge), 'small'));
-            if (showDate) card.append(node('p', (event.performers || []).map(p => [p.instrument, p.name].filter(Boolean).join(' ')).join(' / '), 'small'));
+            if (showDate) card.append(node('p', (event.performers || []).map(p => [p.instrument, publicPerformerName(p, artistDisplayNames)].filter(Boolean).join(' ')).join(' / '), 'small'));
             const reserve = node('a', 'Request a reservation', 'btn'); reserve.href = reservationURL(event.id, true);
             const details = node('a', 'Event details', 'btn'); details.href = `/events/${encodeURIComponent(event.id)}/`;
             const actions = node('div', '', 'cta-row'); actions.append(details, reserve);
@@ -252,9 +267,11 @@
             const results = await Promise.allSettled([
                 readJSON('/data/events.json'),
                 english ? readJSON('/data/operations.json') : Promise.resolve(null),
-                readJSON('/data/publication_tombstones.json')
+                readJSON('/data/publication_tombstones.json'),
+                readJSON('/data/artists.json')
             ]);
             operations = results[1].status === 'fulfilled' ? results[1].value : null;
+            artistDisplayNames = results[3]?.status === 'fulfilled' && Array.isArray(results[3].value.artists) ? results[3].value.artists : [];
             try {
                 if (results[0].status !== 'fulfilled' || !Array.isArray(results[0].value.events)) throw new Error('Invalid events');
                 if (results[2].status !== 'fulfilled' || !Array.isArray(results[2].value.events)) throw new Error('Cancellation guard unavailable');

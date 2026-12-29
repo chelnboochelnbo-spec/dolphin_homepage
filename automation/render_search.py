@@ -14,7 +14,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
-from event_utils import current_jst_date, event_end_date, performer_display_name
+from event_utils import current_jst_date, event_end_date, performer_display_name, event_public_title
 from publication_guard import event_publishable
 from render_operating_schedule import preview_labels, regular_closure, validate_operations
 
@@ -154,7 +154,7 @@ def static_event_list(events, operations, today, root):
         times = " / ".join(x for x in (f'Doors {event["open"]}' if event.get("open") else "", f'Starts {event["start"]}' if event.get("start") else "") if x)
         names = " / ".join(" ".join(filter(None, (p.get("instrument"), performer_display_name(p)))) for p in event.get("performers") or [])
         performers_html = '<p class="small">' + escape(names) + '</p>' if names else ""
-        cards.append(f'<article class="card"><h3><a href="{escape(event_route(event), quote=True)}">{escape(event["title"])}</a></h3>'
+        cards.append(f'<article class="card"><h3><a href="{escape(event_route(event), quote=True)}">{escape(event_public_title(event))}</a></h3>'
                      f'<p class="small">{escape(period)}{escape(" · " + times + " JST") if times else ""}</p>'
                      f'<p class="event-charge">{escape(charge_english(event.get("charge")))}</p>'
                      f'<p class="small">Check admission and any order or drink minimum for each event.</p>'
@@ -192,7 +192,7 @@ def details_link(event, root):
 
 
 def event_snapshot(event, root, english=False):
-    title = escape(event["title"])
+    title = escape(event_public_title(event))
     if (event.get("display") or {}).get("subtitle"):
         title += " — " + escape(event["display"]["subtitle"])
     url = escape(details_link(event, root), quote=True)
@@ -252,13 +252,13 @@ def static_tonight(html, events, operations, today, root):
     note = f"{today.isoformat()}（日本時間）掲載時点。来店前に最新の予定をご確認ください。"
     if state == "event":
         event = matches[0]
-        title = event["title"]
+        title = event_public_title(event)
         opens = "開場 " + event["open"] if event.get("open") else "開場時間未定"
         starts = "開演 " + event["start"] if event.get("start") else "開演時間未定"
         charge = event.get("charge") or "料金は詳細へ"
         href, action = details_link(event, root), "公演詳細"
         for other in matches[1:]:
-            note += " 本日のその他の公演：" + other["title"] + " / " + (other.get("start") or "開演時間未定") + " / " + (other.get("charge") or "料金要確認")
+            note += " 本日のその他の公演：" + event_public_title(other) + " / " + (other.get("start") or "開演時間未定") + " / " + (other.get("charge") or "料金要確認")
     elif state == "bar":
         title = "通常営業（生演奏の確定公演なし）"
         opens = bar_hours(operations).replace(" (next day)", "（翌日）")

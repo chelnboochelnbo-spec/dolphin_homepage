@@ -7,7 +7,7 @@ from pathlib import Path
 from html import escape
 from urllib.parse import quote
 
-from event_utils import current_jst_date, event_end_date, event_is_past, event_type_label, normalize_event_type, performer_display_name, performer_public_artist_id
+from event_utils import current_jst_date, event_end_date, event_is_past, event_type_label, normalize_event_type, performer_display_name, performer_public_artist_id, event_public_title
 from publication_guard import event_publishable, verified_flyer_path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -130,7 +130,7 @@ def render_schedule_article(event: dict) -> str:
         flyer = ""
     if flyer:
         flyer_html = (
-            f'<img src="{escape(flyer, quote=True)}" alt="{escape(event["title"], quote=True)} Flyer" '
+            f'<img src="{escape(flyer, quote=True)}" alt="{escape(event_public_title(event), quote=True)} Flyer" '
             'class="lineup-flyer-thumb" onclick="window.open(this.src)">'
         )
     else:
@@ -152,7 +152,7 @@ def render_schedule_article(event: dict) -> str:
     if highlight_html:
         info_lines.append(f'                                {highlight_html}')
     info_lines.append(
-        f'                                <h3 class="lineup-artist"><a href="{event_page_url(event)}">{escape(event["title"])}</a>{subtitle_html}</h3>'
+        f'                                <h3 class="lineup-artist"><a href="{event_page_url(event)}">{escape(event_public_title(event))}</a>{subtitle_html}</h3>'
     )
     if intro_html:
         info_lines.append(f'                                {intro_html}')
@@ -275,7 +275,7 @@ def sync_reservation_options(html: str, events: list[dict]) -> str:
             continue
         month = MONTH_IDS[int(event["date"][5:7]) - 1]
         subtitle = (event.get('display') or {}).get('subtitle')
-        label = event['title'] + (f' — {subtitle}' if subtitle else '')
+        label = event_public_title(event) + (f' — {subtitle}' if subtitle else '')
         options.append(f'<option value="{escape(event["id"], quote=True)}" data-month="{month}" data-date="{event["date"]}">{event["date"]} — {escape(label)}</option>')
     options.append('<option value="Normal" data-month="other">通常営業・その他のお問い合わせ</option>')
     pattern = re.compile(r'(<select id="event"[^>]*>).*?(</select>)', re.S)

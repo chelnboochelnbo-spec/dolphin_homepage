@@ -6,7 +6,7 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
-from event_utils import event_is_past, event_type_label, normalize_event_type, performer_display_name
+from event_utils import event_is_past, event_type_label, normalize_event_type, performer_display_name, event_public_title
 from publication_guard import event_publishable, verified_flyer_path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -66,12 +66,12 @@ def event_card(event: dict) -> str:
         date_text = f"{start.month:02d}.{start.day:02d}"
 
     performers = performer_labels(event)
-    search_text = " ".join([event.get("title", ""), *performers]).strip()
+    search_text = " ".join([event_public_title(event), *performers]).strip()
     flyer = event_flyer_path(event)
     if flyer:
         media = (
             f'<a class="archive-card-media" href="{event_url(event)}">'
-            f'<img src="{escape(flyer, quote=True)}" alt="{escape(event["title"], quote=True)} Flyer" loading="lazy">'
+            f'<img src="{escape(flyer, quote=True)}" alt="{escape(event_public_title(event), quote=True)} Flyer" loading="lazy">'
             f'</a>'
         )
         card_class = "archive-card"
@@ -101,7 +101,7 @@ def event_card(event: dict) -> str:
         f'<time datetime="{event["date"]}" class="archive-card-date">{date_text}</time>',
         f'<span class="archive-type">{event_type_label(event)}</span>',
         '</div>',
-        f'<h2 class="archive-card-title"><a href="{event_url(event)}">{escape(event["title"])}</a></h2>',
+        f'<h2 class="archive-card-title"><a href="{event_url(event)}">{escape(event_public_title(event))}</a></h2>',
     ])
     if performers_html:
         card_lines.append(performers_html)

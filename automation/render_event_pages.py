@@ -8,7 +8,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
-from event_utils import event_end_date, event_is_past, event_type_label, performer_display_name, performer_public_artist_id
+from event_utils import event_end_date, event_is_past, event_type_label, performer_display_name, performer_public_artist_id, event_public_title
 from publication_guard import event_publishable, public_cancellation_notice, verified_flyer_path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -48,7 +48,7 @@ def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
     payload = {
         "@context": "https://schema.org",
         "@type": "MusicEvent",
-        "name": event["title"],
+        "name": event_public_title(event),
         "url": f"{BASE_URL}{event_url(event)}",
         "startDate": start_date,
         "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
@@ -120,7 +120,7 @@ def render_artist_profiles(profiles: list[dict]) -> str:
 def render_cancelled_notice(event: dict, notice: dict) -> str:
     """Retain an approved cancellation at its original URL with no booking action or flyer."""
     canonical = f"{BASE_URL}{event_url(event)}"
-    title = f"【中止 / Cancelled】{event['title']} | Jazz & Bar Dolphin 金沢"
+    title = f"【中止 / Cancelled】{event_public_title(event)} | Jazz & Bar Dolphin 金沢"
     description = notice["ja"]
     cancelled_schema = json_ld(dict(event, description=description), {})
     return "\n".join([
@@ -143,7 +143,7 @@ def render_cancelled_notice(event: dict, notice: dict) -> str:
         '<main class="event-detail">',
         '<div class="event-copy">',
         '<p class="event-status">中止 / Cancelled</p>',
-        f'<h1>{escape(event["title"])}</h1>',
+        f'<h1>{escape(event_public_title(event))}</h1>',
         f'<p class="event-description">{escape(description)}</p>',
         f'<p class="event-description" lang="en">{escape(notice["en"])}</p>',
         '<a class="event-action" href="/schedule.html">公演予定 / Schedule</a>',
@@ -180,14 +180,14 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
     end = event_end_date(event)
     is_past = event_is_past(event)
     canonical = f"{BASE_URL}{event_url(event)}"
-    title = f"{event['title']} | Jazz & Bar Dolphin 金沢"
-    fallback = f"{start.year}年{start.month}月{start.day}日、Jazz & Bar Dolphin（金沢）で開催{'した' if is_past else '予定の'}「{event['title']}」。"
+    title = f"{event_public_title(event)} | Jazz & Bar Dolphin 金沢"
+    fallback = f"{start.year}年{start.month}月{start.day}日、Jazz & Bar Dolphin（金沢）で開催{'した' if is_past else '予定の'}「{event_public_title(event)}」。"
     description = event.get("description") or fallback
     flyer = event_flyer_path(event)
     og_image = f"{BASE_URL}{flyer}" if flyer else ""
 
     if flyer:
-        media = f'<img class="event-flyer" src="{escape(flyer, quote=True)}" alt="{escape(event["title"], quote=True)} Flyer">'
+        media = f'<img class="event-flyer" src="{escape(flyer, quote=True)}" alt="{escape(event_public_title(event), quote=True)} Flyer">'
     else:
         media = '<div class="event-flyer-empty">No Image</div>'
 
@@ -272,7 +272,7 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
         '<div class="event-copy">',
         f'<div class="event-status-row"><span class="event-type-inline">{event_type_label(event)}</span><span class="event-status">{status}</span></div>',
         f'<p class="event-date">{date_text}</p>',
-        f'<h1>{escape(event["title"])}</h1>',
+        f'<h1>{escape(event_public_title(event))}</h1>',
         f'<p class="event-meta">{escape(" / ".join(meta))}</p>',
         f'<ul class="event-performers">{performer_html}</ul>',
     ]

@@ -5,6 +5,7 @@ from datetime import date, timedelta
 from html import escape
 
 from publication_guard import event_publishable
+from event_utils import event_public_title
 from render_operating_schedule import validate_operations, regular_closure, preview_labels
 
 
@@ -62,7 +63,7 @@ def render_calendar(events, operations, today, root):
                 elif matches:
                     content = ''.join('<a class="calendar-event" href="/events/' + escape(e['id'], quote=True) + '/">'
                                       + ('<small>' + escape(e['start']) + '</small>' if e.get('start') else '')
-                                      + escape(e['title']) + '</a>' for e in matches)
+                                      + escape(event_public_title(e)) + '</a>' for e in matches)
                 elif day >= today and iso in previews:
                     state = 'coming-soon'
                     content = '<span class="calendar-state">' + escape(previews[iso]) + '</span>'

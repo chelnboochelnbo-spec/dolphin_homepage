@@ -105,3 +105,14 @@ def performer_display_name(performer: dict) -> str:
 
 def performer_public_artist_id(performer: dict) -> str | None:
     return _performer_display_identity(performer)[0]
+
+
+def event_public_title(event: dict) -> str:
+    """Presentation only; keep canonical titles used by reservations, guard, IDs."""
+    title = event.get("title") or ""
+    for performer in event.get("performers") or []:
+        original = performer.get("name") or ""
+        display = performer_display_name(performer)
+        if original and display and original != display:
+            title = title.replace(original, display)
+    return title

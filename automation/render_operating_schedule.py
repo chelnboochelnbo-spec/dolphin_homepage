@@ -13,6 +13,7 @@ from html import escape
 from pathlib import Path
 from typing import Callable
 from publication_guard import event_publishable
+from event_utils import event_public_title
 
 ROOT = Path(__file__).resolve().parents[1]
 MONTH_IDS = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']
@@ -184,7 +185,7 @@ def build_days(events: list[dict], operations: dict, today: date,
                     rows.append(render_event(event))
                     shown_events.add(event['id'])
                 else:
-                    rows.append(operating_row(day, 'event', event['title'], '開催日・詳細はイベントページをご確認ください。', event['id']))
+                    rows.append(operating_row(day, 'event', event_public_title(event), '開催日・詳細はイベントページをご確認ください。', event['id']))
             if not rows:
                 if day.isoformat() in previews:
                     rows = [operating_row(day, 'coming-soon', previews[day.isoformat()])]
