@@ -1,9 +1,5 @@
 {
   "events": {
-    "/events/2026-12-29_yuka-konishi-chordless-trio/": {
-      "fingerprint": "3aad512cdf484d786e592ec56f1caac0536ee8c39dc3e9a5fc30b62110dafba8",
-      "lastmod": null
-    },
     "/events/2026-12-30_futaki-band/": {
       "fingerprint": "26a3315884802149011a35467c8e6dee5360b2aedd5d4d3af54cee7251a8e2b9",
       "lastmod": "2026-12-29"
@@ -139,6 +135,10 @@
     "/events/2027-02-11_kiraku-jam/": {
       "fingerprint": "e81009e3de0b9d57b215bdbaaf3927e887a7f7a299565657df794faceb4c606f",
       "lastmod": null
+    },
+    "/events/2027-02-14_kazuking-funk-session/": {
+      "fingerprint": "291ce27edf25790bfaf80ed8004434bbf2149d559dd2975cc8f6273c002c31ce",
+      "lastmod": "2026-12-30"
     },
     "/events/2027-02-15_free-improvisation-session/": {
       "fingerprint": "eff922ec96a6e2fec431108ddd4812af99676fd6342ff10b7678030b22e9737c",
