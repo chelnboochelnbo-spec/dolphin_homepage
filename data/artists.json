@@ -63,7 +63,10 @@
           "event_url": ""
         }
       ],
-      "instagram_source": "https://www.instagram.com/p/DfOaCZbHxdz/"
+      "instagram_source": "https://www.instagram.com/p/DfOaCZbHxdz/",
+      "event_name_aliases": [
+        ". 中山とも"
+      ]
     },
     {
       "id": "kaoru-kurokawa",
@@ -284,6 +287,9 @@
           "event_title": "Monthly Voices",
           "event_url": ""
         }
+      ],
+      "event_name_aliases": [
+        ". 永見拓也"
       ]
     },
     {
@@ -621,6 +627,9 @@
           "event_title": "The Third Session",
           "event_url": "/events/2026-01-29_legacy-40ca7dbe73/"
         }
+      ],
+      "event_name_aliases": [
+        "櫻井祐ニ"
       ]
     },
     {
@@ -841,7 +850,10 @@
           "event_url": "/events/2026-02-22_legacy-f505c9a1d9/"
         }
       ],
-      "instagram_source": "https://bookandbeer.com/event/20230331_kcm/"
+      "instagram_source": "https://bookandbeer.com/event/20230331_kcm/",
+      "event_name_aliases": [
+        "坪口昌恭 etc."
+      ]
     },
     {
       "id": "artist-41dd192dc6f",
@@ -1060,6 +1072,9 @@
           "event_title": "Saturday Jam Session 1",
           "event_url": "/events/2026-03-07_legacy-3ed8229c16/"
         }
+      ],
+      "event_name_aliases": [
+        ". 岩村入吹"
       ]
     },
     {
@@ -1598,7 +1613,7 @@
     {
       "id": "artist-635027df27a",
       "artist_name": "西田楓",
-      "artist_name_en": "",
+      "artist_name_en": "Kaede Nishita",
       "instrument": "Piano",
       "photo": "",
       "profile": "ピアニスト。加賀依緑園の演奏会でジャズの楽曲を演奏。DOLPHINではSaturday Jam Session 1に出演。",
@@ -1729,6 +1744,9 @@
           "event_title": "Sax Madness",
           "event_url": "/events/2026-08-27_legacy-d274d068c5/"
         }
+      ],
+      "event_name_aliases": [
+        "A.Sax 上野大摂"
       ]
     },
     {
@@ -1747,6 +1765,9 @@
           "event_title": "Sax Madness",
           "event_url": "/events/2026-08-27_legacy-d274d068c5/"
         }
+      ],
+      "event_name_aliases": [
+        "T.Sax 小山淳一"
       ]
     },
     {
@@ -1819,6 +1840,9 @@
           "event_title": "Stephane Grappelli Tribute Live",
           "event_url": "/events/2026-09-25_legacy-403238edb9/"
         }
+      ],
+      "event_name_aliases": [
+        "Vl. Vaughan Hughes"
       ]
     },
     {
@@ -1837,6 +1861,9 @@
           "event_title": "Towards No Words",
           "event_url": "/events/2026-10-09_legacy-6c888cbbf2/"
         }
+      ],
+      "event_name_aliases": [
+        "ums 青木駿"
       ]
     },
     {
@@ -1855,6 +1882,9 @@
           "event_title": "Towards No Words",
           "event_url": "/events/2026-10-09_legacy-6c888cbbf2/"
         }
+      ],
+      "event_name_aliases": [
+        "Electronics 東山一二三"
       ]
     },
     {
@@ -1982,7 +2012,10 @@
           "event_url": "/events/2026-10-13_legacy-25e2d5dd60/"
         }
       ],
-      "instagram_source": "https://www.maicohara.com/au/060"
+      "instagram_source": "https://www.maicohara.com/au/060",
+      "event_name_aliases": [
+        ". 橋本現輝"
+      ]
     },
     {
       "id": "hibiki-komuro",
@@ -2006,7 +2039,10 @@
           "event_url": "/events/2026-10-13_legacy-25e2d5dd60/"
         }
       ],
-      "instagram_source": "https://www.instagram.com/p/DfOaCZbHxdz/"
+      "instagram_source": "https://www.instagram.com/p/DfOaCZbHxdz/",
+      "event_name_aliases": [
+        ". 小室響"
+      ]
     },
     {
       "id": "artist-3100486406b",
@@ -2025,7 +2061,10 @@
           "event_url": "/events/2026-10-15_stakes-is-high/"
         }
       ],
-      "instagram_source": "https://www.instagram.com/p/DfOaCZbHxdz/"
+      "instagram_source": "https://www.instagram.com/p/DfOaCZbHxdz/",
+      "event_name_aliases": [
+        "momo（from momoholic）"
+      ]
     },
     {
       "id": "artist-1a6878bad50",
@@ -2302,6 +2341,369 @@
           "event_title": "Balloon vine Trio",
           "event_url": "/events/2026-11-28_balloon-vine-trio/"
         }
+      ]
+    },
+    {
+      "id": "artist-appearance-20260214-01",
+      "artist_name": "酒井朝日",
+      "artist_name_en": "",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20260322-02",
+      "artist_name": "ヤマト",
+      "artist_name_en": "",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20260530-03",
+      "artist_name": "カワシマミキオ",
+      "artist_name_en": "Mikio Kawashima",
+      "instrument": "Sax",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20260811-04",
+      "artist_name": "Takezo",
+      "artist_name_en": "Takezo",
+      "instrument": "Drums",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20261113-05",
+      "artist_name": "今村さゆる",
+      "artist_name_en": "",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270123-06",
+      "artist_name": "坂本勇斗",
+      "artist_name_en": "",
+      "instrument": "Sax",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270123-07",
+      "artist_name": "矢田将大",
+      "artist_name_en": "",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270123-08",
+      "artist_name": "上田雄也",
+      "artist_name_en": "",
+      "instrument": "Guitar",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270123-09",
+      "artist_name": "麻生大稀",
+      "artist_name_en": "",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20261222-10",
+      "artist_name": "すぎせの",
+      "artist_name_en": "",
+      "instrument": "Vocal",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20261216-11",
+      "artist_name": "ハリモトナオキ",
+      "artist_name_en": "",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20261223-12",
+      "artist_name": "Sugaya Kazumasa",
+      "artist_name_en": "Sugaya Kazumasa",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270120-13",
+      "artist_name": "楓太",
+      "artist_name_en": "",
+      "instrument": "Guitar",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270224-14",
+      "artist_name": "鳥内 海治志",
+      "artist_name_en": "",
+      "instrument": "Guitar",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20261225-15",
+      "artist_name": "岩崎久美子",
+      "artist_name_en": "",
+      "instrument": "Vocal",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20261228-16",
+      "artist_name": "居村 猛",
+      "artist_name_en": "",
+      "instrument": "Guitar",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20261229-17",
+      "artist_name": "寺井雄一",
+      "artist_name_en": "",
+      "instrument": "Sax",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20261229-18",
+      "artist_name": "岡田汐音",
+      "artist_name_en": "",
+      "instrument": "Drums",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20261229-19",
+      "artist_name": "小西佑果",
+      "artist_name_en": "",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270205-20",
+      "artist_name": "佐藤千春",
+      "artist_name_en": "",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270205-21",
+      "artist_name": "Etsuko",
+      "artist_name_en": "Etsuko",
+      "instrument": "Vocal",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270115-22",
+      "artist_name": "花川典江",
+      "artist_name_en": "",
+      "instrument": "Vocal",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270514-23",
+      "artist_name": "加納奈実",
+      "artist_name_en": "",
+      "instrument": "Sax",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270129-24",
+      "artist_name": "中谷大和",
+      "artist_name_en": "",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270130-25",
+      "artist_name": "Bert",
+      "artist_name_en": "Bert",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270206-26",
+      "artist_name": "別所和洋",
+      "artist_name_en": "",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270110-27",
+      "artist_name": "マーティーホロベック",
+      "artist_name_en": "Marty Holoubek",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "https://www.instagram.com/martyhbass/",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270110-28",
+      "artist_name": "渡辺翔太",
+      "artist_name_en": "Shota Watanabe",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "",
+      "website": "https://www.shotawatanabe.info/about",
+      "instagram": "https://www.instagram.com/shota_watanabe_pf/",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20270326-29",
+      "artist_name": "David Bryant",
+      "artist_name_en": "David Bryant",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "",
+      "website": "",
+      "instagram": "https://www.instagram.com/dblaque_music/",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "artist-appearance-20261226-30",
+      "artist_name": "中山拓海",
+      "artist_name_en": "Takumi Nakayama",
+      "instrument": "Sax",
+      "photo": "",
+      "profile": "",
+      "website": "https://www.takuminakayama.com/",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [],
+      "event_ids": [
+        "2026-12-26_nakayama-takumi-2days-live-session"
       ]
     }
   ]
