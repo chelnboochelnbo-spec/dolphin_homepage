@@ -23,6 +23,7 @@ const fixtures = () => ({
   ] },
   '/data/operations.json': { timezone: 'Asia/Tokyo', closed_policy: 'irregular', standard_hours: { open: '19:00', close: '01:00' }, bar_charge: '¥500', overrides: { '2026-10-14': { state: 'closed' } } },
   '/data/publication_tombstones.json': { events: [] },
+  '/data/artists.json': { artists: [] },
 });
 const response = data => ({ ok: true, json: async () => structuredClone(data) });
 function deferred() {
@@ -158,7 +159,7 @@ test('DOM loading waits for all feeds, then renders seven JST days and usable ev
   assert.equal(h.elements.englishWeek.getAttribute('aria-busy'), 'true');
   gates['/data/events.json'].resolve(response(data['/data/events.json'])); await flush();
   assert.equal(h.elements.englishEvents.children.length, 0, 'Do not publish events before checking tombstones');
-  for (const key of ['/data/operations.json', '/data/publication_tombstones.json']) gates[key].resolve(response(data[key]));
+  for (const key of ['/data/operations.json', '/data/publication_tombstones.json', '/data/artists.json']) gates[key].resolve(response(data[key]));
   await ready;
   assert.equal(h.elements.englishWeek.getAttribute('aria-busy'), 'false');
   assert.equal(h.elements.englishWeek.children.length, 7);
@@ -284,10 +285,10 @@ test('DOM midnight refresh preserves the newer selection and TEST form fields wh
   h.choose('TEST-student');
   h.setNow('2026-10-13T15:00:01Z'); // Midnight in Japan, still October 13 in UTC.
   h.runIntervals(); await flush();
-  assert.equal(h.requests.length, 6);
+  assert.equal(h.requests.length, 8);
   h.choose('TEST-other');
   h.document.emit('visibilitychange'); h.runIntervals();
-  assert.equal(h.requests.length, 6, 'Only one refresh may be pending');
+  assert.equal(h.requests.length, 8, 'Only one refresh may be pending');
   pending.resolve(response(data['/data/operations.json'])); await flush();
   assert.equal(h.elements.englishWeek.children[0].dataset.date, '2026-10-14');
   assert.equal(h.elements.event.value, 'TEST-other');
@@ -295,7 +296,7 @@ test('DOM midnight refresh preserves the newer selection and TEST form fields wh
   assert.match(h.elements.reservationFees.textContent, /¥3,000 \+ 2-drink minimum/);
   assert.equal(h.elements.name.value, 'TEST - do not book');
   assert.equal(h.elements.email.value, 'test@example.invalid');
-  h.runIntervals(); assert.equal(h.requests.length, 6, 'No repeated refresh on the same JST date');
+  h.runIntervals(); assert.equal(h.requests.length, 8, 'No repeated refresh on the same JST date');
 });
 
 test('DOM legacy form submission is intercepted before initial loading can expose contact fields in a GET URL', async () => {
@@ -412,4 +413,14 @@ test('DOM iframe updates replace child history entries rather than assigning src
   const count=replaced.length;
   h.choose('TEST-student');
   assert.equal(replaced.length,count,'Same choice does not replace/reload again');
+});
+
+
+test('optional artist display metadata failure does not hide verified events', async () => {
+  const data=fixtures();
+  const h=harness({ data, fetch: request => request.url === '/data/artists.json' ? {ok:false} : response(data[request.url]) });
+  await h.start();
+  assert(optionIDs(h).includes('TEST-live'));
+  assert.deepEqual(states(h), ['event','closed','event','event','bar','bar','bar']);
+  assert.equal(h.timeouts.size, 0);
 });

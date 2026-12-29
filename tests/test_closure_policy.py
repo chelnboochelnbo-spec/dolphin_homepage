@@ -49,10 +49,13 @@ class ClosurePolicyTests(unittest.TestCase):
                              ('2026-12-21', 'FREE IMPROVISATION SESSION'),
                              ('2026-12-27', '那須仁哉'),
                              ('2026-12-28', 'Guitar Trio Live'),
-                             ('2027-01-10', 'マーティーホロベック')]:
+                             ('2027-01-10', 'Marty Holoubek')]:
             self.assertIn(title, cells[value])
-            self.assertIn(title, rows[value])
+            # The test callback intentionally returns the canonical raw title;
+            # calendar public display uses the approved alias without modifying that input.
+            self.assertIn('マーティーホロベック' if value == '2027-01-10' else title, rows[value])
             self.assertNotIn('休業', cells[value])
+        self.assertIn('2027-01-10_marty-holoubek-shota-watanabe-47-prefecture-tour', cells['2027-01-10'])
         self.assertNotIn('中山拓海', cells['2026-12-27'])
         self.assertNotIn('中山拓海', rows['2026-12-27'])
         self.assertEqual(original, (OPS, EVENTS))

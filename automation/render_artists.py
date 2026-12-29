@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 from publication_guard import event_publishable
+from event_utils import event_public_title
 
 import json
 import re
@@ -118,7 +119,7 @@ def merged_appearances(artist: dict, events: list[dict]) -> list[dict]:
             continue
         appearances.append({
             "date": event["date"],
-            "event_title": event["title"],
+            "event_title": event_public_title(event),
             "event_url": event_url(event),
         })
         seen.add(key)
