@@ -13740,6 +13740,39 @@
         "instagram": "",
         "external_links": []
       }
+    },
+    {
+      "id": "2027-02-14_kazuking-funk-session",
+      "date": "2027-02-14",
+      "title": "Kazuking Funk Session",
+      "event_type": "session",
+      "status": "published",
+      "open": null,
+      "start": "20:00",
+      "charge": "Charge ¥2,000",
+      "performers": [
+        {
+          "instrument": "Dr",
+          "name": "山下順己"
+        }
+      ],
+      "description": "",
+      "reservation_url": "index.html#reservation",
+      "flyer": {
+        "mode": "human",
+        "status": "missing",
+        "source": null,
+        "github_path": "",
+        "canva_design_id": null
+      },
+      "archive": {
+        "gallery": [],
+        "setlist": [],
+        "comment": "",
+        "youtube": "",
+        "instagram": "",
+        "external_links": []
+      }
     }
   ]
 }
