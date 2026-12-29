@@ -4534,6 +4534,11 @@
           "instrument": "Ba",
           "name": "中山とも",
           "artist_id": "tomo-nakayama"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
         }
       ],
       "description": "",
@@ -4654,6 +4659,11 @@
           "instrument": "Ba",
           "name": "中山とも",
           "artist_id": "tomo-nakayama"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
         }
       ],
       "description": "",
@@ -5199,6 +5209,11 @@
           "instrument": "ba",
           "name": "tomo nakayama",
           "artist_id": "tomo-nakayama"
+        },
+        {
+          "instrument": "Dr",
+          "name": "永見拓也",
+          "artist_id": "takuya-nagami"
         }
       ],
       "description": "",
