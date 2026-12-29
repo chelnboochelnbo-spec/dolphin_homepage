@@ -2,6 +2,563 @@
   "schema_version": 1,
   "artists": [
     {
+      "id": "sugadairo",
+      "artist_name": "スガダイロー",
+      "artist_name_en": "Dairo Suga",
+      "instrument": "Piano",
+      "photo": "assets/artists/sugadairo-20261229.png",
+      "profile": "ピアニスト、作曲家。洗足学園のジャズコースで山下洋輔に師事し、バークリー音楽大学に留学。帰国後は渋さ知らズや鈴木勲OMA SOUNDで活動。2008年に東保 光、服部正嗣とスガダイロートリオを結成。ジェイソン・モラン、向井秀徳、田中泯らとの共演など、即興演奏を軸に音楽と舞台の領域を横断している。",
+      "website": "https://www.tunecore.co.jp/artists/sugadairo",
+      "instagram": "https://www.instagram.com/sugadairo/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-03-12",
+          "event_title": "スガダイロー Solo Piano Live",
+          "event_url": ""
+        }
+      ],
+      "instagram_source": "https://www.fmyokohama.jp/yashoku/2025/06/456.html"
+    },
+    {
+      "id": "mikiko-nagami",
+      "artist_name": "永武幹子",
+      "artist_name_en": "Mikiko Nagatake",
+      "instrument": "Piano",
+      "photo": "assets/artists/mikiko-nagami-20261229.png",
+      "profile": "ジャズピアニスト。早稲田大学在学中にモダンジャズ研究会とハイソサエティオーケストラに参加し、ジャズピアノを清水くるみに師事。自身のトリオのほか、JJ Soul、Jabuticabaなどで演奏する。",
+      "website": "https://ameblo.jp/micco762/",
+      "instagram": "https://www.instagram.com/micco762/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-03-29",
+          "event_title": "永武幹子 Special Live & Session",
+          "event_url": ""
+        }
+      ],
+      "instagram_source": "https://www.maicohara.com/au/070",
+      "profile_source_urls": [
+        "https://www.namikano.com/profile-1/"
+      ]
+    },
+    {
+      "id": "akemi-uogashi",
+      "artist_name": "魚返明未",
+      "artist_name_en": "Ami Ogaeri",
+      "instrument": "Piano",
+      "photo": "assets/artists/akemi-uogashi-20261229.png",
+      "profile": "ジャズピアニスト、作曲家。東京藝術大学音楽学部作曲科を卒業。トリオ作品『はしごを抱きしめる』『照らす』や、井上銘とのデュオ作品を発表。映画『白鍵と黒鍵の間に』の音楽も担当した。",
+      "website": "https://amiogaeri.com/",
+      "instagram": "https://www.instagram.com/ami_ogaeri/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-07-11",
+          "event_title": "魚返明未 Live & Session",
+          "event_url": ""
+        },
+        {
+          "date": "2026-07-10",
+          "event_title": "魚返明未 Solo & Duo",
+          "event_url": ""
+        }
+      ],
+      "instagram_source": "https://www.bluenoteplace.jp/live/ami-ogaeri-240422/"
+    },
+    {
+      "id": "jun-furuya",
+      "artist_name": "古谷淳",
+      "artist_name_en": "Jun Furuya",
+      "instrument": "Piano",
+      "photo": "assets/artists/jun-furuya-20261229.png",
+      "profile": "ピアニスト、作曲家。高校時代に渡米し、ボストンやニューヨークで演奏活動を始める。山梨県甲府市を拠点に演奏と指導を続け、2020年には全編即興による初のソロピアノ作品を発表。",
+      "website": "https://junfuruya.com/",
+      "instagram": "https://www.instagram.com/junfuruyamusic/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-04-24",
+          "event_title": "古谷淳トリオ",
+          "event_url": ""
+        }
+      ],
+      "instagram_source": "https://junfuruya.com/"
+    },
+    {
+      "id": "aaron-choulai",
+      "artist_name": "Aaron Choulai",
+      "artist_name_en": "Aaron Choulai",
+      "instrument": "Piano",
+      "photo": "assets/artists/aaron-choulai-20261229.png",
+      "profile": "パプアニューギニア出身の作曲家、ピアニスト、指揮者。東京藝術大学大学院で学び、東京の即興音楽シーンでも活動。ジャズ、ヒップホップ、即興音楽を横断し、オーストラリアとアジアの音楽祭・公演に作品を発表してきた。",
+      "website": "https://aaronchoulai.com/",
+      "instagram": "https://www.instagram.com/aaronchoulai/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-05-04",
+          "event_title": "Aaron Choulai Piano Solo Set",
+          "event_url": ""
+        }
+      ],
+      "instagram_source": "https://spincoaster.com/news/kojoe-aaron-choulai-ery-day-flo"
+    },
+    {
+      "id": "ryo-ogihara",
+      "artist_name": "荻原亮",
+      "artist_name_en": "Ryo Ogihara",
+      "instrument": "Guitar",
+      "photo": "assets/artists/ryo-ogihara-20261229.png",
+      "profile": "ギタリスト。ジャズを軸に、ロック、ブルース、R&Bなどの影響も受ける。TOKUや鈴木勲のバンドに参加し、2011年にベーシスト坂本竜太とジャズファンクユニットDos Lunaを結成。",
+      "website": "",
+      "instagram": "https://www.instagram.com/ryoogihara/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-01-18",
+          "event_title": "荻原亮 Special Session",
+          "event_url": ""
+        },
+        {
+          "date": "2026-01-17",
+          "event_title": "荻原亮 Guitar & Ensemble Workshop",
+          "event_url": ""
+        }
+      ],
+      "instagram_source": "https://jazz.oleo.tokyo/artists/%E8%8D%BB%E5%8E%9F%E4%BA%AE"
+    },
+    {
+      "id": "takashi-sugawara",
+      "artist_name": "菅原高志",
+      "artist_name_en": "Takashi Sugawara",
+      "instrument": "Drums",
+      "photo": "assets/artists/takashi-sugawara-20261229.png",
+      "profile": "ジャズドラマー。自身のトリオやさまざまな編成で演奏し、サックス奏者の川嶋哲郎らとも共演。DOLPHINでは北陸ツアーなどに出演。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-02-20",
+          "event_title": "菅原高志 北陸Tour2026",
+          "event_url": ""
+        }
+      ]
+    },
+    {
+      "id": "taiko-kikuchi",
+      "artist_name": "菊池太光",
+      "artist_name_en": "Taiko Kikuchi",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "ジャズピアニスト。ベーシストの粟谷巧との共同企画や、楠井五月との共演などに参加。DOLPHINでの公演は下記の出演履歴から確認できます。幼少期にクラシックピアノを学び、オスカー・ピーターソンの演奏をきっかけにジャズを志す。多田誠司らとの共演を重ね、SK4の作品にも参加。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-08-07",
+          "event_title": "菊池太光 Live & Session",
+          "event_url": ""
+        }
+      ],
+      "profile_source_urls": [
+        "https://bodyandsoul.co.jp/bs_jazzsupport/sk4blues.html",
+        "https://ribersidelive.seesaa.net/article/421579041.html"
+      ]
+    },
+    {
+      "id": "hikaru-toho",
+      "artist_name": "東保 光",
+      "artist_name_en": "Hikaru Toho",
+      "instrument": "Bass",
+      "photo": "assets/artists/hikaru-toho-20261229.png",
+      "profile": "ベーシスト、コントラバス奏者。1997年に奨学金を得てバークリー音楽大学へ留学。帰国後、山中千尋トリオやスガダイロートリオなどに参加。仙波清彦に師事して邦楽囃子を学び、ジャズの演奏と並行して、日本の伝統音楽にも活動の幅を広げている。",
+      "website": "https://pikasuke.exblog.jp/",
+      "instagram": "",
+      "youtube": "",
+      "appearances": []
+    },
+    {
+      "id": "masatsugu-hattori",
+      "artist_name": "服部正嗣",
+      "artist_name_en": "Masatsugu Hattori",
+      "instrument": "Drums",
+      "photo": "assets/artists/masatsugu-hattori-20261229.png",
+      "profile": "ドラマー。スガダイロートリオのメンバーとして活動し、2014年には同トリオで『題名のない音楽会』に出演。ソロやアンビエント編成でも演奏するほか、ツィンマーマン『ある若き詩人のためのレクイエム』の日本初演に参加するなど、即興演奏から現代音楽まで幅広く活動している。",
+      "website": "",
+      "instagram": "https://www.instagram.com/hattori_covert/",
+      "youtube": "",
+      "appearances": [],
+      "instagram_source": "https://www.pixnoy.com/de/profile/hattori_covert/"
+    },
+    {
+      "id": "masayasu-tsuboguchi",
+      "artist_name": "坪口昌恭",
+      "artist_name_en": "Masayasu Tsuboguchi",
+      "instrument": "Piano",
+      "photo": "assets/artists/masayasu-tsuboguchi-20261229.png",
+      "profile": "ピアニスト、キーボーディスト。自身のトリオMⅢなどで、ジャズの即興と電子音楽を交差させる活動を展開。東京ザヴィヌルバッハ、Ortanceなどの活動を展開し、多数のアーティストの録音・共演にも参加する。",
+      "website": "",
+      "instagram": "https://www.instagram.com/masayasu_tzboguchi/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-02-23",
+          "event_title": "Special Workshop“Bebop to Nu-Jazz”- From Barry Harris to Robert Glasper -",
+          "event_url": "/events/2026-02-23_legacy-de85cf7982/"
+        },
+        {
+          "date": "2026-02-22",
+          "event_title": "Nakayama Tomo Special Birthday Session",
+          "event_url": "/events/2026-02-22_legacy-f505c9a1d9/"
+        }
+      ],
+      "instagram_source": "https://bookandbeer.com/event/20230331_kcm/",
+      "event_name_aliases": [
+        "坪口昌恭 etc."
+      ],
+      "profile_source_urls": [
+        "https://emo.or.jp/event/7980/"
+      ]
+    },
+    {
+      "id": "artist-f75b1b53f49",
+      "artist_name": "工藤精",
+      "artist_name_en": "",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "ベーシスト。DOLPHINの公演「古谷淳トリオ」に演奏で参加。北海道出身。1998年に東京へ拠点を移し、日野皓正、鈴木勲、小野リサ、ケイ赤城らとの共演を重ねる。ジャズを中心にライブやレコーディングを支える。",
+      "website": "",
+      "instagram": "https://www.instagram.com/showgunfamily65/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-04-24",
+          "event_title": "古谷淳トリオ",
+          "event_url": "/events/2026-04-24_legacy-5543541a60/"
+        }
+      ],
+      "instagram_source": "https://www.cottonclubjapan.co.jp/jp/sp/artists/saigenji/",
+      "profile_source_urls": [
+        "https://www.kawasakijazz.jp/program/detail2025/20251106.php"
+      ]
+    },
+    {
+      "id": "ko-omura",
+      "artist_name": "大村亘",
+      "artist_name_en": "Ko Omura",
+      "instrument": "Drums",
+      "photo": "assets/artists/ko-omura-20261229.png",
+      "profile": "ドラマー、タブラ奏者。シドニーでジャズを学び、北インドの打楽器タブラをヨーゲシュ・サムシに師事。ギタリストのデイヴィ・ムーニーとの共同名義で『Benign Strangers』などを発表。DOLPHINでは古谷淳トリオに出演。",
+      "website": "https://kojazz0829.wixsite.com/1981/about-1-c1r5k",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-06-28",
+          "event_title": "Rhythm Workshop",
+          "event_url": "/events/2026-06-28_legacy-ca0767d750/"
+        },
+        {
+          "date": "2026-04-24",
+          "event_title": "古谷淳トリオ",
+          "event_url": "/events/2026-04-24_legacy-5543541a60/"
+        }
+      ]
+    },
+    {
+      "id": "artist-3f37659e395",
+      "artist_name": "中村達也",
+      "artist_name_en": "",
+      "instrument": "Drums",
+      "photo": "assets/artists/artist-3f37659e395-20261229.png",
+      "profile": "ドラマー。DOLPHINの公演「赤斬月」に演奏で参加。BLANKEY JET CITYで活動し、解散後はLOSALIOSなどで演奏。ピアニストのスガダイローとの即興ユニット「赤斬月」でも活動する。",
+      "website": "",
+      "instagram": "https://www.instagram.com/tatsuy_amigo/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-05-02",
+          "event_title": "赤斬月",
+          "event_url": "/events/2026-05-02_legacy-e04efa6aaf/"
+        }
+      ],
+      "instagram_source": "https://shinshoga-museum.com/news/240602_live",
+      "profile_source_urls": [
+        "https://www.t-toumon.jp/live/220306/"
+      ]
+    },
+    {
+      "id": "genki-hashimoto",
+      "artist_name": "橋本現輝",
+      "artist_name_en": "Genki Hashimoto",
+      "instrument": "Drums",
+      "photo": "assets/artists/genki-hashimoto-20261229.png",
+      "profile": "兵庫県出身のドラマー。ロックやジャズを軸に、ゴスペルのドラム奏法も取り入れる。2014年にリーダー作『BRILLIANT JAZZ MACHINE』を発表し、2020年にはDJ Pennyとレーベル「Brilliant Works」を設立。",
+      "website": "https://genkidrum.wixsite.com/mysite-1/biography",
+      "instagram": "https://www.instagram.com/genki_ds/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-10-13",
+          "event_title": "Dolphin 1st Anniversary Special Live #4",
+          "event_url": "/events/2026-10-13_legacy-25e2d5dd60/"
+        }
+      ],
+      "instagram_source": "https://www.maicohara.com/au/060",
+      "event_name_aliases": [
+        ". 橋本現輝"
+      ]
+    },
+    {
+      "id": "hibiki-komuro",
+      "artist_name": "小室響",
+      "artist_name_en": "Hibiki Komuro",
+      "instrument": "Piano",
+      "photo": "assets/artists/hibiki-komuro-20261229.png",
+      "profile": "ピアニスト、キーボーディスト。東京・神奈川で演奏活動を始め、ジャズやファンク、R&Bなどで活動。リーダー作に『Résonance』『Singularity』。King Gnu「白日」のミュージックビデオにはオルガニスト役で出演。",
+      "website": "https://www.hibikikomuro-piano.com/biography/",
+      "instagram": "https://www.instagram.com/tinkomu/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-10-15",
+          "event_title": "Stakes Is High",
+          "event_url": "/events/2026-10-15_stakes-is-high/"
+        },
+        {
+          "date": "2026-10-13",
+          "event_title": "Dolphin 1st Anniversary Special Live #4",
+          "event_url": "/events/2026-10-13_legacy-25e2d5dd60/"
+        }
+      ],
+      "instagram_source": "https://www.instagram.com/p/DfOaCZbHxdz/",
+      "event_name_aliases": [
+        ". 小室響"
+      ]
+    },
+    {
+      "id": "artist-c7a8d6fbd78",
+      "artist_name": "高木沙耶",
+      "artist_name_en": "",
+      "instrument": "Sax",
+      "photo": "assets/artists/artist-c7a8d6fbd78-20261229.jpg",
+      "profile": "テナーサックス奏者。洗足学園音楽大学でクラシックとジャズを学ぶ。サックス五重奏「SAX CATS」に参加し、DOLPHINでは「Sounds Demo / After Session」に出演。",
+      "website": "https://saya-takagi.jimdosite.com/",
+      "instagram": "https://www.instagram.com/takagi_saya_sax/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-10-31",
+          "event_title": "Sounds Demo / After Session",
+          "event_url": "/events/2026-10-31_sounds-demo-after-session/"
+        }
+      ],
+      "instagram_source": "https://contrailshibuya.amebaownd.com/posts/19740789/",
+      "profile_source_urls": [
+        "https://www.ongakushitsu-dx.jp/p_takagisaya.html"
+      ]
+    },
+    {
+      "id": "artist-96887b114e1",
+      "artist_name": "Grigoris Theodoridis",
+      "artist_name_en": "Grigoris Theodoridis",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "ギリシャ出身のコントラバス奏者。オランダのハーグ王立音楽院でジャズを学び、自身のトリオで『Green of Silence』を発表。DOLPHINでは永武幹子、服部正嗣とのトリオで出演。",
+      "website": "https://iridamusic.eu/el/artist/grigoris-theodoridis-2/",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-11-03",
+          "event_title": "MIKIKO & GRIGORIS TRIO JAPAN TOUR 2026",
+          "event_url": "/events/2026-11-03_legacy-4985767288/"
+        }
+      ]
+    },
+    {
+      "id": "yuya-wakai",
+      "artist_name": "若井優也",
+      "artist_name_en": "Yuya Wakai",
+      "instrument": "Piano",
+      "photo": "assets/artists/yuya-wakai-20261229.png",
+      "profile": "ジャズピアニスト。大学のジャズ研究会や都内のジャムセッションを通じて演奏を学び、楠井五月、石若駿とのトリオで作品『Will II』などを発表。",
+      "website": "https://matheyoung.wordpress.com/about/",
+      "instagram": "https://www.instagram.com/wakapaijazz/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-11-21",
+          "event_title": "若井優也 Jam Session",
+          "event_url": "/events/2026-11-21_legacy-3369aef530/"
+        },
+        {
+          "date": "2026-11-20",
+          "event_title": "若井優也 Solo",
+          "event_url": "/events/2026-11-20_legacy-9a3be933aa/"
+        }
+      ],
+      "instagram_source": "https://cottonclubjapan.co.jp/jp/sp/artists/yuya-wakai-270129/"
+    },
+    {
+      "id": "artist-appearance-20261229-17",
+      "artist_name": "寺井雄一",
+      "artist_name_en": "",
+      "instrument": "Sax",
+      "photo": "assets/artists/artist-appearance-20261229-17-20261229.jpg",
+      "profile": "サックス奏者。洗足学園音楽大学在学中より演奏活動を始め、2007年、藤原清登率いるJump Monk Orchestraのアルバムでデビュー。自主公演やアンサンブル、後進の育成にも取り組む。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.velvetsun.jp/new-events/2024/9/29",
+        "https://www.velvetsun.jp/new-events/2027/1/13"
+      ]
+    },
+    {
+      "id": "artist-appearance-20261229-19",
+      "artist_name": "小西佑果",
+      "artist_name_en": "",
+      "instrument": "Bass",
+      "photo": "assets/artists/artist-appearance-20261229-19-20261229.jpg",
+      "profile": "金沢市出身のベーシスト。国立音楽大学ジャズ専修を卒業。菊地成孔クインテットなどで活動し、2022年に初のシングル『It Wasn’t Over / ループ』を発表。自身のプロジェクトCRYPT CHROMEを主宰する。",
+      "website": "https://yukakonishi.com/",
+      "instagram": "https://www.instagram.com/yk.bass/",
+      "youtube": "",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://yukakonishi.com/profile/",
+        "https://music.asile.live/?p=674"
+      ]
+    },
+    {
+      "id": "artist-appearance-20270514-23",
+      "artist_name": "加納奈実",
+      "artist_name_en": "",
+      "instrument": "Sax",
+      "photo": "",
+      "profile": "ジャズサックス奏者。名古屋音楽大学を首席で卒業。2024年には初のリーダーアルバム『mawsim』を発表。永武幹子とのデュオ「Jabuticaba」でも活動する。",
+      "website": "https://www.namikano.com/profile-1/",
+      "instagram": "https://www.instagram.com/namiiinami73/",
+      "youtube": "",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.bluenoteplace.jp/live/yoru-jazz-250425/"
+      ]
+    },
+    {
+      "id": "artist-appearance-20270206-26",
+      "artist_name": "別所和洋",
+      "artist_name_en": "",
+      "instrument": "Piano",
+      "photo": "assets/artists/artist-appearance-20270206-26-20261229.png",
+      "profile": "キーボーディスト。Yasei CollectiveやGentle Forest Jazz Bandで活動し、FUJI ROCK FESTIVALやブルーノート東京にも出演。自身のソロプロジェクト「パジャマで海なんかいかない（PAJAUMI）」を展開。",
+      "website": "https://pajaumi.com/",
+      "instagram": "https://www.instagram.com/kazuhirobessho/",
+      "youtube": "https://www.youtube.com/channel/UCt-RPlevShSrWdS6yxyJ2ag",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.fmyokohama.jp/sugizo/2022/02/33.html",
+        "https://pajaumi.com/news/",
+        "https://pajaumi.stores.jp/about"
+      ]
+    },
+    {
+      "id": "artist-appearance-20270110-27",
+      "artist_name": "Marty Holoubek",
+      "artist_name_en": "",
+      "instrument": "Bass",
+      "photo": "assets/artists/artist-appearance-20270110-27-20261229.png",
+      "profile": "オーストラリア・アデレード出身、東京を拠点に活動するベーシスト・作曲家。SMTKやAnswer to Rememberに参加し、渡辺翔太とのデュオ作『Song for the Sun』を発表。",
+      "website": "https://www.martinholoubek.com/",
+      "instagram": "https://www.instagram.com/martyhbass/",
+      "youtube": "",
+      "appearances": [],
+      "event_display_name": "Marty Holoubek",
+      "event_name_aliases": [
+        "マーティーホロベック"
+      ],
+      "profile_source_urls": [
+        "https://www.bluenoteplace.jp/live/marty-holoubek-230322/",
+        "https://www.bluenoteplace.jp/live/marty-holoubek-231230/"
+      ]
+    },
+    {
+      "id": "artist-appearance-20270110-28",
+      "artist_name": "渡辺翔太",
+      "artist_name_en": "Shota Watanabe",
+      "instrument": "Piano",
+      "photo": "assets/artists/artist-appearance-20270110-28-20261229.png",
+      "profile": "ピアニスト・キーボーディスト・作編曲家。2018年に初リーダー作『Awareness』を発表。Marty HoloubekとのデュオやStereo Champなどで活動し、演奏・楽曲制作に幅広く取り組む。",
+      "website": "https://www.shotawatanabe.info/about",
+      "instagram": "https://www.instagram.com/shota_watanabe_pf/",
+      "youtube": "",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.shotawatanabe.info/about"
+      ]
+    },
+    {
+      "id": "artist-appearance-20270326-29",
+      "artist_name": "David Bryant",
+      "artist_name_en": "David Bryant",
+      "instrument": "Piano",
+      "photo": "assets/artists/artist-appearance-20270326-29-20261229.png",
+      "profile": "ニューヨークで活動を重ねたピアニスト・作曲家。Roy Haynes、Dave Holland、Christian McBrideらと共演し、2024年に『Coat of Arms』を発表。",
+      "website": "https://www.davidbryantmusic.com/about",
+      "instagram": "https://www.instagram.com/dblaque_music/",
+      "youtube": "",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.bluenoteplace.jp/live/good-stand-up-260122/"
+      ]
+    },
+    {
+      "id": "artist-appearance-20261226-30",
+      "artist_name": "中山拓海",
+      "artist_name_en": "Takumi Nakayama",
+      "instrument": "Sax",
+      "photo": "assets/artists/artist-appearance-20261226-30-20261229.png",
+      "profile": "静岡県富士市出身のサックス奏者・作編曲家。国立音楽大学を首席で卒業。ヤマノ・ビッグバンド・ジャズ・コンテストで最優秀ソリスト賞を受賞し、2019年に『たくみの悪巧み』を発表。国内外で演奏活動を行う。",
+      "website": "https://www.takuminakayama.com/",
+      "instagram": "https://www.instagram.com/takumijazzsax/",
+      "youtube": "https://www.youtube.com/@takumi1992jazz",
+      "appearances": [],
+      "event_ids": [
+        "2026-12-26_nakayama-takumi-2days-live-session"
+      ],
+      "profile_source_urls": [
+        "https://www.takuminakayama.com/biography",
+        "https://www.prima-gakki.co.jp/catalog/yanagisawasaxophones/artist_TakumiNakayama.html"
+      ]
+    },
+    {
+      "id": "kota-kaihori",
+      "artist_name": "海堀弘太",
+      "artist_name_en": "Kota Kaihori",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "京都府出身のジャズピアニスト・作曲家。早稲田大学モダンジャズ研究会で演奏を重ね、2014年に浅草ジャズコンテストのバンド部門でグランプリを受賞。Answer to Rememberなどで活動。本人公式サイトに2025年7月12日のDolphin公演告知記録がある。",
+      "website": "https://kotakaihori.com/",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2025-07-12",
+          "event_title": "海堀弘太 Live & Session（当時の公式出演告知）",
+          "event_url": "https://kotakaihori.com/schedule/2025/07/"
+        }
+      ],
+      "profile_source_urls": [
+        "https://kotakaihori.com/biography/",
+        "https://kotakaihori.com/schedule/2025/07/"
+      ]
+    },
+    {
       "id": "tomo-nakayama",
       "artist_name": "中山とも",
       "artist_name_en": "Tomo Nakayama",
@@ -127,106 +684,6 @@
       ]
     },
     {
-      "id": "sugadairo",
-      "artist_name": "スガダイロー",
-      "artist_name_en": "Dairo Suga",
-      "instrument": "Piano",
-      "photo": "assets/artists/sugadairo-20261229.png",
-      "profile": "ピアニスト、作曲家。洗足学園のジャズコースで山下洋輔に師事し、バークリー音楽大学に留学。帰国後は渋さ知らズや鈴木勲OMA SOUNDで活動。2008年に東保 光、服部正嗣とスガダイロートリオを結成。ジェイソン・モラン、向井秀徳、田中泯らとの共演など、即興演奏を軸に音楽と舞台の領域を横断している。",
-      "website": "https://www.tunecore.co.jp/artists/sugadairo",
-      "instagram": "https://www.instagram.com/sugadairo/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-03-12",
-          "event_title": "スガダイロー Solo Piano Live",
-          "event_url": ""
-        }
-      ],
-      "instagram_source": "https://www.fmyokohama.jp/yashoku/2025/06/456.html"
-    },
-    {
-      "id": "mikiko-nagami",
-      "artist_name": "永武幹子",
-      "artist_name_en": "Mikiko Nagatake",
-      "instrument": "Piano",
-      "photo": "assets/artists/mikiko-nagami-20261229.png",
-      "profile": "ジャズピアニスト。早稲田大学在学中にモダンジャズ研究会とハイソサエティオーケストラに参加し、ジャズピアノを清水くるみに師事。自身のトリオのほか、JJ Soul、Jubticabaなどで演奏する。",
-      "website": "",
-      "instagram": "https://www.instagram.com/micco762/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-03-29",
-          "event_title": "永武幹子 Special Live & Session",
-          "event_url": ""
-        }
-      ],
-      "instagram_source": "https://www.maicohara.com/au/070"
-    },
-    {
-      "id": "akemi-uogashi",
-      "artist_name": "魚返明未",
-      "artist_name_en": "Ami Ogaeri",
-      "instrument": "Piano",
-      "photo": "assets/artists/akemi-uogashi-20261229.png",
-      "profile": "ジャズピアニスト、作曲家。東京藝術大学音楽学部作曲科を卒業。トリオ作品『はしごを抱きしめる』『照らす』や、井上銘とのデュオ作品を発表。映画『白鍵と黒鍵の間に』の音楽も担当した。",
-      "website": "https://amiogaeri.com/",
-      "instagram": "https://www.instagram.com/ami_ogaeri/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-07-11",
-          "event_title": "魚返明未 Live & Session",
-          "event_url": ""
-        },
-        {
-          "date": "2026-07-10",
-          "event_title": "魚返明未 Solo & Duo",
-          "event_url": ""
-        }
-      ],
-      "instagram_source": "https://www.bluenoteplace.jp/live/ami-ogaeri-240422/"
-    },
-    {
-      "id": "jun-furuya",
-      "artist_name": "古谷淳",
-      "artist_name_en": "Jun Furuya",
-      "instrument": "Piano",
-      "photo": "assets/artists/jun-furuya-20261229.png",
-      "profile": "ピアニスト、作曲家。高校時代に渡米し、ボストンやニューヨークで演奏活動を始める。山梨県甲府市を拠点に演奏と指導を続け、2020年には全編即興による初のソロピアノ作品を発表。",
-      "website": "https://junfuruya.com/",
-      "instagram": "https://www.instagram.com/junfuruyamusic/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-04-24",
-          "event_title": "古谷淳トリオ",
-          "event_url": ""
-        }
-      ],
-      "instagram_source": "https://junfuruya.com/"
-    },
-    {
-      "id": "aaron-choulai",
-      "artist_name": "Aaron Choulai",
-      "artist_name_en": "Aaron Choulai",
-      "instrument": "Piano",
-      "photo": "assets/artists/aaron-choulai-20261229.png",
-      "profile": "パプアニューギニア出身の作曲家、ピアニスト、指揮者。東京藝術大学大学院で学び、東京の即興音楽シーンでも活動。ジャズ、ヒップホップ、即興音楽を横断し、オーストラリアとアジアの音楽祭・公演に作品を発表してきた。",
-      "website": "https://aaronchoulai.com/",
-      "instagram": "https://www.instagram.com/aaronchoulai/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-05-04",
-          "event_title": "Aaron Choulai Piano Solo Set",
-          "event_url": ""
-        }
-      ],
-      "instagram_source": "https://spincoaster.com/news/kojoe-aaron-choulai-ery-day-flo"
-    },
-    {
       "id": "takuya-nagami",
       "artist_name": "永見拓也",
       "artist_name_en": "Takuya Nagami",
@@ -293,125 +750,12 @@
       ]
     },
     {
-      "id": "masahide-haneda",
-      "artist_name": "羽田正英",
-      "artist_name_en": "Masahide Haneda",
-      "instrument": "Guitar",
-      "photo": "",
-      "profile": "ギタリスト。DOLPHINのライブやセッションにギターで出演。下記の出演履歴から、参加した公演を確認できます。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-09-03",
-          "event_title": "Open Groove Night Jam Session",
-          "event_url": ""
-        },
-        {
-          "date": "2026-08-06",
-          "event_title": "Open Groove Night Jam Session",
-          "event_url": ""
-        },
-        {
-          "date": "2026-07-02",
-          "event_title": "Open Groove Night Jam Session",
-          "event_url": ""
-        },
-        {
-          "date": "2026-06-04",
-          "event_title": "Open Groove Night Jam Session",
-          "event_url": ""
-        },
-        {
-          "date": "2026-05-07",
-          "event_title": "Open Groove Night Jam Session",
-          "event_url": ""
-        },
-        {
-          "date": "2026-04-02",
-          "event_title": "Open Groove Night Jam Session",
-          "event_url": ""
-        },
-        {
-          "date": "2026-03-05",
-          "event_title": "Open Groove Night Jam Session",
-          "event_url": ""
-        },
-        {
-          "date": "2026-02-05",
-          "event_title": "Open Groove Night Jam Session",
-          "event_url": ""
-        }
-      ]
-    },
-    {
-      "id": "ryo-ogihara",
-      "artist_name": "荻原亮",
-      "artist_name_en": "Ryo Ogihara",
-      "instrument": "Guitar",
-      "photo": "assets/artists/ryo-ogihara-20261229.png",
-      "profile": "ギタリスト。ジャズを軸に、ロック、ブルース、R&Bなどの影響も受ける。TOKUや鈴木勲のバンドに参加し、2011年にベーシスト坂本竜太とジャズファンクユニットDos Lunaを結成。",
-      "website": "",
-      "instagram": "https://www.instagram.com/ryoogihara/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-01-18",
-          "event_title": "荻原亮 Special Session",
-          "event_url": ""
-        },
-        {
-          "date": "2026-01-17",
-          "event_title": "荻原亮 Guitar & Ensemble Workshop",
-          "event_url": ""
-        }
-      ],
-      "instagram_source": "https://jazz.oleo.tokyo/artists/%E8%8D%BB%E5%8E%9F%E4%BA%AE"
-    },
-    {
-      "id": "takashi-sugawara",
-      "artist_name": "菅原高志",
-      "artist_name_en": "Takashi Sugawara",
-      "instrument": "Drums",
-      "photo": "assets/artists/takashi-sugawara-20261229.png",
-      "profile": "ジャズドラマー。自身のトリオやさまざまな編成で演奏し、サックス奏者の川嶋哲郎らとも共演。DOLPHINでは北陸ツアーなどに出演。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-02-20",
-          "event_title": "菅原高志 北陸Tour2026",
-          "event_url": ""
-        }
-      ]
-    },
-    {
-      "id": "taiko-kikuchi",
-      "artist_name": "菊池太光",
-      "artist_name_en": "Taiko Kikuchi",
-      "instrument": "Piano",
-      "photo": "",
-      "profile": "ジャズピアニスト。ベーシストの粟谷巧との共同企画や、楠井五月との共演などに参加。DOLPHINでの公演は下記の出演履歴から確認できます。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-08-07",
-          "event_title": "菊池太光 Live & Session",
-          "event_url": ""
-        }
-      ]
-    },
-    {
       "id": "shuma-midorikawa",
       "artist_name": "緑川柊麻",
       "artist_name_en": "Shuma Midorikawa",
       "instrument": "Drums",
       "photo": "",
-      "profile": "ドラマー。DOLPHINでは自身のカルテットを率いて出演したほか、鈴木千明カルテットにも参加した。",
+      "profile": "ドラマー。DOLPHINでは自身のカルテットを率いて出演したほか、鈴木千明カルテットにも参加した。金沢を拠点とする若手バンド「ジャズリーマン」でも活動する。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -421,50 +765,10 @@
           "event_title": "緑川柊麻 Quartet",
           "event_url": ""
         }
+      ],
+      "profile_source_urls": [
+        "https://jazzport-kanazawa.jp/events/jazzlyman-one-man-live-2027"
       ]
-    },
-    {
-      "id": "chiaki-suzuki",
-      "artist_name": "鈴木千明",
-      "artist_name_en": "Chiaki Suzuki",
-      "instrument": "Trumpet",
-      "photo": "",
-      "profile": "トランペット奏者。DOLPHINでは宮本葉月（ピアノ）、那須仁哉（ベース）、緑川柊麻（ドラム）とのカルテットでライブ＆セッションを行った。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-10-16",
-          "event_title": "鈴木千明 Live & Session",
-          "event_url": ""
-        }
-      ]
-    },
-    {
-      "id": "hikaru-toho",
-      "artist_name": "東保 光",
-      "artist_name_en": "Hikaru Toho",
-      "instrument": "Bass",
-      "photo": "assets/artists/hikaru-toho-20261229.png",
-      "profile": "ベーシスト、コントラバス奏者。1997年に奨学金を得てバークリー音楽大学へ留学。帰国後、山中千尋トリオやスガダイロートリオなどに参加。仙波清彦に師事して邦楽囃子を学び、ジャズの演奏と並行して、日本の伝統音楽にも活動の幅を広げている。",
-      "website": "https://pikasuke.exblog.jp/",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "masatsugu-hattori",
-      "artist_name": "服部正嗣",
-      "artist_name_en": "Masatsugu Hattori",
-      "instrument": "Drums",
-      "photo": "",
-      "profile": "ドラマー。スガダイロートリオのメンバーとして活動し、2014年には同トリオで『題名のない音楽会』に出演。ソロやアンビエント編成でも演奏するほか、ツィンマーマン『ある若き詩人のためのレクイエム』の日本初演に参加するなど、即興演奏から現代音楽まで幅広く活動している。",
-      "website": "",
-      "instagram": "https://www.instagram.com/hattori_covert/",
-      "youtube": "",
-      "appearances": [],
-      "instagram_source": "https://www.pixnoy.com/de/profile/hattori_covert/"
     },
     {
       "id": "yuji-sakurai",
@@ -666,7 +970,7 @@
       "artist_name_en": "",
       "instrument": "Piano",
       "photo": "",
-      "profile": "ピアニスト。DOLPHINの公演「祝！卒業 卒業ライブ＆セッション\"New Beginnings!\"」に演奏で参加。",
+      "profile": "ピアニスト。DOLPHINの公演「祝！卒業 卒業ライブ＆セッション\"New Beginnings!\"」に演奏で参加。石川ジャズ研カルテットのメンバーとして野々市市のカレッジ・ジャズ・リーグに出演。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -681,44 +985,9 @@
           "event_title": "Saturday Jam Session 1",
           "event_url": "/events/2026-02-07_legacy-41acceb6fb/"
         }
-      ]
-    },
-    {
-      "id": "artist-1be3015a1af",
-      "artist_name": "Ami",
-      "artist_name_en": "Ami",
-      "instrument": "Bass",
-      "photo": "",
-      "profile": "ベーシスト。DOLPHINの公演「Saturday Jam Session 1」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-07-04",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-07-04_legacy-69ea151ade/"
-        },
-        {
-          "date": "2026-06-06",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-06-06_legacy-cddf81d4ec/"
-        },
-        {
-          "date": "2026-05-01",
-          "event_title": "GW Special Session",
-          "event_url": "/events/2026-05-01_legacy-895fa5214f/"
-        },
-        {
-          "date": "2026-04-04",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-04-04_legacy-7d4e513cdd/"
-        },
-        {
-          "date": "2026-02-07",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-02-07_legacy-41acceb6fb/"
-        }
+      ],
+      "profile_source_urls": [
+        "https://www.city.nonoichi.lg.jp/uploaded/attachment/34004.pdf"
       ]
     },
     {
@@ -755,7 +1024,7 @@
       "artist_name_en": "",
       "instrument": "Sax",
       "photo": "",
-      "profile": "サックス奏者。DOLPHINの公演「菅原高志北陸Tour2026 -All That Jazz!-」に演奏で参加。",
+      "profile": "サックス奏者。DOLPHINの公演「菅原高志北陸Tour2026 -All That Jazz!-」に演奏で参加。金沢ジャズストリートでMario’s Sax Ensembleに参加。MPCスクールのサックス講師として、アンサンブルの指導も行う。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -765,6 +1034,10 @@
           "event_title": "菅原高志北陸Tour2026 -All That Jazz!-",
           "event_url": "/events/2026-02-20_legacy-8f661ab667/"
         }
+      ],
+      "profile_source_urls": [
+        "https://kanazawa-jazzstreet.jp/2026/08/05/marios-sax-ensemble/",
+        "https://school.mpc-web.jp/blog/ishikawa/%E7%9F%B3%E5%B7%9D%E7%9C%8C%E3%81%A7%E3%82%B5%E3%83%83%E3%82%AF%E3%82%B9%E3%83%AC%E3%83%83%E3%82%B9%E3%83%B3%E3%81%AA%E3%82%89-mpc%E3%82%B9%E3%82%AF%E3%83%BC%E3%83%AB/"
       ]
     },
     {
@@ -825,139 +1098,6 @@
           "date": "2026-02-20",
           "event_title": "菅原高志北陸Tour2026 -All That Jazz!-",
           "event_url": "/events/2026-02-20_legacy-8f661ab667/"
-        }
-      ]
-    },
-    {
-      "id": "masayasu-tsuboguchi",
-      "artist_name": "坪口昌恭",
-      "artist_name_en": "Masayasu Tsuboguchi",
-      "instrument": "Piano",
-      "photo": "assets/artists/masayasu-tsuboguchi-20261229.png",
-      "profile": "ピアニスト、キーボーディスト。自身のトリオMⅢなどで、ジャズの即興と電子音楽を交差させる活動を展開。",
-      "website": "",
-      "instagram": "https://www.instagram.com/masayasu_tzboguchi/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-02-23",
-          "event_title": "Special Workshop“Bebop to Nu-Jazz”- From Barry Harris to Robert Glasper -",
-          "event_url": "/events/2026-02-23_legacy-de85cf7982/"
-        },
-        {
-          "date": "2026-02-22",
-          "event_title": "Nakayama Tomo Special Birthday Session",
-          "event_url": "/events/2026-02-22_legacy-f505c9a1d9/"
-        }
-      ],
-      "instagram_source": "https://bookandbeer.com/event/20230331_kcm/",
-      "event_name_aliases": [
-        "坪口昌恭 etc."
-      ]
-    },
-    {
-      "id": "artist-41dd192dc6f",
-      "artist_name": "吉田茉莉花",
-      "artist_name_en": "",
-      "instrument": "Sax",
-      "photo": "",
-      "profile": "サックス奏者。DOLPHINの公演「Not Saturday Jam Session」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-12-04",
-          "event_title": "Not Saturday Jam Session",
-          "event_url": "/events/2026-12-05_legacy-b917c90b19/"
-        },
-        {
-          "date": "2026-10-10",
-          "event_title": "ABEma Special LIVE and SESSION",
-          "event_url": "/events/2026-10-10_legacy-67df69dc7c/"
-        },
-        {
-          "date": "2026-10-03",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-10-03_legacy-e6cea4b32b/"
-        },
-        {
-          "date": "2026-08-01",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-08-01_legacy-a13adc2927/"
-        },
-        {
-          "date": "2026-07-04",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-07-04_legacy-69ea151ade/"
-        },
-        {
-          "date": "2026-06-27",
-          "event_title": "Tribute to Benny Golson",
-          "event_url": "/events/2026-06-27_legacy-ba5bc5800f/"
-        },
-        {
-          "date": "2026-05-01",
-          "event_title": "GW Special Session",
-          "event_url": "/events/2026-05-01_legacy-895fa5214f/"
-        },
-        {
-          "date": "2026-04-04",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-04-04_legacy-7d4e513cdd/"
-        },
-        {
-          "date": "2026-03-07",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-03-07_legacy-3ed8229c16/"
-        }
-      ]
-    },
-    {
-      "id": "artist-6da7e50973e",
-      "artist_name": "増田勇人",
-      "artist_name_en": "",
-      "instrument": "Guitar",
-      "photo": "",
-      "profile": "ギタリスト。DOLPHINの公演「Sounds Demo / After Session」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-10-31",
-          "event_title": "Sounds Demo / After Session",
-          "event_url": "/events/2026-10-31_sounds-demo-after-session/"
-        },
-        {
-          "date": "2026-08-15",
-          "event_title": "Odd Pulse Quartet Tribute to Ofri Nehemya",
-          "event_url": "/events/2026-08-15_legacy-3166a80ca1/"
-        },
-        {
-          "date": "2026-08-01",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-08-01_legacy-a13adc2927/"
-        },
-        {
-          "date": "2026-05-01",
-          "event_title": "GW Special Session",
-          "event_url": "/events/2026-05-01_legacy-895fa5214f/"
-        },
-        {
-          "date": "2026-04-04",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-04-04_legacy-7d4e513cdd/"
-        },
-        {
-          "date": "2026-03-22",
-          "event_title": "Tribute to Pat Metheny Live&Session",
-          "event_url": "/events/2026-03-22_legacy-6da8a095ca/"
-        },
-        {
-          "date": "2026-03-07",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-03-07_legacy-3ed8229c16/"
         }
       ]
     },
@@ -1078,30 +1218,12 @@
       ]
     },
     {
-      "id": "artist-2d033dd4784",
-      "artist_name": "西村涼太",
-      "artist_name_en": "",
-      "instrument": "Drums",
-      "photo": "",
-      "profile": "ドラマー。DOLPHINの公演「Saturday Jam Session 1」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-03-07",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-03-07_legacy-3ed8229c16/"
-        }
-      ]
-    },
-    {
       "id": "artist-a52695c2573",
       "artist_name": "清水徹也",
       "artist_name_en": "",
       "instrument": "Bass",
       "photo": "",
-      "profile": "ベーシスト。DOLPHINの公演「祝！卒業 卒業ライブ＆セッション\"New Beginnings!\"」に演奏で参加。",
+      "profile": "ベーシスト。DOLPHINの公演「祝！卒業 卒業ライブ＆セッション\"New Beginnings!\"」に演奏で参加。金沢工業大学の軽音楽部MAJOではジャズのカルテットなどで演奏。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -1111,6 +1233,9 @@
           "event_title": "祝！卒業 卒業ライブ＆セッション\"New Beginnings!\"",
           "event_url": "/events/2026-03-18_legacy-fe04a03a65/"
         }
+      ],
+      "profile_source_urls": [
+        "https://www2.kanazawa-it.ac.jp/majo/bands.html"
       ]
     },
     {
@@ -1119,7 +1244,7 @@
       "artist_name_en": "",
       "instrument": "Guitar",
       "photo": "",
-      "profile": "ギタリスト。金沢JAZZ連盟主催の「ジャズゲート」に、オルガンジャズの編成や「ウナマス」で出演。DOLPHINでは「Tribute to Miles Davis」に参加。",
+      "profile": "ギタリスト。金沢JAZZ連盟主催の「ジャズゲート」に、オルガンジャズの編成や「ウナマス」で出演。DOLPHINでは「Tribute to Miles Davis」に参加。濱西公博、川東優紀とのトリオでも演奏し、ジャズの指導も行う。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -1139,6 +1264,10 @@
           "event_title": "Hybrid Jazz Night",
           "event_url": "/events/2026-03-27_legacy-c3700d724e/"
         }
+      ],
+      "profile_source_urls": [
+        "https://kanazawajazz.org/jazzday2021.html",
+        "https://www.kanazawajazz.org/jazzgate16/index.html"
       ]
     },
     {
@@ -1180,73 +1309,12 @@
       ]
     },
     {
-      "id": "artist-f75b1b53f49",
-      "artist_name": "工藤精",
-      "artist_name_en": "",
-      "instrument": "Bass",
-      "photo": "",
-      "profile": "ベーシスト。DOLPHINの公演「古谷淳トリオ」に演奏で参加。",
-      "website": "",
-      "instagram": "https://www.instagram.com/showgunfamily65/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-04-24",
-          "event_title": "古谷淳トリオ",
-          "event_url": "/events/2026-04-24_legacy-5543541a60/"
-        }
-      ],
-      "instagram_source": "https://www.cottonclubjapan.co.jp/jp/sp/artists/saigenji/"
-    },
-    {
-      "id": "ko-omura",
-      "artist_name": "大村亘",
-      "artist_name_en": "Ko Omura",
-      "instrument": "Drums",
-      "photo": "assets/artists/ko-omura-20261229.png",
-      "profile": "ドラマー、タブラ奏者。シドニーでジャズを学び、北インドの打楽器タブラをヨーゲシュ・サムシに師事。ギタリストのデイヴィ・ムーニーとの共同名義で『Benign Strangers』などを発表。DOLPHINでは古谷淳トリオに出演。",
-      "website": "https://kojazz0829.wixsite.com/1981/about-1-c1r5k",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-06-28",
-          "event_title": "Rhythm Workshop",
-          "event_url": "/events/2026-06-28_legacy-ca0767d750/"
-        },
-        {
-          "date": "2026-04-24",
-          "event_title": "古谷淳トリオ",
-          "event_url": "/events/2026-04-24_legacy-5543541a60/"
-        }
-      ]
-    },
-    {
-      "id": "artist-3f37659e395",
-      "artist_name": "中村達也",
-      "artist_name_en": "",
-      "instrument": "Drums",
-      "photo": "assets/artists/artist-3f37659e395-20261229.png",
-      "profile": "ドラマー。DOLPHINの公演「赤斬月」に演奏で参加。",
-      "website": "",
-      "instagram": "https://www.instagram.com/tatsuy_amigo/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-05-02",
-          "event_title": "赤斬月",
-          "event_url": "/events/2026-05-02_legacy-e04efa6aaf/"
-        }
-      ],
-      "instagram_source": "https://shinshoga-museum.com/news/240602_live"
-    },
-    {
       "id": "artist-8c064b18831",
       "artist_name": "KAZU",
       "artist_name_en": "KAZU",
       "instrument": "Vocal",
       "photo": "",
-      "profile": "ボーカリスト。DOLPHINの公演「Tribute to Anita O'Day」にボーカルで参加。",
+      "profile": "ボーカリスト。DOLPHINの公演「Tribute to Anita O'Day」にボーカルで参加。教会音楽の合唱やゴスペルクワイアーを経て、スタンダードジャズ、ラテン、ポップスなどを石川県内外で歌う。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -1256,6 +1324,10 @@
           "event_title": "Tribute to Anita O'Day",
           "event_url": "/events/2026-05-09_legacy-cdbf275c70/"
         }
+      ],
+      "profile_source_urls": [
+        "https://plus-music-kanazawa.com/teacher/",
+        "https://wowkanazawastay.com/news/live/935/"
       ]
     },
     {
@@ -1287,7 +1359,7 @@
       "artist_name_en": "",
       "instrument": "Bass",
       "photo": "",
-      "profile": "ベーシスト。DOLPHINの公演「ABEma Special LIVE and SESSION」に演奏で参加。",
+      "profile": "ベーシスト。DOLPHINの公演「ABEma Special LIVE and SESSION」に演奏で参加。河崎千鶴、山田秀二とのピアノトリオ「ちづけんBAND」で演奏。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -1302,29 +1374,9 @@
           "event_title": "Tribute to Anita O'Day",
           "event_url": "/events/2026-05-09_legacy-cdbf275c70/"
         }
-      ]
-    },
-    {
-      "id": "artist-367206cf187",
-      "artist_name": "MOJO ODA",
-      "artist_name_en": "MOJO ODA",
-      "instrument": "Guitar",
-      "photo": "",
-      "profile": "ギタリスト。DOLPHINの公演「B. Slope」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-11-13",
-          "event_title": "B. Slope",
-          "event_url": "/events/2026-11-13_legacy-54c9cb6b6b/"
-        },
-        {
-          "date": "2026-05-29",
-          "event_title": "JAZZ TONIGHT",
-          "event_url": "/events/2026-05-29_legacy-de572348e2/"
-        }
+      ],
+      "profile_source_urls": [
+        "https://share-kanazawa.com/wp/mock_event/date/2014/11/"
       ]
     },
     {
@@ -1351,7 +1403,7 @@
       "artist_name_en": "",
       "instrument": "Bass",
       "photo": "",
-      "profile": "ベーシスト。同志社大学のジャズビッグバンド「ザ・サード・ハードオーケストラ」でジャズに取り組む。金沢でベースを指導し、DOLPHINでは「JAZZ TONIGHT」に出演。",
+      "profile": "ベーシスト。同志社大学のジャズビッグバンド「ザ・サード・ハードオーケストラ」でジャズに取り組む。北陸でベースを指導し、DOLPHINでは「JAZZ TONIGHT」に出演。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -1361,24 +1413,9 @@
           "event_title": "JAZZ TONIGHT",
           "event_url": "/events/2026-05-29_legacy-de572348e2/"
         }
-      ]
-    },
-    {
-      "id": "artist-1204eb61dcd",
-      "artist_name": "久保幹尚",
-      "artist_name_en": "",
-      "instrument": "Guitar",
-      "photo": "",
-      "profile": "ギタリスト。DOLPHINの公演「Mikio Kawashima Birthday Live&Session」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-05-30",
-          "event_title": "Mikio Kawashima Birthday Live&Session",
-          "event_url": "/events/2026-05-30_legacy-97fad6cf65/"
-        }
+      ],
+      "profile_source_urls": [
+        "https://music-labo-k.com/teacher/takeda.html"
       ]
     },
     {
@@ -1387,7 +1424,7 @@
       "artist_name_en": "",
       "instrument": "Drums",
       "photo": "",
-      "profile": "ドラマー。DOLPHINの公演「Mikio Kawashima Birthday Live&Session」に演奏で参加。",
+      "profile": "ドラマー。DOLPHINの公演「Mikio Kawashima Birthday Live&Session」に演奏で参加。菅沼孝三に師事し、声楽を学んだ経験も持つ。石川県内でドラムの指導と演奏活動を行う。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -1397,26 +1434,10 @@
           "event_title": "Mikio Kawashima Birthday Live&Session",
           "event_url": "/events/2026-05-30_legacy-97fad6cf65/"
         }
-      ]
-    },
-    {
-      "id": "artist-ee6e305e982",
-      "artist_name": "Yukari Kawada",
-      "artist_name_en": "Yukari Kawada",
-      "instrument": "Vocal",
-      "photo": "assets/artists/artist-ee6e305e982-20261229.jpg",
-      "profile": "ボーカリスト。ゴスペルクワイア「K-Wish」のメンバーで、ディレクションにも携わる。ダンスや美術を交えた展示・公演の音楽も担当。DOLPHINでは「Odd Pulse Lab」に出演。",
-      "website": "",
-      "instagram": "https://www.instagram.com/yukarikawada/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-06-25",
-          "event_title": "Odd Pulse Lab",
-          "event_url": "/events/2026-06-25_legacy-789be84bef/"
-        }
       ],
-      "instagram_source": "https://www.aubade.or.jp/static/workshop/community_arts2026/"
+      "profile_source_urls": [
+        "https://school.mpc-web.jp/blog/ishikawa/drum202407/"
+      ]
     },
     {
       "id": "artist-f64da6887ad",
@@ -1465,7 +1486,7 @@
       "artist_name_en": "",
       "instrument": "Bass",
       "photo": "",
-      "profile": "ベーシスト。DOLPHINの公演「Saturday Jam Session 1」に演奏で参加。",
+      "profile": "ベーシスト。DOLPHINの公演「Saturday Jam Session 1」に演奏で参加。金沢を拠点とする若手バンド「ジャズリーマン」でも活動する。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -1495,6 +1516,9 @@
           "event_title": "Tribute to Benny Golson",
           "event_url": "/events/2026-06-27_legacy-ba5bc5800f/"
         }
+      ],
+      "profile_source_urls": [
+        "https://jazzport-kanazawa.jp/events/jazzlyman-one-man-live-2027"
       ]
     },
     {
@@ -1521,7 +1545,7 @@
       "artist_name_en": "",
       "instrument": "Piano",
       "photo": "",
-      "profile": "ピアニスト。福井で活動する「榎園カルテット」のメンバーとして、2026年の金沢ジャズストリートに出演。DOLPHINでは「Balloon vine Trio」に参加。",
+      "profile": "ピアニスト。福井で活動する「榎園カルテット」のメンバーとして、2026年の金沢ジャズストリートに出演。DOLPHINでは「Balloon vine Trio」に参加。福井ジャズフェスの企画運営にも携わる。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -1536,6 +1560,9 @@
           "event_title": "Saturday Jam Session 1",
           "event_url": "/events/2026-07-04_legacy-69ea151ade/"
         }
+      ],
+      "profile_source_urls": [
+        "https://kanazawa-jazzstreet.jp/2026/08/04/enokizono-quartet/"
       ]
     },
     {
@@ -1590,46 +1617,6 @@
           "event_title": "Tribute to Miles Davis",
           "event_url": "/events/2026-07-24_legacy-93a0557c22/"
         }
-      ]
-    },
-    {
-      "id": "artist-7c90e4eff72",
-      "artist_name": "岡本勝之",
-      "artist_name_en": "",
-      "instrument": "Bass",
-      "photo": "",
-      "profile": "ベーシスト。DOLPHINの公演「Tribute to Miles Davis」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-07-24",
-          "event_title": "Tribute to Miles Davis",
-          "event_url": "/events/2026-07-24_legacy-93a0557c22/"
-        }
-      ]
-    },
-    {
-      "id": "artist-635027df27a",
-      "artist_name": "Kaede Nishita",
-      "artist_name_en": "",
-      "instrument": "Piano",
-      "photo": "",
-      "profile": "ピアニスト。加賀依緑園の演奏会でジャズの楽曲を演奏。DOLPHINではSaturday Jam Session 1に出演。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-08-01",
-          "event_title": "Saturday Jam Session 1",
-          "event_url": "/events/2026-08-01_legacy-a13adc2927/"
-        }
-      ],
-      "event_display_name": "Kaede Nishita",
-      "event_name_aliases": [
-        "西田楓"
       ]
     },
     {
@@ -1705,6 +1692,603 @@
       ]
     },
     {
+      "id": "artist-570f25c6b79",
+      "artist_name": "Vaughan Hughes",
+      "artist_name_en": "Vaughan Hughes",
+      "instrument": "Violin",
+      "photo": "assets/artists/artist-570f25c6b79-20261229.jpg",
+      "profile": "バイオリン奏者。DOLPHINの公演「Stephane Grappelli Tribute Live」に演奏で参加。オーストラリア・シドニー出身。ニューキャッスル大学大学院を修了し、オーケストラや室内楽、ジャズなど幅広い演奏活動を行う。オーケストラ・アンサンブル金沢にも在籍。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-09-25",
+          "event_title": "Stephane Grappelli Tribute Live",
+          "event_url": "/events/2026-09-25_legacy-403238edb9/"
+        }
+      ],
+      "event_name_aliases": [
+        "Vl. Vaughan Hughes"
+      ],
+      "profile_source_urls": [
+        "https://kanazawa-jazzstreet.jp/2026/08/31/vaughan-hughes-trio/",
+        "https://www.library.pref.ishikawa.lg.jp/file/5226.pdf"
+      ]
+    },
+    {
+      "id": "artist-7632e6db187",
+      "artist_name": "川北隆博",
+      "artist_name_en": "",
+      "instrument": "Drums",
+      "photo": "",
+      "profile": "ドラマー。DOLPHINの公演「ABEma Special LIVE and SESSION」に演奏で参加。カホン奏者としても活動し、石川県内のライブでジャズやロック、ソウルなど幅広いジャンルの演奏に取り組んできた。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-10-10",
+          "event_title": "ABEma Special LIVE and SESSION",
+          "event_url": "/events/2026-10-10_legacy-67df69dc7c/"
+        }
+      ],
+      "profile_source_urls": [
+        "https://www.e-osc.co.jp/hiroba/station/12th/station12th.pdf#page=2",
+        "https://wowkanazawastay.com/news/live/1168/"
+      ]
+    },
+    {
+      "id": "artist-ee3efa6bc3f",
+      "artist_name": "大谷俊久",
+      "artist_name_en": "",
+      "instrument": "Sax",
+      "photo": "",
+      "profile": "サックス奏者。2026年の金沢ジャズストリートで「興津エリザベス和美バンド」に参加。DOLPHINでは「B. Slope」に出演。金沢発のコーラスグループVOX OF JOYでサックスを担当。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "event_title": "B. Slope",
+          "event_url": "/events/2026-11-13_legacy-54c9cb6b6b/"
+        }
+      ],
+      "profile_source_urls": [
+        "https://www.tunecore.co.jp/artists/VOX-OF-JOY",
+        "https://kanazawa-jazzstreet.jp/2026/08/05/okitsu-elizabeth-kazumi-band/"
+      ]
+    },
+    {
+      "id": "artist-45208cb5755",
+      "artist_name": "伊藤昇",
+      "artist_name_en": "",
+      "instrument": "Drums",
+      "photo": "",
+      "profile": "ドラマー。2026年の金沢ジャズストリートでは「Etsuko＆The WholeTones」のドラムを担当。DOLPHINでは「B. Slope」に出演。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "event_title": "B. Slope",
+          "event_url": "/events/2026-11-13_legacy-54c9cb6b6b/"
+        }
+      ]
+    },
+    {
+      "id": "artist-26fc58c04c8",
+      "artist_name": "帆苅拓哉",
+      "artist_name_en": "",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "ベーシスト。2026年の金沢ジャズストリートに「榎園カルテット」で出演。DOLPHINでは「Balloon vine Trio」に参加。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-11-28",
+          "event_title": "Balloon vine Trio",
+          "event_url": "/events/2026-11-28_balloon-vine-trio/"
+        }
+      ]
+    },
+    {
+      "id": "artist-40906776baf",
+      "artist_name": "榎園大熙",
+      "artist_name_en": "",
+      "instrument": "Drums",
+      "photo": "",
+      "profile": "ドラマー。自身の「榎園カルテット」で2026年の金沢ジャズストリートに出演。DOLPHINでは学生企画「学ジャム」のホストを務める。福井大学ジャズ研究会を創設し、福井ジャズフェス実行委員として企画にも携わる。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "event_title": "学ジャム Vol.1",
+          "event_url": "/events/2026-11-27_gakujam/"
+        }
+      ],
+      "profile_source_urls": [
+        "https://kanazawa-jazzstreet.jp/2026/08/04/enokizono-quartet/"
+      ]
+    },
+    {
+      "id": "artist-861b013c024",
+      "artist_name": "佐藤仁紀",
+      "artist_name_en": "",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "ピアニスト。DOLPHINの公演「学ジャム Vol.1」に演奏で参加。クインテット「Obsessed with the moment」のメンバーとして金沢ジャズストリートに出演。DOLPHINの学ジャムでもホストを務める。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-11-27",
+          "event_title": "学ジャム Vol.1",
+          "event_url": "/events/2026-11-27_gakujam/"
+        }
+      ],
+      "profile_source_urls": [
+        "https://kanazawa-jazzstreet.jp/2026/08/04/obsessed-with-the-moment/",
+        "https://www.bardolphin-kanazawa.com/events/2026-12-18_gakujam-vol-2/"
+      ]
+    },
+    {
+      "id": "artist-1f29b5afc5d",
+      "artist_name": "安藤佳大",
+      "artist_name_en": "",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "ピアニスト。DOLPHINでは自身のピアノトリオによる「See you again、ANDO」に出演。金沢JAZZ連盟の公演では「ウナマス」のピアノを担当。埼玉県出身。大学時代にビッグバンドとモダンジャズ研究会で演奏し、2020年に富山へ移る。ジャズやラテンなど幅広く北陸で活動。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-12-05",
+          "event_title": "See you again、ANDO",
+          "event_url": "/events/2026-12-05_see-you-again-ando/"
+        }
+      ],
+      "profile_source_urls": [
+        "https://wowkanazawastay.com/artist/",
+        "https://www.unazuki-selene.com/news/2026/11/16/12558/"
+      ]
+    },
+    {
+      "id": "artist-appearance-20261222-10",
+      "artist_name": "すぎせの",
+      "artist_name_en": "",
+      "instrument": "Vocal",
+      "photo": "",
+      "profile": "金沢市出身のシンガーソングライター。2021年からソロ活動を開始し、2023年に初のシングル『深愛』を発表。弾き語りや楽曲制作、CM楽曲提供にも取り組む。",
+      "website": "",
+      "instagram": "https://www.instagram.com/sugiseno_cava/",
+      "youtube": "https://www.youtube.com/channel/UCCzDdpVOIT9aF31q1rd-4uQ",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.tunecore.co.jp/artists/sugiseno",
+        "https://eplus.jp/sf/word/0000165757"
+      ]
+    },
+    {
+      "id": "artist-appearance-20270120-13",
+      "artist_name": "楓太",
+      "artist_name_en": "",
+      "instrument": "Guitar",
+      "photo": "assets/artists/artist-appearance-20270120-13-20261229.jpg",
+      "profile": "金沢市出身のギタリスト・ソングライター。アコースティックギターの弾き語りからエレキギターまで手がけ、北陸発のバンド「ZASH!!!」でも活動する。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.tunecore.co.jp/artists/Futa?lang=ja",
+        "https://www.pon-polo-pooh.com/school.html"
+      ]
+    },
+    {
+      "id": "artist-appearance-20270224-14",
+      "artist_name": "鳥内 海治志",
+      "artist_name_en": "",
+      "instrument": "Guitar",
+      "photo": "",
+      "profile": "ギタリスト。尚美ミュージックカレッジ専門学校を卒業し、金沢を中心にライブ・セッションで活動。島村楽器のギター講師も務める。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.shimamura.co.jp/lesson/search/teachersrch.php?scd=175&teacherid=98157"
+      ]
+    },
+    {
+      "id": "artist-appearance-20261225-15",
+      "artist_name": "岩崎久美子",
+      "artist_name_en": "",
+      "instrument": "Vocal",
+      "photo": "",
+      "profile": "金沢のジャズライブで活動するボーカリスト。",
+      "website": "",
+      "instagram": "https://www.instagram.com/iwasakikumikojazz/",
+      "youtube": "",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://wowkanazawastay.com/news/live/1174/"
+      ]
+    },
+    {
+      "id": "artist-appearance-20261228-16",
+      "artist_name": "居村 猛",
+      "artist_name_en": "",
+      "instrument": "Guitar",
+      "photo": "",
+      "profile": "ギタリスト。首都圏での活動を経て、北陸を中心にジャズ、ロック、フュージョンなど幅広いジャンルで演奏する。ギター講師としても活動。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://wowkanazawastay.com/artist/",
+        "https://school.mpc-web.jp/blog/ishikawa/guiter_2024/"
+      ]
+    },
+    {
+      "id": "artist-appearance-20270205-20",
+      "artist_name": "佐藤千春",
+      "artist_name_en": "",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "ピアニスト。金沢のジャズライブやセッション、ホテルのラウンジ演奏などで活動する。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [],
+      "profile_source_urls": [
+        "https://wowkanazawastay.com/artist/",
+        "https://share-kanazawa.com/wp/mock_event/date/2014/12/"
+      ]
+    },
+    {
+      "id": "masahide-haneda",
+      "artist_name": "羽田正英",
+      "artist_name_en": "Masahide Haneda",
+      "instrument": "Guitar",
+      "photo": "",
+      "profile": "ギタリスト。DOLPHINのライブやセッションにギターで出演。下記の出演履歴から、参加した公演を確認できます。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-09-03",
+          "event_title": "Open Groove Night Jam Session",
+          "event_url": ""
+        },
+        {
+          "date": "2026-08-06",
+          "event_title": "Open Groove Night Jam Session",
+          "event_url": ""
+        },
+        {
+          "date": "2026-07-02",
+          "event_title": "Open Groove Night Jam Session",
+          "event_url": ""
+        },
+        {
+          "date": "2026-06-04",
+          "event_title": "Open Groove Night Jam Session",
+          "event_url": ""
+        },
+        {
+          "date": "2026-05-07",
+          "event_title": "Open Groove Night Jam Session",
+          "event_url": ""
+        },
+        {
+          "date": "2026-04-02",
+          "event_title": "Open Groove Night Jam Session",
+          "event_url": ""
+        },
+        {
+          "date": "2026-03-05",
+          "event_title": "Open Groove Night Jam Session",
+          "event_url": ""
+        },
+        {
+          "date": "2026-02-05",
+          "event_title": "Open Groove Night Jam Session",
+          "event_url": ""
+        }
+      ]
+    },
+    {
+      "id": "chiaki-suzuki",
+      "artist_name": "鈴木千明",
+      "artist_name_en": "Chiaki Suzuki",
+      "instrument": "Trumpet",
+      "photo": "",
+      "profile": "トランペット奏者。DOLPHINでは宮本葉月（ピアノ）、那須仁哉（ベース）、緑川柊麻（ドラム）とのカルテットでライブ＆セッションを行った。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-10-16",
+          "event_title": "鈴木千明 Live & Session",
+          "event_url": ""
+        }
+      ]
+    },
+    {
+      "id": "artist-1be3015a1af",
+      "artist_name": "Ami",
+      "artist_name_en": "Ami",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "ベーシスト。DOLPHINの公演「Saturday Jam Session 1」に演奏で参加。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-07-04",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-07-04_legacy-69ea151ade/"
+        },
+        {
+          "date": "2026-06-06",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-06-06_legacy-cddf81d4ec/"
+        },
+        {
+          "date": "2026-05-01",
+          "event_title": "GW Special Session",
+          "event_url": "/events/2026-05-01_legacy-895fa5214f/"
+        },
+        {
+          "date": "2026-04-04",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-04-04_legacy-7d4e513cdd/"
+        },
+        {
+          "date": "2026-02-07",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-02-07_legacy-41acceb6fb/"
+        }
+      ]
+    },
+    {
+      "id": "artist-41dd192dc6f",
+      "artist_name": "吉田茉莉花",
+      "artist_name_en": "",
+      "instrument": "Sax",
+      "photo": "",
+      "profile": "サックス奏者。DOLPHINの公演「Not Saturday Jam Session」に演奏で参加。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-12-04",
+          "event_title": "Not Saturday Jam Session",
+          "event_url": "/events/2026-12-05_legacy-b917c90b19/"
+        },
+        {
+          "date": "2026-10-10",
+          "event_title": "ABEma Special LIVE and SESSION",
+          "event_url": "/events/2026-10-10_legacy-67df69dc7c/"
+        },
+        {
+          "date": "2026-10-03",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-10-03_legacy-e6cea4b32b/"
+        },
+        {
+          "date": "2026-08-01",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-08-01_legacy-a13adc2927/"
+        },
+        {
+          "date": "2026-07-04",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-07-04_legacy-69ea151ade/"
+        },
+        {
+          "date": "2026-06-27",
+          "event_title": "Tribute to Benny Golson",
+          "event_url": "/events/2026-06-27_legacy-ba5bc5800f/"
+        },
+        {
+          "date": "2026-05-01",
+          "event_title": "GW Special Session",
+          "event_url": "/events/2026-05-01_legacy-895fa5214f/"
+        },
+        {
+          "date": "2026-04-04",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-04-04_legacy-7d4e513cdd/"
+        },
+        {
+          "date": "2026-03-07",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-03-07_legacy-3ed8229c16/"
+        }
+      ]
+    },
+    {
+      "id": "artist-6da7e50973e",
+      "artist_name": "増田勇人",
+      "artist_name_en": "",
+      "instrument": "Guitar",
+      "photo": "",
+      "profile": "ギタリスト。DOLPHINの公演「Sounds Demo / After Session」に演奏で参加。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-10-31",
+          "event_title": "Sounds Demo / After Session",
+          "event_url": "/events/2026-10-31_sounds-demo-after-session/"
+        },
+        {
+          "date": "2026-08-15",
+          "event_title": "Odd Pulse Quartet Tribute to Ofri Nehemya",
+          "event_url": "/events/2026-08-15_legacy-3166a80ca1/"
+        },
+        {
+          "date": "2026-08-01",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-08-01_legacy-a13adc2927/"
+        },
+        {
+          "date": "2026-05-01",
+          "event_title": "GW Special Session",
+          "event_url": "/events/2026-05-01_legacy-895fa5214f/"
+        },
+        {
+          "date": "2026-04-04",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-04-04_legacy-7d4e513cdd/"
+        },
+        {
+          "date": "2026-03-22",
+          "event_title": "Tribute to Pat Metheny Live&Session",
+          "event_url": "/events/2026-03-22_legacy-6da8a095ca/"
+        },
+        {
+          "date": "2026-03-07",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-03-07_legacy-3ed8229c16/"
+        }
+      ]
+    },
+    {
+      "id": "artist-2d033dd4784",
+      "artist_name": "西村涼太",
+      "artist_name_en": "",
+      "instrument": "Drums",
+      "photo": "",
+      "profile": "ドラマー。DOLPHINの公演「Saturday Jam Session 1」に演奏で参加。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-03-07",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-03-07_legacy-3ed8229c16/"
+        }
+      ]
+    },
+    {
+      "id": "artist-367206cf187",
+      "artist_name": "MOJO ODA",
+      "artist_name_en": "MOJO ODA",
+      "instrument": "Guitar",
+      "photo": "",
+      "profile": "ギタリスト。DOLPHINの公演「B. Slope」に演奏で参加。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-11-13",
+          "event_title": "B. Slope",
+          "event_url": "/events/2026-11-13_legacy-54c9cb6b6b/"
+        },
+        {
+          "date": "2026-05-29",
+          "event_title": "JAZZ TONIGHT",
+          "event_url": "/events/2026-05-29_legacy-de572348e2/"
+        }
+      ]
+    },
+    {
+      "id": "artist-1204eb61dcd",
+      "artist_name": "久保幹尚",
+      "artist_name_en": "",
+      "instrument": "Guitar",
+      "photo": "",
+      "profile": "ギタリスト。DOLPHINの公演「Mikio Kawashima Birthday Live&Session」に演奏で参加。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-05-30",
+          "event_title": "Mikio Kawashima Birthday Live&Session",
+          "event_url": "/events/2026-05-30_legacy-97fad6cf65/"
+        }
+      ]
+    },
+    {
+      "id": "artist-ee6e305e982",
+      "artist_name": "Yukari Kawada",
+      "artist_name_en": "Yukari Kawada",
+      "instrument": "Vocal",
+      "photo": "assets/artists/artist-ee6e305e982-20261229.jpg",
+      "profile": "ボーカリスト。ゴスペルクワイア「K-Wish」のメンバーで、ディレクションにも携わる。ダンスや美術を交えた展示・公演の音楽も担当。DOLPHINでは「Odd Pulse Lab」に出演。",
+      "website": "",
+      "instagram": "https://www.instagram.com/yukarikawada/",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-06-25",
+          "event_title": "Odd Pulse Lab",
+          "event_url": "/events/2026-06-25_legacy-789be84bef/"
+        }
+      ],
+      "instagram_source": "https://www.aubade.or.jp/static/workshop/community_arts2026/"
+    },
+    {
+      "id": "artist-7c90e4eff72",
+      "artist_name": "岡本勝之",
+      "artist_name_en": "",
+      "instrument": "Bass",
+      "photo": "",
+      "profile": "ベーシスト。DOLPHINの公演「Tribute to Miles Davis」に演奏で参加。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-07-24",
+          "event_title": "Tribute to Miles Davis",
+          "event_url": "/events/2026-07-24_legacy-93a0557c22/"
+        }
+      ]
+    },
+    {
+      "id": "artist-635027df27a",
+      "artist_name": "Kaede Nishita",
+      "artist_name_en": "",
+      "instrument": "Piano",
+      "photo": "",
+      "profile": "ピアニスト。加賀依緑園の演奏会でジャズの楽曲を演奏。DOLPHINではSaturday Jam Session 1に出演。",
+      "website": "",
+      "instagram": "",
+      "youtube": "",
+      "appearances": [
+        {
+          "date": "2026-08-01",
+          "event_title": "Saturday Jam Session 1",
+          "event_url": "/events/2026-08-01_legacy-a13adc2927/"
+        }
+      ],
+      "event_display_name": "Kaede Nishita",
+      "event_name_aliases": [
+        "西田楓"
+      ]
+    },
+    {
       "id": "artist-c0dd419ba5d",
       "artist_name": "中口航志",
       "artist_name_en": "",
@@ -1759,7 +2343,7 @@
       "artist_name_en": "",
       "instrument": "Sax",
       "photo": "",
-      "profile": "サックス奏者。DOLPHINの公演「Sax Madness」に演奏で参加。",
+      "profile": "サックス奏者。DOLPHINの公演「Sax Madness」に演奏で参加。テナーサックス奏者として、白山市を拠点とするジャズバンドJAZZ CUDAで活動した。金沢ジャズストリートにも出演歴がある。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -1772,6 +2356,9 @@
       ],
       "event_name_aliases": [
         "T.Sax 小山淳一"
+      ],
+      "profile_source_urls": [
+        "https://ameblo.jp/kanazawa-jazzstreet/entry-11917790020.html"
       ]
     },
     {
@@ -1829,27 +2416,6 @@
       ]
     },
     {
-      "id": "artist-570f25c6b79",
-      "artist_name": "Vaughan Hughes",
-      "artist_name_en": "Vaughan Hughes",
-      "instrument": "Violin",
-      "photo": "assets/artists/artist-570f25c6b79-20261229.jpg",
-      "profile": "バイオリン奏者。DOLPHINの公演「Stephane Grappelli Tribute Live」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-09-25",
-          "event_title": "Stephane Grappelli Tribute Live",
-          "event_url": "/events/2026-09-25_legacy-403238edb9/"
-        }
-      ],
-      "event_name_aliases": [
-        "Vl. Vaughan Hughes"
-      ]
-    },
-    {
       "id": "artist-a6f5cea0d1d",
       "artist_name": "青木駿",
       "artist_name_en": "",
@@ -1876,7 +2442,7 @@
       "artist_name_en": "",
       "instrument": "Electronics",
       "photo": "",
-      "profile": "エレクトロニクス奏者。『Ichiro』『Takeshi』をデジタル配信。DOLPHINでは「Towards No Words」に出演。",
+      "profile": "エレクトロニクス奏者。『Ichiro』『Takeshi』をデジタル配信。DOLPHINでは「Towards No Words」に出演。コンピュータを使った即興演奏やパフォーマンス、音響作品、サウンドインスタレーションを中心に創作。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -1889,24 +2455,10 @@
       ],
       "event_name_aliases": [
         "Electronics 東山一二三"
-      ]
-    },
-    {
-      "id": "artist-7632e6db187",
-      "artist_name": "川北隆博",
-      "artist_name_en": "",
-      "instrument": "Drums",
-      "photo": "",
-      "profile": "ドラマー。DOLPHINの公演「ABEma Special LIVE and SESSION」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-10-10",
-          "event_title": "ABEma Special LIVE and SESSION",
-          "event_url": "/events/2026-10-10_legacy-67df69dc7c/"
-        }
+      ],
+      "profile_source_urls": [
+        "https://higashiyamahifumi.github.io/yoru-no-tsushin/index.html",
+        "https://www.tunecore.co.jp/the-magazine/newreleases/452330"
       ]
     },
     {
@@ -2000,55 +2552,6 @@
       ]
     },
     {
-      "id": "genki-hashimoto",
-      "artist_name": "橋本現輝",
-      "artist_name_en": "Genki Hashimoto",
-      "instrument": "Drums",
-      "photo": "assets/artists/genki-hashimoto-20261229.png",
-      "profile": "兵庫県出身のドラマー。ロックやジャズを軸に、ゴスペルのドラム奏法も取り入れる。2014年にリーダー作『BRILLIANT JAZZ MACHINE』を発表し、2020年にはDJ Pennyとレーベル「Brilliant Works」を設立。",
-      "website": "https://genkidrum.wixsite.com/mysite-1/biography",
-      "instagram": "https://www.instagram.com/genki_ds/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-10-13",
-          "event_title": "Dolphin 1st Anniversary Special Live #4",
-          "event_url": "/events/2026-10-13_legacy-25e2d5dd60/"
-        }
-      ],
-      "instagram_source": "https://www.maicohara.com/au/060",
-      "event_name_aliases": [
-        ". 橋本現輝"
-      ]
-    },
-    {
-      "id": "hibiki-komuro",
-      "artist_name": "小室響",
-      "artist_name_en": "Hibiki Komuro",
-      "instrument": "Piano",
-      "photo": "assets/artists/hibiki-komuro-20261229.png",
-      "profile": "ピアニスト、キーボーディスト。東京・神奈川で演奏活動を始め、ジャズやファンク、R&Bなどで活動。リーダー作に『Résonance』『Singularity』。King Gnu「白日」のミュージックビデオにはオルガニスト役で出演。",
-      "website": "https://www.hibikikomuro-piano.com/biography/",
-      "instagram": "https://www.instagram.com/tinkomu/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-10-15",
-          "event_title": "Stakes Is High",
-          "event_url": "/events/2026-10-15_stakes-is-high/"
-        },
-        {
-          "date": "2026-10-13",
-          "event_title": "Dolphin 1st Anniversary Special Live #4",
-          "event_url": "/events/2026-10-13_legacy-25e2d5dd60/"
-        }
-      ],
-      "instagram_source": "https://www.instagram.com/p/DfOaCZbHxdz/",
-      "event_name_aliases": [
-        ". 小室響"
-      ]
-    },
-    {
       "id": "artist-3100486406b",
       "artist_name": "momo",
       "artist_name_en": "momo",
@@ -2076,7 +2579,7 @@
       "artist_name_en": "",
       "instrument": "Drums",
       "photo": "",
-      "profile": "ドラマー。DOLPHINの公演「Stakes Is High」に演奏で参加。",
+      "profile": "ドラマー。DOLPHINの公演「Stakes Is High」に演奏で参加。SUPER BUTTER DOGで活動し、同バンドの竹内朋康、TOMOHIKOらとのライブにも参加。",
       "website": "",
       "instagram": "",
       "youtube": "",
@@ -2086,61 +2589,9 @@
           "event_title": "Stakes Is High",
           "event_url": "/events/2026-10-15_stakes-is-high/"
         }
-      ]
-    },
-    {
-      "id": "artist-c7a8d6fbd78",
-      "artist_name": "高木沙耶",
-      "artist_name_en": "",
-      "instrument": "Sax",
-      "photo": "assets/artists/artist-c7a8d6fbd78-20261229.jpg",
-      "profile": "テナーサックス奏者。洗足学園音楽大学でクラシックとジャズを学ぶ。サックス五重奏「SAX CATS」に参加し、DOLPHINでは「Sounds Demo / After Session」に出演。",
-      "website": "",
-      "instagram": "https://www.instagram.com/takagi_saya_sax/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-10-31",
-          "event_title": "Sounds Demo / After Session",
-          "event_url": "/events/2026-10-31_sounds-demo-after-session/"
-        }
       ],
-      "instagram_source": "https://contrailshibuya.amebaownd.com/posts/19740789/"
-    },
-    {
-      "id": "artist-96887b114e1",
-      "artist_name": "Grigoris Theodoridis",
-      "artist_name_en": "Grigoris Theodoridis",
-      "instrument": "Bass",
-      "photo": "",
-      "profile": "ギリシャ出身のコントラバス奏者。オランダのハーグ王立音楽院でジャズを学び、自身のトリオで『Green of Silence』を発表。DOLPHINでは永武幹子、服部正嗣とのトリオで出演。",
-      "website": "https://iridamusic.eu/el/artist/grigoris-theodoridis-2/",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-11-03",
-          "event_title": "MIKIKO & GRIGORIS TRIO JAPAN TOUR 2026",
-          "event_url": "/events/2026-11-03_legacy-4985767288/"
-        }
-      ]
-    },
-    {
-      "id": "artist-ee3efa6bc3f",
-      "artist_name": "大谷俊久",
-      "artist_name_en": "",
-      "instrument": "Sax",
-      "photo": "",
-      "profile": "サックス奏者。2026年の金沢ジャズストリートで「興津エリザベス和美バンド」に参加。DOLPHINでは「B. Slope」に出演。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-11-13",
-          "event_title": "B. Slope",
-          "event_url": "/events/2026-11-13_legacy-54c9cb6b6b/"
-        }
+      "profile_source_urls": [
+        "https://www.powersbar.com/powers2/event/20190721/"
       ]
     },
     {
@@ -2158,102 +2609,6 @@
           "date": "2026-11-13",
           "event_title": "B. Slope",
           "event_url": "/events/2026-11-13_legacy-54c9cb6b6b/"
-        }
-      ]
-    },
-    {
-      "id": "artist-45208cb5755",
-      "artist_name": "伊藤昇",
-      "artist_name_en": "",
-      "instrument": "Drums",
-      "photo": "",
-      "profile": "ドラマー。2026年の金沢ジャズストリートでは「Etsuko＆The WholeTones」のドラムを担当。DOLPHINでは「B. Slope」に出演。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-11-13",
-          "event_title": "B. Slope",
-          "event_url": "/events/2026-11-13_legacy-54c9cb6b6b/"
-        }
-      ]
-    },
-    {
-      "id": "yuya-wakai",
-      "artist_name": "若井優也",
-      "artist_name_en": "Yuya Wakai",
-      "instrument": "Piano",
-      "photo": "assets/artists/yuya-wakai-20261229.png",
-      "profile": "ジャズピアニスト。大学のジャズ研究会や都内のジャムセッションを通じて演奏を学び、楠井五月、石若駿とのトリオで作品『Will II』などを発表。",
-      "website": "https://matheyoung.wordpress.com/about/",
-      "instagram": "https://www.instagram.com/wakapaijazz/",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-11-21",
-          "event_title": "若井優也 Jam Session",
-          "event_url": "/events/2026-11-21_legacy-3369aef530/"
-        },
-        {
-          "date": "2026-11-20",
-          "event_title": "若井優也 Solo",
-          "event_url": "/events/2026-11-20_legacy-9a3be933aa/"
-        }
-      ],
-      "instagram_source": "https://cottonclubjapan.co.jp/jp/sp/artists/yuya-wakai-270129/"
-    },
-    {
-      "id": "artist-26fc58c04c8",
-      "artist_name": "帆苅拓哉",
-      "artist_name_en": "",
-      "instrument": "Bass",
-      "photo": "",
-      "profile": "ベーシスト。2026年の金沢ジャズストリートに「榎園カルテット」で出演。DOLPHINでは「Balloon vine Trio」に参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-11-28",
-          "event_title": "Balloon vine Trio",
-          "event_url": "/events/2026-11-28_balloon-vine-trio/"
-        }
-      ]
-    },
-    {
-      "id": "artist-40906776baf",
-      "artist_name": "榎園大熙",
-      "artist_name_en": "",
-      "instrument": "Drums",
-      "photo": "",
-      "profile": "ドラマー。自身の「榎園カルテット」で2026年の金沢ジャズストリートに出演。DOLPHINでは学生企画「学ジャム」のホストを務める。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-11-27",
-          "event_title": "学ジャム Vol.1",
-          "event_url": "/events/2026-11-27_gakujam/"
-        }
-      ]
-    },
-    {
-      "id": "artist-861b013c024",
-      "artist_name": "佐藤仁紀",
-      "artist_name_en": "",
-      "instrument": "Piano",
-      "photo": "",
-      "profile": "ピアニスト。DOLPHINの公演「学ジャム Vol.1」に演奏で参加。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-11-27",
-          "event_title": "学ジャム Vol.1",
-          "event_url": "/events/2026-11-27_gakujam/"
         }
       ]
     },
@@ -2290,24 +2645,6 @@
           "date": "2026-11-27",
           "event_title": "学ジャム Vol.1",
           "event_url": "/events/2026-11-27_gakujam/"
-        }
-      ]
-    },
-    {
-      "id": "artist-1f29b5afc5d",
-      "artist_name": "安藤佳大",
-      "artist_name_en": "",
-      "instrument": "Piano",
-      "photo": "",
-      "profile": "ピアニスト。DOLPHINでは自身のピアノトリオによる「See you again、ANDO」に出演。金沢JAZZ連盟の公演では「ウナマス」のピアノを担当。",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": [
-        {
-          "date": "2026-12-05",
-          "event_title": "See you again、ANDO",
-          "event_url": "/events/2026-12-05_see-you-again-ando/"
         }
       ]
     },
@@ -2353,11 +2690,14 @@
       "artist_name_en": "",
       "instrument": "Sax",
       "photo": "",
-      "profile": "",
+      "profile": "サックス奏者として、2027年1月23日のDolphin「Groovy Live&Session」に出演予定です。",
       "website": "",
       "instagram": "",
       "youtube": "",
-      "appearances": []
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.bardolphin-kanazawa.com/events/2027-01-23_groovy-live-session/"
+      ]
     },
     {
       "id": "artist-appearance-20270123-07",
@@ -2365,11 +2705,14 @@
       "artist_name_en": "",
       "instrument": "Piano",
       "photo": "",
-      "profile": "",
+      "profile": "ジャズピアニスト。東海地方を拠点とするTokai Jazz Trioのメンバーとして活動する。",
       "website": "",
       "instagram": "",
       "youtube": "",
-      "appearances": []
+      "appearances": [],
+      "profile_source_urls": [
+        "https://okazakijazzstreet.com/stage_street_detail?no=24"
+      ]
     },
     {
       "id": "artist-appearance-20270123-08",
@@ -2377,11 +2720,14 @@
       "artist_name_en": "",
       "instrument": "Guitar",
       "photo": "",
-      "profile": "",
+      "profile": "ギター奏者として、2027年1月23日のDolphin「Groovy Live&Session」に出演予定です。",
       "website": "",
       "instagram": "",
       "youtube": "",
-      "appearances": []
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.bardolphin-kanazawa.com/events/2027-01-23_groovy-live-session/"
+      ]
     },
     {
       "id": "artist-appearance-20270123-09",
@@ -2389,23 +2735,14 @@
       "artist_name_en": "",
       "instrument": "Bass",
       "photo": "",
-      "profile": "",
+      "profile": "ベーシスト。東海地方を拠点とするTokai Jazz Trioで矢田将大、依田宗一郎と活動する。",
       "website": "",
       "instagram": "",
       "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20261222-10",
-      "artist_name": "すぎせの",
-      "artist_name_en": "",
-      "instrument": "Vocal",
-      "photo": "",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
+      "appearances": [],
+      "profile_source_urls": [
+        "https://okazakijazzstreet.com/stage_street_detail?no=24"
+      ]
     },
     {
       "id": "artist-appearance-20261223-12",
@@ -2413,71 +2750,14 @@
       "artist_name_en": "Sugaya Kazumasa",
       "instrument": "Bass",
       "photo": "",
-      "profile": "",
+      "profile": "2026年12月23日のDolphin「FUNK LIVE & SESSION」の公演記録にベース奏者として掲載されています。",
       "website": "",
       "instagram": "",
       "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20270120-13",
-      "artist_name": "楓太",
-      "artist_name_en": "",
-      "instrument": "Guitar",
-      "photo": "assets/artists/artist-appearance-20270120-13-20261229.jpg",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20270224-14",
-      "artist_name": "鳥内 海治志",
-      "artist_name_en": "",
-      "instrument": "Guitar",
-      "photo": "",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20261225-15",
-      "artist_name": "岩崎久美子",
-      "artist_name_en": "",
-      "instrument": "Vocal",
-      "photo": "",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20261228-16",
-      "artist_name": "居村 猛",
-      "artist_name_en": "",
-      "instrument": "Guitar",
-      "photo": "",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20261229-17",
-      "artist_name": "寺井雄一",
-      "artist_name_en": "",
-      "instrument": "Sax",
-      "photo": "assets/artists/artist-appearance-20261229-17-20261229.jpg",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.bardolphin-kanazawa.com/events/2026-12-23_funk-live-session/"
+      ]
     },
     {
       "id": "artist-appearance-20261229-18",
@@ -2485,35 +2765,15 @@
       "artist_name_en": "",
       "instrument": "Drums",
       "photo": "assets/artists/artist-appearance-20261229-18-20261229.jpg",
-      "profile": "",
+      "profile": "ドラマー。昭和音楽大学ジャズコースで学び、同大学の電子オルガン定期演奏会にも出演。",
       "website": "",
       "instagram": "",
       "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20261229-19",
-      "artist_name": "小西佑果",
-      "artist_name_en": "",
-      "instrument": "Bass",
-      "photo": "assets/artists/artist-appearance-20261229-19-20261229.jpg",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20270205-20",
-      "artist_name": "佐藤千春",
-      "artist_name_en": "",
-      "instrument": "Piano",
-      "photo": "",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.tosei-showa-music.ac.jp/calendar/20251204_003435.html",
+        "https://www.tosei-showa-music.ac.jp/calendar/20261206_003697.html"
+      ]
     },
     {
       "id": "artist-appearance-20270205-21",
@@ -2521,11 +2781,14 @@
       "artist_name_en": "Etsuko",
       "instrument": "Vocal",
       "photo": "",
-      "profile": "",
+      "profile": "ボーカルとして、2027年2月5日のDolphin「The Jazz Heads『My Funniest Valentine』」に出演予定です。",
       "website": "",
       "instagram": "",
       "youtube": "",
-      "appearances": []
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.bardolphin-kanazawa.com/events/2027-02-05_the-jazz-heads-my-funniest-valentine/"
+      ]
     },
     {
       "id": "artist-appearance-20270115-22",
@@ -2533,23 +2796,14 @@
       "artist_name_en": "",
       "instrument": "Vocal",
       "photo": "",
-      "profile": "",
+      "profile": "ボーカルとして、2027年1月15日のDolphin「SONG IN MOTION」に出演予定です。",
       "website": "",
       "instagram": "",
       "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20270514-23",
-      "artist_name": "加納奈実",
-      "artist_name_en": "",
-      "instrument": "Sax",
-      "photo": "",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.bardolphin-kanazawa.com/events/2027-01-15_song-in-motion/"
+      ]
     },
     {
       "id": "artist-appearance-20270129-24",
@@ -2557,11 +2811,14 @@
       "artist_name_en": "",
       "instrument": "Bass",
       "photo": "",
-      "profile": "",
+      "profile": "ベース奏者として、2027年1月29日のDolphin「Between Jazz & Soul」に出演予定です。",
       "website": "",
       "instagram": "",
       "youtube": "",
-      "appearances": []
+      "appearances": [],
+      "profile_source_urls": [
+        "https://www.bardolphin-kanazawa.com/events/2027-01-29_neo-soul-jazz-night/"
+      ]
     },
     {
       "id": "artist-appearance-20270130-25",
@@ -2569,77 +2826,13 @@
       "artist_name_en": "Bert",
       "instrument": "Piano",
       "photo": "",
-      "profile": "",
+      "profile": "ピアノ奏者として、2027年1月30日のDolphin「丸杉俊彦クインテット」に出演予定です。",
       "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20270206-26",
-      "artist_name": "別所和洋",
-      "artist_name_en": "",
-      "instrument": "Piano",
-      "photo": "assets/artists/artist-appearance-20270206-26-20261229.png",
-      "profile": "",
-      "website": "",
-      "instagram": "",
-      "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20270110-27",
-      "artist_name": "Marty Holoubek",
-      "artist_name_en": "",
-      "instrument": "Bass",
-      "photo": "assets/artists/artist-appearance-20270110-27-20261229.png",
-      "profile": "",
-      "website": "",
-      "instagram": "https://www.instagram.com/martyhbass/",
-      "youtube": "",
-      "appearances": [],
-      "event_display_name": "Marty Holoubek",
-      "event_name_aliases": [
-        "マーティーホロベック"
-      ]
-    },
-    {
-      "id": "artist-appearance-20270110-28",
-      "artist_name": "渡辺翔太",
-      "artist_name_en": "Shota Watanabe",
-      "instrument": "Piano",
-      "photo": "assets/artists/artist-appearance-20270110-28-20261229.png",
-      "profile": "",
-      "website": "https://www.shotawatanabe.info/about",
-      "instagram": "https://www.instagram.com/shota_watanabe_pf/",
-      "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20270326-29",
-      "artist_name": "David Bryant",
-      "artist_name_en": "David Bryant",
-      "instrument": "Piano",
-      "photo": "assets/artists/artist-appearance-20270326-29-20261229.png",
-      "profile": "",
-      "website": "",
-      "instagram": "https://www.instagram.com/dblaque_music/",
-      "youtube": "",
-      "appearances": []
-    },
-    {
-      "id": "artist-appearance-20261226-30",
-      "artist_name": "中山拓海",
-      "artist_name_en": "Takumi Nakayama",
-      "instrument": "Sax",
-      "photo": "assets/artists/artist-appearance-20261226-30-20261229.png",
-      "profile": "",
-      "website": "https://www.takuminakayama.com/",
       "instagram": "",
       "youtube": "",
       "appearances": [],
-      "event_ids": [
-        "2026-12-26_nakayama-takumi-2days-live-session"
+      "profile_source_urls": [
+        "https://www.bardolphin-kanazawa.com/events/2027-01-30_marusugi-quintet/"
       ]
     }
   ]

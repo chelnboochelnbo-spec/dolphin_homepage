@@ -33,3 +33,18 @@ class ArtistDisplayNameTests(unittest.TestCase):
         self.assertEqual(event["title"], "マーティーホロベック&渡辺翔太47都道府県ツアー")
         self.assertEqual(performer_display_name(event["performers"][0]), "Marty Holoubek")
         self.assertEqual(performer_public_artist_id(event["performers"][0]), "artist-appearance-20270110-27")
+
+    def test_reviewed_artist_order_is_preserved_in_rendered_cards(self):
+        from render_artists import load_artists, render_artists_index
+        import re
+        artists = load_artists()
+        reviewed_prefix = ["sugadairo","mikiko-nagami","akemi-uogashi","jun-furuya","aaron-choulai","ryo-ogihara","takashi-sugawara","taiko-kikuchi","hikaru-toho","masatsugu-hattori","masayasu-tsuboguchi","artist-f75b1b53f49","ko-omura","artist-3f37659e395","genki-hashimoto","hibiki-komuro","artist-c7a8d6fbd78","artist-96887b114e1","yuya-wakai","artist-appearance-20261229-17","artist-appearance-20261229-19","artist-appearance-20270514-23","artist-appearance-20270206-26","artist-appearance-20270110-27","artist-appearance-20270110-28","artist-appearance-20270326-29","artist-appearance-20261226-30","kota-kaihori"]
+        available = [artist["id"] for artist in artists]
+        self.assertEqual(available[:len(reviewed_prefix)], reviewed_prefix)
+        self.assertEqual(len(available), len(set(available)))
+        html = render_artists_index(artists, [])
+        cards = re.findall(r'class="artist-card-link" href="/artists/([^/]+)/"', html)
+        self.assertEqual(cards, available)
+        self.assertIn('data-artist-filter="PIANO"', html)
+        self.assertIn('data-search=', html)
+        self.assertNotIn('data-artist-rank=', html)
