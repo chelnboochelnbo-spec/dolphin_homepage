@@ -34,6 +34,16 @@ class ArtistDisplayNameTests(unittest.TestCase):
         self.assertEqual(performer_display_name(event["performers"][0]), "Marty Holoubek")
         self.assertEqual(performer_public_artist_id(event["performers"][0]), "artist-appearance-20270110-27")
 
+    def test_tour_performers_have_verified_artist_ids(self):
+        import json
+        events = json.loads((ROOT / "data" / "events.json").read_text(encoding="utf-8-sig"))["events"]
+        event = next(e for e in events if e["id"] == "2027-01-10_marty-holoubek-shota-watanabe-47-prefecture-tour")
+        self.assertEqual([performer_public_artist_id(p) for p in event["performers"]],
+                         ["artist-appearance-20270110-27", "artist-appearance-20270110-28"])
+        self.assertEqual([performer_display_name(p) for p in event["performers"]],
+                         ["Marty Holoubek", "渡辺翔太"])
+        self.assertEqual(event_public_title(event), "Marty Holoubek&渡辺翔太47都道府県ツアー")
+
     def test_reviewed_artist_order_is_preserved_in_rendered_cards(self):
         from render_artists import load_artists, render_artists_index
         import re
