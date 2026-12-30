@@ -67,6 +67,23 @@
     },
     "reservation_url": {"type": ["string", "null"]},
     "status": {"enum": ["draft", "ready", "published", "archived", "cancelled"]},
+    "occurrence": {
+      "type": "object",
+      "description": "Opt-in actual occurrence; private supporting evidence stays out of the public repository.",
+      "required": ["status"],
+      "additionalProperties": false,
+      "properties": {
+        "status": {"enum": ["unknown", "held", "cancelled"]},
+        "actual_artist_ids": {
+          "type": "array", "uniqueItems": true,
+          "items": {"type": "string", "pattern": "^[a-z0-9-]+$"}
+        }
+      },
+      "allOf": [
+        {"if": {"properties": {"status": {"const": "held"}}},
+         "else": {"not": {"required": ["actual_artist_ids"]}}}
+      ]
+    },
     "flyer": {
       "type": "object",
       "required": ["mode", "status"],

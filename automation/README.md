@@ -95,6 +95,13 @@ After the event date has passed:
 4. Update artist appearance history when the performer exists in the artist database.
 5. Never delete the original event record from `data/events.json`.
 
+### Actual occurrence (opt-in; independent of archive lifecycle)
+A passed date, published flyer, reservation, invoice or archived status does **not** establish that an event occurred. Existing date-based listings remain unchanged until verified. After the full JST event period, use the existing event record's optional public field only following an authorized evidence check:
+```json
+"occurrence": {"status": "held", "actual_artist_ids": ["example-artist"]}
+```
+The example is synthetic. Omitted occurrence means unknown. Allowed statuses are `unknown`, `held`, and `cancelled`; `actual_artist_ids` is allowed only when held and contains individually verified current public artist IDs, not the scheduled lineup. An absent/empty ID array means no individually verified performers, not that nobody played. A held event may be confirmed even when no performer IDs are confirmed. Event dates spanning multiple days become eligible only after the end date in JST. A cancelled/tombstoned event cannot become held. Do not substitute historical operation/sales records for individual musician evidence. Never publish evidence references, booking/customer data, or private notes here: the existing private operation ledger records event ID, evidence, confirmation time and independently verified artist IDs. An approved public update contains only the occurrence status and permitted confirmed artist IDs. At confirmation, validate IDs against the then-current authorized roster. If an artist later opts out, preserve the historical ID but suppress their display/link whenever absent from the current roster; do not recreate profiles or reuse IDs. No bulk backfill from dates. The sitemap includes only previously public, canonical past event pages with held occurrence; unknown/cancelled events are not added. If evidence is retracted, revert to unknown (or correct the confirmed status) and regenerate. Existing historical fees, original listing and scheduled names stay intact.
+
 ## Safety rules
 - Never fabricate dates, prices, performer names, or reservation information.
 - Never overwrite a human-created flyer with AI output unless explicitly requested.

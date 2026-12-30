@@ -14,7 +14,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
-from event_utils import current_jst_date, event_end_date, performer_display_name, event_public_title
+from event_utils import current_jst_date, event_end_date, performer_display_name, event_public_title, occurrence_status, validate_occurrences
 from publication_guard import event_publishable
 from render_operating_schedule import preview_labels, regular_closure, validate_operations
 
@@ -331,6 +331,23 @@ def artist_sitemap_routes(root):
     return routes
 
 
+def held_past_event_routes(events, today, root):
+    """Only verified held, past, public events with an existing canonical page."""
+    routes = []
+    for event in events:
+        if (occurrence_status(event, today) != "held" or not event_publishable(event, root)
+                or not event_page_exists(event, root)):
+            continue
+        route = event_route(event)
+        html = (root / "events" / event["id"] / "index.html").read_text(encoding="utf-8-sig")
+        if ("<!-- GENERATED: DOLPHIN EVENT -->" in html
+                and "VERIFIED HELD" in html
+                and f'<link rel="canonical" href="{BASE}{route}">' in html
+                and not re.search(r'<meta\b[^>]*(?:noindex)[^>]*>', html, re.I)):
+            routes.append(route)
+    return routes
+
+
 def render_sitemap(events, operations, today, root, lastmods=None):
     tag = lambda value: f"{{{SITEMAP_NS}}}{value}"
     doc = ET.Element(tag("urlset"))
@@ -338,6 +355,7 @@ def render_sitemap(events, operations, today, root, lastmods=None):
               "/artists/", "/archive/", "/legal.html"]
     routes += artist_sitemap_routes(root)
     routes += [event_route(e) for e in relevant_events(events, operations, today, root)]
+    routes += held_past_event_routes(events, today, root)
     for route in dict.fromkeys(routes):
         if route in ("/", "/en/", "/zh-tw/", "/schedule.html", "/legal.html"):
             pass
@@ -364,7 +382,9 @@ def replace_one(html, pattern, replacement):
 def render(root=ROOT, today=None):
     today = today or current_jst_date()
     operations = read_json(root / "data/operations.json")
-    events = public_events(read_json(root / "data/events.json")["events"], root)
+    all_events = read_json(root / "data/events.json")["events"]
+    validate_occurrences(all_events, root, today)
+    events = public_events(all_events, root)
     for language, relative in PAGES.items():
         path = root / relative
         html = path.read_text(encoding="utf-8-sig")
