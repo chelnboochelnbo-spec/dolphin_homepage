@@ -83,7 +83,7 @@
     color: #c9c9c9;
 }
 
-.event-performers a { color: inherit; text-decoration: none; }
+.event-performers a { color: inherit; text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: 1px; }
 .event-performers a:hover { color: var(--color-primary); }
 
 .event-description {

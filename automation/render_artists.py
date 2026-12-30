@@ -427,10 +427,11 @@ def event_type_label(event: dict) -> str:
     return "LIVE"
 
 
-def render_event_detail(event: dict, artists_by_id: dict[str, dict]) -> str:
+def render_event_detail(event: dict, artists_by_id: dict[str, dict],
+                        profile_ids: set[str] | None = None) -> str:
     # One canonical event renderer owns media, OG and JSON-LD decisions.
     from render_event_pages import render
-    return render(event, artists_by_id)
+    return render(event, artists_by_id, profile_ids=profile_ids)
 
 
 def write_generated_pages(artists: list[dict], events: list[dict]) -> None:
@@ -452,6 +453,8 @@ def write_generated_pages(artists: list[dict], events: list[dict]) -> None:
 
     EVENTS_DIR.mkdir(exist_ok=True)
     artists_by_id = {artist["id"]: artist for artist in artists}
+    from render_event_pages import existing_artist_profile_ids
+    profile_ids = existing_artist_profile_ids(artists_by_id, ROOT)
     valid_event_ids = {event["id"] for event in events if event_publishable(event, ROOT)}
     for child in EVENTS_DIR.iterdir():
         if child.is_dir() and child.name not in valid_event_ids:
@@ -463,7 +466,7 @@ def write_generated_pages(artists: list[dict], events: list[dict]) -> None:
             continue
         target = EVENTS_DIR / event["id"]
         target.mkdir(exist_ok=True)
-        (target / "index.html").write_text(render_event_detail(event, artists_by_id), encoding="utf-8")
+        (target / "index.html").write_text(render_event_detail(event, artists_by_id, profile_ids), encoding="utf-8")
 
 
 def ensure_artists_nav(path: Path) -> None:
