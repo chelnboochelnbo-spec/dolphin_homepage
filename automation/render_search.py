@@ -308,11 +308,35 @@ def event_lastmods(events, operations, today, root):
     return {route: item["lastmod"] for route, item in current.items() if item["lastmod"]}
 
 
+def artist_sitemap_routes(root):
+    """Use only current artist records with generated, self-canonical public pages."""
+    source = root / "data/artists.json"
+    if not source.is_file():
+        return []
+    routes = []
+    for artist in read_json(source)["artists"]:
+        artist_id = artist["id"]
+        if not re.fullmatch(r"[a-z0-9-]+", artist_id):
+            continue
+        route = f"/artists/{artist_id}/"
+        page = root / "artists" / artist_id / "index.html"
+        if not page.is_file():
+            continue
+        html = page.read_text(encoding="utf-8-sig")
+        if ("<!-- GENERATED: DOLPHIN ARTIST -->" not in html
+                or f'<link rel="canonical" href="{BASE}{route}">' not in html
+                or re.search(r"""<meta\b(?=[^>]*\bname\s*=\s*["'](?:robots|googlebot)["'])(?=[^>]*\bcontent\s*=\s*["'][^"']*\b(?:noindex|none)\b)[^>]*>""", html, re.I)):
+            continue
+        routes.append(route)
+    return routes
+
+
 def render_sitemap(events, operations, today, root, lastmods=None):
     tag = lambda value: f"{{{SITEMAP_NS}}}{value}"
     doc = ET.Element(tag("urlset"))
     routes = ["/", "/en/", "/zh-tw/", "/schedule.html", "/weekly-sessions/",
               "/artists/", "/archive/", "/legal.html"]
+    routes += artist_sitemap_routes(root)
     routes += [event_route(e) for e in relevant_events(events, operations, today, root)]
     for route in dict.fromkeys(routes):
         if route in ("/", "/en/", "/zh-tw/", "/schedule.html", "/legal.html"):
