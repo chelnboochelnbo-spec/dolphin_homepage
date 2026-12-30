@@ -114,9 +114,9 @@ def event_card(event: dict) -> str:
     return "\n".join(card_lines)
 
 
-def render_archive(events: list[dict]) -> str:
+def render_archive(events: list[dict], today: date | None = None) -> str:
     past = sorted(
-        (event for event in events if event_is_past(event)),
+        (event for event in events if event_publishable(event, ROOT) and event_is_past(event, today)),
         key=lambda event: (event.get("end_date") or event["date"], event["date"], event["title"]),
         reverse=True,
     )
@@ -152,10 +152,10 @@ def render_archive(events: list[dict]) -> str:
 </section>''')
 
     if not sections:
-        sections.append('<p class="archive-empty-state">過去のライブはこれからここに蓄積されていきます。</p>')
+        sections.append('<p class="archive-empty-state">過去の公演掲載記録はこれからここに蓄積されていきます。</p>')
 
     title = "Live Archive | Jazz & Bar Dolphin 金沢"
-    description = "Jazz & Bar Dolphin（金沢）で開催してきたライブとセッションの記録。公演終了後、自動的に蓄積されるDOLPHINのライブアーカイブです。"
+    description = "Jazz & Bar Dolphin（金沢）の過去のライブ・セッション掲載記録。予定日を過ぎた公演情報を掲載しています。実際の開催・出演を確認した記録とは限りません。"
     canonical = f"{BASE_URL}/archive/"
     return f'''<!-- GENERATED: DOLPHIN LIVE ARCHIVE -->
 <!DOCTYPE html>
@@ -198,7 +198,7 @@ def render_archive(events: list[dict]) -> str:
     <div class="archive-inner">
         <p class="archive-kicker">Dolphin Music History</p>
         <h1>Live Archive</h1>
-        <p class="archive-lead">ここで鳴った音楽の記録。開催を終えたライブやセッションが、時系列で静かに積み重なっていきます。</p>
+        <p class="archive-lead">過去の公演掲載記録。予定日を過ぎたライブやセッションの情報を時系列でご覧いただけます。実際の開催・出演を確認した記録とは限りません。</p>
     </div>
 </header>
 
