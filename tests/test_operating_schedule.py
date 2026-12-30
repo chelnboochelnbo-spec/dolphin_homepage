@@ -122,7 +122,9 @@ class OperatingScheduleTests(unittest.TestCase):
         self.assertNotIn('LIVE SCHEDULE', first)
         self.assertNotIn('Live Schedule', first)
         self.assertEqual(first.count('id="operating-schedule-styles"'), 1)
-        self.assertEqual(first.count('id="operating-schedule-note"'), 1)
+        self.assertNotIn('id="operating-schedule-note"', first)
+        legacy = fixture().replace('<!-- Month Navigation -->', '<p id="operating-schedule-note">Old generic note</p><!-- Month Navigation -->')
+        self.assertEqual(first, render_schedule(legacy, events, OPS, date(2026, 10, 5), card))
         self.assertEqual(first.count('data-event-id="2026-10-08_test"'), 1)
         self.assertEqual(rename_schedule('ライブスケジュール'), 'スケジュール')
 

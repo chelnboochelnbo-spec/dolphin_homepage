@@ -246,18 +246,10 @@ def render_schedule(html: str, events: list[dict], operations: dict, today: date
         raise ValueError('Schedule head is missing')
     html = html.replace('</head>', STYLES + '\n</head>', 1)
     html = re.sub(r'<p id="operating-schedule-note"[^>]*>.*?</p>\s*', '', html, flags=re.S)
-    policy_note = ('原則日曜休業。翌日から祝日・休日が続く場合は連休最終日を休業とします。'
-                   'ライブ・イベント開催日は営業します。'
-                   if operations.get('closed_policy') == 'sunday_holiday_end' else '不定休。')
-    if operations.get('weekly_closure', {}).get('iso_weekdays') == [1]:
-        policy_note += '月曜も休業します（2026年12月以降も継続。12月28日は営業）。'
-    note = ('<p id="operating-schedule-note" class="operating-schedule-note">'
-            'ライブ・セッション・通常営業・休業日をご案内します。日付は営業開始日を表示しています。'
-            + policy_note + '休業日は「休業」と表示します。</p>\n')
     marker = '<!-- Month Navigation -->'
     if marker not in html:
         raise ValueError('Schedule month navigation marker is missing')
-    return html.replace(marker, note + marker, 1)
+    return html
 
 
 def main() -> None:
