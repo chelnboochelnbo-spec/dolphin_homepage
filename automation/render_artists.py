@@ -1,7 +1,7 @@
 from __future__ import annotations
 
-from publication_guard import event_publishable
-from event_utils import event_public_title
+from publication_guard import event_publishable, is_tombstoned
+from event_utils import current_jst_date, event_end_date, event_public_title
 
 import json
 import re
@@ -97,8 +97,38 @@ def event_url(event: dict) -> str:
 
 
 def merged_appearances(artist: dict, events: list[dict]) -> list[dict]:
-    appearances = [dict(item) for item in artist.get("appearances") or []]
-    seen = {(item.get("date"), item.get("event_title")) for item in appearances}
+    appearances = []
+    by_url = {event_url(event): event for event in events}
+    by_key = {}
+    for event in events:
+        for title in {event["title"], event_public_title(event)}:
+            by_key.setdefault((event["date"], title), []).append(event)
+    seen_ids = set()
+    seen = set()
+    for original in artist.get("appearances") or []:
+        item = dict(original)
+        key = (item.get("date"), item.get("event_title"))
+        matching = by_key.get(key, [])
+        event = by_url.get(item.get("event_url")) or (matching[0] if len(matching) == 1 else None)
+        # A cancelled, draft or tombstoned canonical event cannot be revived by a legacy appearance.
+        legacy_id = (item.get("event_url") or "").removeprefix("/events/").removesuffix("/")
+        if is_tombstoned({"id": legacy_id, "date": item.get("date"), "title": item.get("event_title")}, ROOT):
+            continue
+        if event is not None and not event_publishable(event, ROOT):
+            continue
+        if event is None and matching and not any(event_publishable(e, ROOT) for e in matching):
+            continue
+        if event is not None:
+            if event["id"] in seen_ids:
+                continue
+            item["event_id"] = event["id"]
+            item["end_date"] = event_end_date(event).isoformat()
+            item["event_url"] = event_url(event)
+            seen_ids.add(event["id"])
+        elif key in seen:
+            continue
+        appearances.append(item)
+        seen.add(key)
     event_names = {compact_name(name) for name in [artist["artist_name"], artist["artist_name_en"], *artist.get("event_name_aliases", [])] if name}
     reviewed_event_ids = set(artist.get("event_ids") or [])
     for event in events:
@@ -111,18 +141,16 @@ def merged_appearances(artist: dict, events: list[dict]) -> list[dict]:
                     for performer in event.get("performers") or [])
         if not (linked or named):
             continue
-        key = (event.get("date"), event.get("title"))
-        if key in seen:
-            for item in appearances:
-                if (item.get("date"), item.get("event_title")) == key and not item.get("event_url"):
-                    item["event_url"] = event_url(event)
+        if event["id"] in seen_ids:
             continue
         appearances.append({
             "date": event["date"],
+            "end_date": event_end_date(event).isoformat(),
+            "event_id": event["id"],
             "event_title": event_public_title(event),
             "event_url": event_url(event),
         })
-        seen.add(key)
+        seen_ids.add(event["id"])
     appearances.sort(key=lambda item: item["date"], reverse=True)
     return appearances
 
@@ -217,7 +245,7 @@ def render_artist_card(artist: dict, appearance_count: int) -> str:
             <h2 class="artist-card-name">{escape(artist['artist_name'])}</h2>
             <p class="artist-card-en">{escape(artist.get('artist_name_en') or '')}</p>
             <p class="artist-card-instrument">{escape(artist['instrument'])}</p>
-            <p class="artist-card-count">{appearance_count} appearance{'s' if appearance_count != 1 else ''}</p>
+            <p class="artist-card-count">{appearance_count} listed event{'s' if appearance_count != 1 else ''}</p>
         </div>
     </a>{instagram_html}
 </article>'''
@@ -234,7 +262,7 @@ def render_artists_index(artists: list[dict], events: list[dict]) -> str:
             )
     cards = "\n".join(render_artist_card(artist, len(merged_appearances(artist, events))) for artist in artists)
     title = "Artists | Jazz & Bar Dolphin 金沢"
-    description = "Jazz & Bar Dolphin（金沢）の出演済み・出演予定のミュージシャン。公演の履歴と予定をご覧いただけます。"
+    description = "Jazz & Bar Dolphin（金沢）の過去の公演掲載記録・出演予定のミュージシャン。公演の記録と予定をご覧いただけます。"
     canonical = f"{BASE_URL}/artists/"
     return f'''<!-- GENERATED: DOLPHIN ARTISTS INDEX -->
 {shell_head(title, description, canonical, f'{BASE_URL}/logo_new.png')}
@@ -244,7 +272,7 @@ def render_artists_index(artists: list[dict], events: list[dict]) -> str:
     <div class="artists-hero-inner">
         <p class="artists-kicker">Dolphin Music Archive</p>
         <h1 class="artists-title">Artists</h1>
-        <p class="artists-lead">Dolphinで音を重ねてきたミュージシャンと、これから出演予定のミュージシャン。公演の履歴と予定をご覧いただけます。</p>
+        <p class="artists-lead">Dolphinの過去の公演掲載記録・出演予定に登場するミュージシャン。公演の記録と予定をご覧いただけます。</p>
     </div>
 </header>
 <main class="artists-main">
@@ -280,14 +308,15 @@ def artist_json_ld(artist: dict, canonical: str) -> str:
     return json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
 
 
-def render_artist_detail(artist: dict, events: list[dict]) -> str:
+def render_artist_detail(artist: dict, events: list[dict], today: date | None = None) -> str:
     appearances = merged_appearances(artist, events)
+    today = today or current_jst_date()
     canonical = f"{BASE_URL}/artists/{artist['id']}/"
     title = f"{artist['artist_name']} | Artists | Jazz & Bar Dolphin 金沢"
     description_parts = [artist["artist_name"]]
     if artist.get("instrument"):
         description_parts.append(artist["instrument"])
-    description = " / ".join(description_parts) + "。Jazz & Bar Dolphin（金沢）での出演履歴と出演予定を掲載しています。"
+    description = " / ".join(description_parts) + "。Jazz & Bar Dolphin（金沢）での過去の公演掲載記録と出演予定を掲載しています。"
     og_image = f"{BASE_URL}{root_asset(artist.get('photo') or 'logo_new.png')}"
 
     if artist.get("photo"):
@@ -299,19 +328,27 @@ def render_artist_detail(artist: dict, events: list[dict]) -> str:
     profile_html = profile if profile else "プロフィールは準備中です。"
     profile_class = "artist-profile" if profile else "artist-profile is-empty"
 
-    appearance_html = []
+    past_html = []
+    upcoming_html = []
     for item in appearances:
         d = date.fromisoformat(item["date"])
+        end = date.fromisoformat(item.get("end_date") or item["date"])
         date_label = f"{d.year}.{d.month:02d}.{d.day:02d}"
+        if end != d:
+            date_label += f" — {end.year}.{end.month:02d}.{end.day:02d}"
         if item.get("event_url"):
             title_html = f'<a href="{escape(item["event_url"], quote=True)}">{escape(item["event_title"])}</a>'
         else:
             title_html = escape(item["event_title"])
-        appearance_html.append(
-            f'<li class="appearance-item"><time class="appearance-date" datetime="{item["date"]}">{date_label}</time><div class="appearance-title">{title_html}</div></li>'
-        )
-    if not appearance_html:
-        appearance_html.append('<li class="appearance-item"><div class="appearance-title">出演履歴・予定は準備中です。</div></li>')
+        line = f'<li class="appearance-item"><time class="appearance-date" datetime="{item["date"]}">{date_label}</time><div class="appearance-title">{title_html}</div></li>'
+        if end < today:
+            past_html.append(line)
+        elif item.get("event_id"):
+            upcoming_html.append(line)
+    upcoming_html.reverse()
+    empty = '<li class="appearance-item"><div class="appearance-title">掲載公演はありません。</div></li>'
+    past_html = past_html or [empty]
+    upcoming_html = upcoming_html or [empty]
 
     links = []
     for label, key in (("WEBSITE", "website"), ("Instagram", "instagram"), ("YOUTUBE", "youtube")):
@@ -349,8 +386,11 @@ def render_artist_detail(artist: dict, events: list[dict]) -> str:
         <a class="artist-back" href="/artists/">← VIEW ALL ARTISTS</a>
     </section>
     <section>
-        <h2 class="artist-section-title">Appearances &amp; Upcoming Shows</h2>
-        <ul class="appearance-list">{''.join(appearance_html)}</ul>
+        <h2 class="artist-section-title">Upcoming Shows｜今後の出演予定</h2>
+        <ul class="appearance-list">{''.join(upcoming_html)}</ul>
+        <h2 class="artist-section-title">Past Listings｜過去の公演掲載記録</h2>
+        <p>過去の日付の掲載情報です。実際の開催・出演を確認した記録とは限りません。</p>
+        <ul class="appearance-list">{''.join(past_html)}</ul>
     </section>
 </main>
 <script type="application/ld+json">{artist_json_ld(artist, canonical)}</script>

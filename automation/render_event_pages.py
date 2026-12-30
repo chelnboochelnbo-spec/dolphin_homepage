@@ -175,13 +175,19 @@ def related_cancellation_notices(event: dict) -> str:
     return "".join(notices)
 
 
-def render(event: dict, artists_by_id: dict[str, dict]) -> str:
+def render(event: dict, artists_by_id: dict[str, dict], today: date | None = None) -> str:
     start = date.fromisoformat(event["date"])
     end = event_end_date(event)
-    is_past = event_is_past(event)
+    is_past = event_is_past(event, today)
     canonical = f"{BASE_URL}{event_url(event)}"
     title = f"{event_public_title(event)} | Jazz & Bar Dolphin 金沢"
-    fallback = f"{start.year}年{start.month}月{start.day}日、Jazz & Bar Dolphin（金沢）で開催{'した' if is_past else '予定の'}「{event_public_title(event)}」。"
+    date_text_for_description = f"{start.year}年{start.month}月{start.day}日"
+    event_name_for_description = event_public_title(event)
+    fallback = (
+        f"{date_text_for_description}にJazz & Bar Dolphin（金沢）で予定されていた「{event_name_for_description}」の掲載記録。"
+        if is_past else
+        f"{date_text_for_description}、Jazz & Bar Dolphin（金沢）で開催予定の「{event_name_for_description}」。"
+    )
     description = event.get("description") or fallback
     flyer = event_flyer_path(event)
     og_image = f"{BASE_URL}{flyer}" if flyer else ""
@@ -231,8 +237,10 @@ def render(event: dict, artists_by_id: dict[str, dict]) -> str:
         extras.append(f'<section class="event-extra"><h2>Links</h2><div class="event-links">{"".join(external)}</div></section>')
 
     action = '<a class="event-action" href="/archive/">Back to Live Archive</a>' if is_past else f'<a class="event-action" href="/?event_id={quote(event["id"])}#reservation">Reservation</a> <a class="event-action" href="/en/?event_id={quote(event["id"])}#reservation" lang="en">Reserve in English</a>'
-    status = "PAST EVENT" if is_past else "UPCOMING"
+    status = "PAST LISTING" if is_past else "UPCOMING"
     description_html = f'<p class="event-description">{escape(event.get("description") or "")}</p>' if event.get("description") else ""
+    if is_past:
+        description_html = '<p class="event-description">過去の公演掲載情報です。実際の開催・出演を確認した記録とは限りません。</p>' + description_html
     extras_html = "".join(extras)
 
     lines = [
