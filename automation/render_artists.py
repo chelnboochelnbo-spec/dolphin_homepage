@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from publication_guard import event_publishable, is_tombstoned
-from event_utils import current_jst_date, event_end_date, event_public_title
+from event_utils import current_jst_date, event_end_date, event_public_title, actual_artist_ids, validate_occurrences
 
 import json
 import re
@@ -350,6 +350,21 @@ def render_artist_detail(artist: dict, events: list[dict], today: date | None = 
     past_html = past_html or [empty]
     upcoming_html = upcoming_html or [empty]
 
+    # Actual appearances come solely from explicit, individually verified IDs.
+    verified = []
+    for event in events:
+        if artist["id"] not in actual_artist_ids(event, today) or not event_publishable(event, ROOT):
+            continue
+        verified.append(event)
+    verified.sort(key=lambda event: (event["date"], event["id"]), reverse=True)
+    verified_html = ""
+    if verified:
+        lines = "".join(
+            f'<li class="appearance-item"><time class="appearance-date" datetime="{event["date"]}">{event["date"]}</time>'
+            f'<div class="appearance-title"><a href="{escape(event_url(event), quote=True)}">{escape(event_public_title(event))}</a></div></li>'
+            for event in verified)
+        verified_html = ('<h2 class="artist-section-title">Verified Performances｜確認済み出演実績</h2>'
+                         f'<ul class="appearance-list">{lines}</ul>')
     links = []
     for label, key in (("WEBSITE", "website"), ("Instagram", "instagram"), ("YOUTUBE", "youtube")):
         if key == "instagram":
@@ -390,7 +405,7 @@ def render_artist_detail(artist: dict, events: list[dict], today: date | None = 
         <ul class="appearance-list">{''.join(upcoming_html)}</ul>
         <h2 class="artist-section-title">Past Listings｜過去の公演掲載記録</h2>
         <p>過去の日付の掲載情報です。実際の開催・出演を確認した記録とは限りません。</p>
-        <ul class="appearance-list">{''.join(past_html)}</ul>
+        <ul class="appearance-list">{''.join(past_html)}</ul>{verified_html}
     </section>
 </main>
 <script type="application/ld+json">{artist_json_ld(artist, canonical)}</script>
@@ -419,6 +434,7 @@ def render_event_detail(event: dict, artists_by_id: dict[str, dict]) -> str:
 
 
 def write_generated_pages(artists: list[dict], events: list[dict]) -> None:
+    validate_occurrences(events, ROOT)
     ARTISTS_DIR.mkdir(exist_ok=True)
     (ARTISTS_DIR / "index.html").write_text(render_artists_index(artists, events), encoding="utf-8")
 

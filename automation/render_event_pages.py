@@ -8,7 +8,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
-from event_utils import event_end_date, event_is_past, event_type_label, performer_display_name, performer_public_artist_id, event_public_title
+from event_utils import event_end_date, event_is_past, event_type_label, performer_display_name, performer_public_artist_id, event_public_title, occurrence_status, actual_artist_ids, validate_occurrences
 from publication_guard import event_publishable, public_cancellation_notice, verified_flyer_path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,7 +42,8 @@ def performer_name(performer: dict) -> str:
     return " ".join(filter(None, [performer.get("instrument"), performer_display_name(performer)])).strip()
 
 
-def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
+def json_ld(event: dict, artists_by_id: dict[str, dict], today: date | None = None) -> str:
+    occurrence = occurrence_status(event, today)
     end = event_end_date(event)
     start_date = event["date"] + (f"T{event['start']}:00+09:00" if event.get("start") else "")
     payload = {
@@ -71,9 +72,9 @@ def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
     # Do not invent an ending time; preserve explicit multi-day boundaries.
     if event.get("end_date") and end.isoformat() != event["date"]:
         payload["endDate"] = end.isoformat()
-    if event.get("status") == "cancelled":
+    if event.get("status") == "cancelled" or occurrence == "cancelled":
         payload["eventStatus"] = "https://schema.org/EventCancelled"
-    elif not event_is_past(event):
+    elif not event_is_past(event, today):
         payload["eventStatus"] = "https://schema.org/EventScheduled"
         # Only expose an unambiguous published admission amount. Do not infer the
         # total with a drink minimum, pay-what-you-wish or a mixed-price condition.
@@ -96,6 +97,13 @@ def json_ld(event: dict, artists_by_id: dict[str, dict]) -> str:
         if artist_id and artist_id in artists_by_id:
             item["url"] = f"{BASE_URL}/artists/{artist_id}/"
         performers.append(item)
+    if occurrence == "held":
+        # A confirmed event does not establish that each scheduled musician played.
+        performers = [{"@type": "Person", "name": artists_by_id[i]["artist_name"],
+                       "url": f"{BASE_URL}/artists/{i}/"}
+                      for i in actual_artist_ids(event, today) if i in artists_by_id]
+    elif occurrence == "cancelled":
+        performers = []
     if performers:
         payload["performer"] = performers
     return json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
@@ -179,6 +187,7 @@ def render(event: dict, artists_by_id: dict[str, dict], today: date | None = Non
     start = date.fromisoformat(event["date"])
     end = event_end_date(event)
     is_past = event_is_past(event, today)
+    occurrence = occurrence_status(event, today)
     canonical = f"{BASE_URL}{event_url(event)}"
     title = f"{event_public_title(event)} | Jazz & Bar Dolphin 金沢"
     date_text_for_description = f"{start.year}年{start.month}月{start.day}日"
@@ -189,6 +198,10 @@ def render(event: dict, artists_by_id: dict[str, dict], today: date | None = Non
         f"{date_text_for_description}、Jazz & Bar Dolphin（金沢）で開催予定の「{event_name_for_description}」。"
     )
     description = event.get("description") or fallback
+    if occurrence == "held":
+        description = f"{date_text_for_description}にJazz & Bar Dolphin（金沢）で開催を確認した「{event_name_for_description}」。"
+    elif occurrence == "cancelled":
+        description = f"{date_text_for_description}に予定されていた「{event_name_for_description}」は中止を確認しました。"
     flyer = event_flyer_path(event)
     og_image = f"{BASE_URL}{flyer}" if flyer else ""
 
@@ -241,7 +254,19 @@ def render(event: dict, artists_by_id: dict[str, dict], today: date | None = Non
     description_html = f'<p class="event-description">{escape(event.get("description") or "")}</p>' if event.get("description") else ""
     if is_past:
         description_html = '<p class="event-description">過去の公演掲載情報です。実際の開催・出演を確認した記録とは限りません。</p>' + description_html
-    extras_html = "".join(extras)
+    occurrence_html = ""
+    if occurrence == "held":
+        status = "VERIFIED HELD｜開催確認済"
+        description_html = '<p class="event-description">この公演の開催を確認しました。上記は掲載時の出演者情報で、実際の出演者は別途確認した範囲のみ表示します。</p>' + (f'<p class="event-description">{escape(event.get("description"))}</p>' if event.get("description") else "")
+        actual = [f'<li><a href="/artists/{i}/">{escape(artists_by_id[i]["artist_name"])}</a></li>'
+                  for i in actual_artist_ids(event, today) if i in artists_by_id]
+        occurrence_html = '<section class="event-extra"><h2>Verified Performers｜確認済み出演者</h2>'
+        occurrence_html += f'<ul class="event-performers">{"".join(actual)}</ul>' if actual else '<p>公開可能な確認済み出演者情報はありません。</p>'
+        occurrence_html += '</section>'
+    elif occurrence == "cancelled":
+        status = "VERIFIED CANCELLED｜中止確認済"
+        description_html = '<p class="event-description">この公演は中止を確認しました。上記は公演掲載時の情報です。</p>' + (f'<p class="event-description">{escape(event.get("description"))}</p>' if event.get("description") else "")
+    extras_html = occurrence_html + "".join(extras)
 
     lines = [
         '<!-- GENERATED: DOLPHIN EVENT -->',
@@ -265,7 +290,7 @@ def render(event: dict, artists_by_id: dict[str, dict], today: date | None = Non
         '<link rel="stylesheet" href="/event-types.css">',
         '<link rel="stylesheet" href="/event-page.css">',
         '<link rel="icon" type="image/png" href="/logo_new.png">',
-        f'<script type="application/ld+json">{json_ld(event, artists_by_id)}</script>',
+        f'<script type="application/ld+json">{json_ld(event, artists_by_id, today)}</script>',
         '</head>',
         '<body class="event-page">',
         '<nav class="main-nav">',
@@ -282,6 +307,7 @@ def render(event: dict, artists_by_id: dict[str, dict], today: date | None = Non
         f'<p class="event-date">{date_text}</p>',
         f'<h1>{escape(event_public_title(event))}</h1>',
         f'<p class="event-meta">{escape(" / ".join(meta))}</p>',
+        *(['<p class="event-description">公演掲載時の出演者 / Listed performers</p>'] if occurrence != "unknown" else []),
         f'<ul class="event-performers">{performer_html}</ul>',
     ]
     if not is_past and re.search(r"\b2\s*Order\s*Minimum\b", event.get("charge") or "", re.I):
@@ -294,6 +320,8 @@ def render(event: dict, artists_by_id: dict[str, dict], today: date | None = Non
     lines.extend([action, '</div>', '</div>'])
     profiles_html = render_artist_profiles(event.get("artist_profiles") or [])
     if profiles_html:
+        if occurrence != "unknown":
+            profiles_html = profiles_html.replace("出演者プロフィール", "公演掲載時の出演者プロフィール")
         lines.append(profiles_html)
     if extras_html:
         lines.append(extras_html)
@@ -308,6 +336,7 @@ def main() -> None:
                if (notice := public_cancellation_notice(event, ROOT)) is not None]
     artists = load(ARTISTS_FILE).get("artists", [])
     artists_by_id = {artist["id"]: artist for artist in artists}
+    validate_occurrences(all_events, ROOT)
     EVENTS_DIR.mkdir(exist_ok=True)
 
     valid = {event["id"] for event in events} | {event["id"] for event, _ in notices}

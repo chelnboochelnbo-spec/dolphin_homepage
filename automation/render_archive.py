@@ -6,7 +6,7 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
-from event_utils import event_is_past, event_type_label, normalize_event_type, performer_display_name, event_public_title
+from event_utils import event_is_past, event_type_label, normalize_event_type, performer_display_name, event_public_title, occurrence_status
 from publication_guard import event_publishable, verified_flyer_path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -56,7 +56,8 @@ def event_url(event: dict) -> str:
     return f"/events/{event['id']}/"
 
 
-def event_card(event: dict) -> str:
+def event_card(event: dict, today: date | None = None) -> str:
+    occurrence = occurrence_status(event, today)
     start = date.fromisoformat(event["date"])
     end_raw = event.get("end_date")
     if end_raw and end_raw != event["date"]:
@@ -103,6 +104,11 @@ def event_card(event: dict) -> str:
         '</div>',
         f'<h2 class="archive-card-title"><a href="{event_url(event)}">{escape(event_public_title(event))}</a></h2>',
     ])
+    if occurrence != "unknown":
+        label = "開催確認済 / Verified held" if occurrence == "held" else "中止確認済 / Verified cancelled"
+        card_lines.append(f'<p class="archive-card-performers">{label}</p>')
+        if performers_html:
+            card_lines.append('<p class="archive-card-performers">公演掲載時の出演者 / Listed performers</p>')
     if performers_html:
         card_lines.append(performers_html)
     card_lines.extend([
@@ -144,7 +150,7 @@ def render_archive(events: list[dict], today: date | None = None) -> str:
     sections = []
     for year in years:
         cards = "\n".join(
-            event_card(event) for event in past if date.fromisoformat(event["date"]).year == year
+            event_card(event, today) for event in past if date.fromisoformat(event["date"]).year == year
         )
         sections.append(f'''<section class="archive-year" data-archive-year-section="{year}">
     <h2 class="archive-year-title">{year}</h2>

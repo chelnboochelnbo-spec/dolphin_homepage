@@ -65,6 +65,52 @@ def event_is_upcoming_or_current(event: dict, today: date | None = None) -> bool
     return not event_is_past(event, today=today)
 
 
+def occurrence_status(event: dict, today: date | None = None) -> str:
+    """Opt-in verified occurrence, distinct from publication and date-based archiving.
+
+    A missing record is unknown. Reject contradictory or premature facts rather
+    than letting the calendar, booking or scheduled lineup become evidence.
+    """
+    if "occurrence" not in event:
+        return "unknown"
+    record = event["occurrence"]
+    if not isinstance(record, dict) or not set(record) <= {"status", "actual_artist_ids"}:
+        raise ValueError("Invalid public occurrence fields")
+    status = record.get("status")
+    if status not in ("unknown", "held", "cancelled"):
+        raise ValueError("Invalid occurrence status")
+    ids = record.get("actual_artist_ids", [])
+    if not isinstance(ids, list) or any(
+            not isinstance(i, str) or not i or any(c not in "abcdefghijklmnopqrstuvwxyz0123456789-" for c in i)
+            for i in ids) or len(set(ids)) != len(ids):
+        raise ValueError("Invalid actual artist IDs")
+    if status != "held" and "actual_artist_ids" in record:
+        raise ValueError("Actual artist IDs require held status")
+    if status != "unknown" and not event_is_past(event, today):
+        raise ValueError("Occurrence can only be confirmed after the full event period")
+    if status == "held" and (event.get("status") not in ("published", "archived")
+                             or event.get("cancelled") or event.get("cancellation")):
+        raise ValueError("Held occurrence conflicts with publication state")
+    return status
+
+
+def actual_artist_ids(event: dict, today: date | None = None) -> tuple[str, ...]:
+    if occurrence_status(event, today) != "held":
+        return ()
+    return tuple(event["occurrence"].get("actual_artist_ids", []))
+
+
+def validate_occurrences(events, root, today=None):
+    from publication_guard import event_publishable
+
+    for event in events:
+        status = occurrence_status(event, today)
+        if status == "held" and not event_publishable(event, root):
+            raise ValueError("Held occurrence conflicts with publication guard")
+        # An artist may later opt out. Keep verified historical IDs intact; all
+        # public ID resolution is restricted to the current artist roster.
+
+
 def _display_key(value: str) -> str:
     return "".join(unicodedata.normalize("NFKC", value or "").casefold().split())
 
