@@ -153,6 +153,35 @@ def performer_public_artist_id(performer: dict) -> str | None:
     return _performer_display_identity(performer)[0]
 
 
+def performer_profile_id(performer: dict, artists_by_id: dict[str, dict],
+                         profile_ids: set[str] | None = None) -> str | None:
+    """Resolve a current public profile without changing the scheduled lineup.
+
+    Explicit IDs take precedence (including a removed/unknown ID, which must
+    never fall back by name). Exact normalized roster names and reviewed aliases
+    may resolve only when the identity is unique across the *entire* roster.
+    An unavailable page is not a reason to choose a different identity.
+    """
+    artist_id = performer.get("artist_id")
+    if not artist_id:
+        key = _display_key(performer.get("name") or "")
+        if not key:
+            return None
+        matches = {
+            i for i, artist in artists_by_id.items()
+            if key in {_display_key(name) for name in [
+                artist.get("artist_name"), artist.get("artist_name_en"),
+                *artist.get("event_name_aliases", [])
+            ] if name}
+        }
+        if len(matches) != 1:
+            return None
+        artist_id = next(iter(matches))
+    if artist_id not in artists_by_id or (profile_ids is not None and artist_id not in profile_ids):
+        return None
+    return artist_id
+
+
 def event_public_title(event: dict) -> str:
     """Presentation only; keep canonical titles used by reservations, guard, IDs."""
     title = event.get("title") or ""

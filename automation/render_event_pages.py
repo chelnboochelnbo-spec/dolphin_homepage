@@ -8,7 +8,7 @@ from html import escape
 from pathlib import Path
 from urllib.parse import quote
 
-from event_utils import event_end_date, event_is_past, event_type_label, performer_display_name, performer_public_artist_id, event_public_title, occurrence_status, actual_artist_ids, validate_occurrences
+from event_utils import event_end_date, event_is_past, event_type_label, performer_display_name, performer_profile_id, event_public_title, occurrence_status, actual_artist_ids, validate_occurrences
 from publication_guard import event_publishable, public_cancellation_notice, verified_flyer_path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -42,7 +42,24 @@ def performer_name(performer: dict) -> str:
     return " ".join(filter(None, [performer.get("instrument"), performer_display_name(performer)])).strip()
 
 
-def json_ld(event: dict, artists_by_id: dict[str, dict], today: date | None = None) -> str:
+def existing_artist_profile_ids(artists_by_id: dict[str, dict], root: Path) -> set[str]:
+    """A link target must be both a current roster member and a generated page."""
+    result = set()
+    for artist_id in artists_by_id:
+        if not re.fullmatch(r"[a-z0-9-]+", artist_id):
+            continue
+        path = root / "artists" / artist_id / "index.html"
+        if not path.is_file():
+            continue
+        html = path.read_text(encoding="utf-8-sig")
+        canonical = f'<link rel="canonical" href="{BASE_URL}/artists/{artist_id}/">'
+        if "GENERATED: DOLPHIN ARTIST" in html and canonical in html:
+            result.add(artist_id)
+    return result
+
+
+def json_ld(event: dict, artists_by_id: dict[str, dict], today: date | None = None,
+            profile_ids: set[str] | None = None) -> str:
     occurrence = occurrence_status(event, today)
     end = event_end_date(event)
     start_date = event["date"] + (f"T{event['start']}:00+09:00" if event.get("start") else "")
@@ -93,15 +110,20 @@ def json_ld(event: dict, artists_by_id: dict[str, dict], today: date | None = No
     performers = []
     for performer in event.get("performers") or []:
         item = {"@type": "Person", "name": performer_display_name(performer) or performer_name(performer)}
-        artist_id = performer_public_artist_id(performer)
-        if artist_id and artist_id in artists_by_id:
+        artist_id = performer_profile_id(performer, artists_by_id, profile_ids)
+        if artist_id:
             item["url"] = f"{BASE_URL}/artists/{artist_id}/"
         performers.append(item)
     if occurrence == "held":
         # A confirmed event does not establish that each scheduled musician played.
-        performers = [{"@type": "Person", "name": artists_by_id[i]["artist_name"],
-                       "url": f"{BASE_URL}/artists/{i}/"}
-                      for i in actual_artist_ids(event, today) if i in artists_by_id]
+        performers = []
+        for i in actual_artist_ids(event, today):
+            if i not in artists_by_id:
+                continue
+            item = {"@type": "Person", "name": artists_by_id[i]["artist_name"]}
+            if profile_ids is None or i in profile_ids:
+                item["url"] = f"{BASE_URL}/artists/{i}/"
+            performers.append(item)
     elif occurrence == "cancelled":
         performers = []
     if performers:
@@ -183,7 +205,8 @@ def related_cancellation_notices(event: dict) -> str:
     return "".join(notices)
 
 
-def render(event: dict, artists_by_id: dict[str, dict], today: date | None = None) -> str:
+def render(event: dict, artists_by_id: dict[str, dict], today: date | None = None,
+           profile_ids: set[str] | None = None) -> str:
     start = date.fromisoformat(event["date"])
     end = event_end_date(event)
     is_past = event_is_past(event, today)
@@ -213,8 +236,8 @@ def render(event: dict, artists_by_id: dict[str, dict], today: date | None = Non
     performers = []
     for performer in event.get("performers") or []:
         label = performer_name(performer)
-        artist_id = performer_public_artist_id(performer)
-        if artist_id and artist_id in artists_by_id:
+        artist_id = performer_profile_id(performer, artists_by_id, profile_ids)
+        if artist_id:
             performers.append(f'<li><a href="/artists/{escape(artist_id, quote=True)}/">{escape(label)}</a></li>')
         else:
             performers.append(f'<li>{escape(label)}</li>')
@@ -258,8 +281,15 @@ def render(event: dict, artists_by_id: dict[str, dict], today: date | None = Non
     if occurrence == "held":
         status = "VERIFIED HELD｜開催確認済"
         description_html = '<p class="event-description">この公演の開催を確認しました。上記は掲載時の出演者情報で、実際の出演者は別途確認した範囲のみ表示します。</p>' + (f'<p class="event-description">{escape(event.get("description"))}</p>' if event.get("description") else "")
-        actual = [f'<li><a href="/artists/{i}/">{escape(artists_by_id[i]["artist_name"])}</a></li>'
-                  for i in actual_artist_ids(event, today) if i in artists_by_id]
+        actual = []
+        for i in actual_artist_ids(event, today):
+            if i not in artists_by_id:
+                continue
+            name = escape(artists_by_id[i]["artist_name"])
+            if profile_ids is None or i in profile_ids:
+                actual.append(f'<li><a href="/artists/{i}/">{name}</a></li>')
+            else:
+                actual.append(f'<li>{name}</li>')
         occurrence_html = '<section class="event-extra"><h2>Verified Performers｜確認済み出演者</h2>'
         occurrence_html += f'<ul class="event-performers">{"".join(actual)}</ul>' if actual else '<p>公開可能な確認済み出演者情報はありません。</p>'
         occurrence_html += '</section>'
@@ -290,7 +320,7 @@ def render(event: dict, artists_by_id: dict[str, dict], today: date | None = Non
         '<link rel="stylesheet" href="/event-types.css">',
         '<link rel="stylesheet" href="/event-page.css">',
         '<link rel="icon" type="image/png" href="/logo_new.png">',
-        f'<script type="application/ld+json">{json_ld(event, artists_by_id, today)}</script>',
+        f'<script type="application/ld+json">{json_ld(event, artists_by_id, today, profile_ids)}</script>',
         '</head>',
         '<body class="event-page">',
         '<nav class="main-nav">',
@@ -336,6 +366,7 @@ def main() -> None:
                if (notice := public_cancellation_notice(event, ROOT)) is not None]
     artists = load(ARTISTS_FILE).get("artists", [])
     artists_by_id = {artist["id"]: artist for artist in artists}
+    profile_ids = existing_artist_profile_ids(artists_by_id, ROOT)
     validate_occurrences(all_events, ROOT)
     EVENTS_DIR.mkdir(exist_ok=True)
 
@@ -349,7 +380,7 @@ def main() -> None:
     for event in events:
         target = EVENTS_DIR / event["id"]
         target.mkdir(exist_ok=True)
-        (target / "index.html").write_text(render(event, artists_by_id), encoding="utf-8")
+        (target / "index.html").write_text(render(event, artists_by_id, profile_ids=profile_ids), encoding="utf-8")
 
     for event, notice in notices:
         target = EVENTS_DIR / event["id"]
