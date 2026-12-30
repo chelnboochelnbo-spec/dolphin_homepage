@@ -54,6 +54,31 @@ class SearchDiscoveryTests(unittest.TestCase):
             self.assertEqual(len([url for url in urls if "/events/" in url]), 1)
             self.assertIn("/events/2026-12-21_fixture/", "\n".join(urls))
 
+    def test_sitemap_only_includes_current_canonical_generated_artist_pages(self):
+        ops = json.loads((ROOT / "data/operations.json").read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            (root / "data").mkdir()
+            (root / "data/artists.json").write_text(json.dumps({"artists": [
+                {"id": "active"}, {"id": "missing"}, {"id": "wrong-canonical"},
+                {"id": "noindex"}, {"id": "not-generated"}, {"id": "googlebot"}]}))
+            for artist_id in ("active", "wrong-canonical", "noindex", "not-generated", "stale", "googlebot"):
+                page = root / "artists" / artist_id / "index.html"
+                page.parent.mkdir(parents=True)
+                canonical_id = "active" if artist_id == "wrong-canonical" else artist_id
+                marker = "" if artist_id == "not-generated" else "<!-- GENERATED: DOLPHIN ARTIST -->"
+                robots = '<meta name="robots" content="noindex">' if artist_id == "noindex" else ""
+                if artist_id == "active":
+                    robots = '<meta name="description" content="None of the above">'
+                if artist_id == "googlebot":
+                    robots = "<meta content='none' name='googlebot'>"
+                page.write_text(f'{marker}<link rel="canonical" href="https://www.bardolphin-kanazawa.com/artists/{canonical_id}/">{robots}')
+            xml = ET.fromstring(render_sitemap([], ops, date(2026, 12, 30), root))
+            artist_urls = [entry.text for entry in xml.findall(f".//{{{SITEMAP_NS}}}loc")
+                           if "/artists/" in entry.text]
+            self.assertEqual(artist_urls, ["https://www.bardolphin-kanazawa.com/artists/active/"])
+
+
     def test_snapshots_and_lastmod(self):
         ops = json.loads((ROOT / "data/operations.json").read_text(encoding="utf-8"))
         today = date(2026, 12, 27)
