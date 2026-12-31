@@ -147,5 +147,21 @@ class OperatingScheduleTests(unittest.TestCase):
         self.assertEqual(OPS, original_ops)
 
 
+    def test_multilingual_hours_copy_has_no_expired_exception(self):
+        root = Path(__file__).resolve().parents[1]
+        english = (root / 'en/index.html').read_text(encoding='utf-8')
+        chinese = (root / 'zh-tw/index.html').read_text(encoding='utf-8')
+        self.assertNotIn('open December 28, 2026', english)
+        self.assertNotIn('2026年12月28日照常營業', chinese)
+        self.assertNotIn('When public holidays follow Sunday consecutively', english)
+        self.assertNotIn('若週日後接連續國定假日', chinese)
+        self.assertIn('<h2>Hours</h2><p><strong>19:00–01:00</strong></p><p class="small">Check the schedule before visiting.</p>', english)
+        self.assertIn('<h2>營業時間</h2><p><strong>19:00–01:00</strong></p><p class="small">來店前請確認日程。</p>', chinese)
+        self.assertIn('<dt>Hours</dt><dd>19:00–01:00</dd>', english)
+        self.assertIn('<dt>營業時間</dt><dd>19:00–01:00</dd>', chinese)
+        self.assertIn('href="/schedule.html"', english)
+        self.assertIn('href="/schedule.html"', chinese)
+
+
 if __name__ == '__main__':
     unittest.main()
