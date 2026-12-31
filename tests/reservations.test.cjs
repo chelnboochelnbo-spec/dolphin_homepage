@@ -26,3 +26,37 @@ test('English event handoff and email preserve punctuation, no send action',()=>
   assert.match(params.get('subject'),/MIKIKO & GRIGORIS/);
   assert.match(params.get('body'),/Japan time.*2026-11-03/);
 });
+test('Japanese email draft preserves arrival and optional discovery',()=>{
+  const fields={event:'2027-02-26 — 中山とも Birthday Live&Session',date:'2027-02-26',name:'テスト',email:'example@example.invalid',people:'1',tel:'000-0000-0000',message:'',arrival:'19:30',discovery:'Google Search'};
+  const url=emailURL(fields);
+  const params=new URLSearchParams(url.split('?')[1]);
+  assert.equal(url.split('?')[0],'mailto:bardolphinsince2016@gmail.com');
+  assert.match(params.get('subject'),/2027-02-26.*中山とも/);
+  assert.match(params.get('body'),/人数：1/);
+  assert.match(params.get('body'),/入店予定時刻: 19:30/);
+  assert.match(params.get('body'),/Dolphinを知ったきっかけ: Google Search/);
+  fields.arrival='未定'; fields.discovery='';
+  const undecided=new URLSearchParams(emailURL(fields).split('?')[1]).get('body');
+  assert.match(undecided,/入店予定時刻: 未定/);
+  assert.doesNotMatch(undecided,/Dolphinを知ったきっかけ/);
+});
+test('discovery options are explicit and no arbitrary source is invented',()=>{
+  const fields={event:'event',date:'2027-02-26',name:'Test',email:'test@example.invalid',people:'1',tel:'',message:'',arrival:'Undecided'};
+  for(const source of ['Google Maps','Google Search','Instagram','Facebook','Friend','Artist or musician','Travel website or blog','Hotel','Passing by','SNS','Other']){
+    const body=new URLSearchParams(emailURL({...fields,discovery:source},true).split('?')[1]).get('body');
+    assert(body.includes('How I heard about Dolphin: '+source));
+    assert(body.includes('Expected arrival time: Undecided'));
+  }
+  const body=new URLSearchParams(emailURL({...fields,discovery:'unknown'},true).split('?')[1]).get('body');
+  assert.doesNotMatch(body,/How I heard about Dolphin/);
+});
+test('Japan form has required arrival and optional discovery before unsent mailto handoff',()=>{
+  const fs=require('node:fs');
+  const html=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
+  const form=html.match(/<form class="reservation-form" id="reserveForm">[\s\S]*?<\/form>/)[0];
+  assert.match(form,/<input type="text" id="arrival" name="arrival" required/);
+  assert.match(form,/<select id="discovery" name="discovery">/);
+  assert.match(form,/<option value="">回答しない/);
+  assert.match(form,/予約メールを作成/);
+  assert.match(form,/返信をもってご予約が確定/);
+});
