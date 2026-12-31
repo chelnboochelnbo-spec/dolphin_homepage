@@ -2,7 +2,7 @@
     'use strict';
     const months = ['jan','feb','mar','apr','may','jun','jul','aug','sep','oct','nov','dec'];
     const typeLabels = { live: 'Live', session: 'Jam', live_session: 'Live & Jam' };
-    const discoverySources = new Set(['Google Maps', 'Hotel', 'SNS', 'Friend', 'Other']);
+    const discoverySources = new Set(['Google Maps', 'Google Search', 'Instagram', 'Facebook', 'Friend', 'Artist or musician', 'Travel website or blog', 'Hotel', 'Passing by', 'SNS', 'Other']);
     function todayJST(now = new Date()) {
         const parts = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Tokyo', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(now).map(p => [p.type, p.value]));
         return `${parts.year}-${parts.month}-${parts.day}`;
@@ -95,6 +95,7 @@
     function emailURL(fields, english = false) {
         const subject = `${english ? '[Dolphin reservation request]' : '【Dolphin ライブ予約】'} ${fields.date} ${fields.event}`;
         let body = english ? `Reservation request\n\nEvent: ${fields.event}\nDate (Japan time): ${fields.date}\nName: ${fields.name}\nEmail: ${fields.email}\nGuests: ${fields.people}\nPhone: ${fields.tel}\n\nMessage:\n${fields.message}` : `以下の内容で予約を希望します。\n\n公演：${fields.event}\n希望日：${fields.date}\nお名前：${fields.name}\nメール：${fields.email}\n人数：${fields.people}\nお電話番号：${fields.tel}\n\nその他ご要望：\n${fields.message}`;
+        if (typeof fields.arrival === 'string' && fields.arrival.trim()) body += `\n\n${english ? 'Expected arrival time' : '入店予定時刻'}: ${fields.arrival.trim()}`;
         if (discoverySources.has(fields.discovery)) body += `\n\n${english ? 'How I heard about Dolphin' : 'Dolphinを知ったきっかけ'}: ${fields.discovery}`;
         return `mailto:bardolphinsince2016@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
     }
@@ -314,7 +315,8 @@
             event.preventDefault();
             if (!select?.value) { select?.focus(); return; }
             const value = id => document.getElementById(id)?.value || '';
-            const fields = { event: select.selectedOptions[0].textContent, date: value('date'), name: value('name'), email: value('email'), people: value('people'), tel: value('tel'), message: value('message'), discovery: value('discovery') };
+            const fields = { event: select.selectedOptions[0].textContent, date: value('date'), name: value('name'), email: value('email'), people: value('people'), tel: value('tel'), message: value('message'), arrival: value('arrival').trim(), discovery: value('discovery') };
+            if (!fields.arrival) { say(english ? 'Please enter your expected arrival time or Undecided.' : '入店予定時刻、または未定と入力してください。'); document.getElementById('arrival')?.focus(); return; }
             say(english ? 'Your email app will open. Send the request there and wait for confirmation from Dolphin. Your reservation is not confirmed yet.' : 'メールアプリで内容を確認して送信し、お店からの返信をお待ちください。この操作だけでは予約は確定しません。');
             location.href = emailURL(fields, english);
         });
