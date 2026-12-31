@@ -16953,8 +16953,8 @@
     {
       "review_id": "visual-20261227-countdown-session-start2000",
       "kind": "visual_review",
-      "reviewer": "ARIA direct visual inspection of time-added flyer; CEO explicitly approved revised image",
-      "reviewed_at": "2026-12-27T06:46:11Z",
+      "reviewer": "ARIA direct visual inspection of time-added flyer; CEO explicitly approved revised image; ARIA re-inspected identical image after CEO confirmed 19:00 doors on 2026-12-31; flyer prints 20:00 start and omits doors without contradictory information",
+      "reviewed_at": "2026-12-31T02:00:45Z",
       "pixels_inspected": true,
       "transcription": "2026→2027 COUNTDOWN SESSION; 12.31 THU; START 20:00; CHARGE ¥2,500; 各種おつまみ・年越しそば付き; Pf 岩村入吹; Ba 中山とも; Dr 永見拓也; JAZZ & BAR DOLPHIN; 4F MILLION BLDG., 2-13-11 KATAMACHI, KANAZAWA; 080-3895-0821. No opening time printed.",
       "image_path": "assets/flyers/flyer_20261231_countdown-session-start2000.png",
@@ -16968,7 +16968,7 @@
             "id": "2026-12-31_countdown-session",
             "date": "2026-12-31",
             "end_date": null,
-            "open": null,
+            "open": "19:00",
             "start": "20:00",
             "charge": "Charge ¥2,500（各種おつまみ・年越しそば付き）",
             "performers": [
@@ -16996,12 +16996,12 @@
               "detail_lines": [
                 {
                   "icon": "clock",
-                  "text": "Start 20:00"
+                  "text": "Open 19:00 / Start 20:00"
                 }
               ]
             }
           },
-          "fingerprint": "7f783c853392deaeb9a433067a0e55c31ee3b847af179d9196ac239158d14dda",
+          "fingerprint": "3e9551656189fe0018b870911e37d60666d291087d7564bf1beee4147ce33526",
           "observed_text": "2026→2027 COUNTDOWN SESSION; 12.31 THU; START 20:00; CHARGE ¥2,500; 各種おつまみ・年越しそば付き; Pf 岩村入吹; Ba 中山とも; Dr 永見拓也; JAZZ & BAR DOLPHIN; 4F MILLION BLDG., 2-13-11 KATAMACHI, KANAZAWA; 080-3895-0821. No opening time printed."
         }
       }
