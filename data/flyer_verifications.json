@@ -2356,10 +2356,10 @@
       }
     },
     {
-      "review_id": "visual-20261204-watanabe-holoubek-new-year-special",
+      "review_id": "visual-20270102-watanabe-holoubek-session-confirmed",
       "kind": "visual_review",
       "reviewer": "ARIA direct pixel inspection",
-      "reviewed_at": "2026-12-04T12:51:17.047Z",
+      "reviewed_at": "2027-01-01T23:25:35Z",
       "pixels_inspected": true,
       "transcription": "Dolphin 1st Anniversary Special Live #8 / New-Year Special Live & Session / 渡辺翔太 × マーティ・ホロベック (SHOTA WATANABE / MARTY HOLOUBEK) / 2027.01.10 SUN / open 19:00 / start 19:30 / charge: with Reservation ¥5,000 / door ¥5,500.",
       "image_path": "assets/flyers/flyer_20270110_watanabe-holoubek-new-year-special.jpg",
@@ -2385,13 +2385,13 @@
               }
             ],
             "title": "マーティーホロベック&渡辺翔太47都道府県ツアー",
-            "event_type": "live",
+            "event_type": "live_session",
             "status": "published",
             "cancelled": null,
             "cancellation": null,
             "display": null
           },
-          "fingerprint": "90ffdcde48cb43afdc33bc07c1a8578373a4c99a979b2e16247d77f000db29b2",
+          "fingerprint": "308322f2526a13133f34cfd58d7eca1c256d52b260c8598c8c8cfc66a55833bd",
           "observed_text": "Dolphin 1st Anniversary Special Live #8 / New-Year Special Live & Session / 渡辺翔太 × マーティ・ホロベック (SHOTA WATANABE / MARTY HOLOUBEK) / 2027.01.10 SUN / open 19:00 / start 19:30 / charge: with Reservation ¥5,000 / door ¥5,500."
         }
       }

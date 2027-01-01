@@ -5792,7 +5792,7 @@
       "id": "2027-01-10_marty-holoubek-shota-watanabe-47-prefecture-tour",
       "date": "2027-01-10",
       "title": "マーティーホロベック&渡辺翔太47都道府県ツアー",
-      "event_type": "live",
+      "event_type": "live_session",
       "status": "published",
       "open": "19:00",
       "start": "19:30",
@@ -5844,7 +5844,8 @@
         "youtube": "",
         "instagram": "",
         "external_links": []
-      }
+      },
+      "description": "デュオライブに加え、演奏参加型セッションも行います。鑑賞のみのご来店も歓迎します。 In addition to the duo live performance, there will be a participatory session. Listeners are also welcome."
     },
     {
       "id": "2027-01-23_groovy-live-session",
